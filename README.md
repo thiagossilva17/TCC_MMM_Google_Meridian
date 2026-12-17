@@ -6,14 +6,21 @@
 
 Este TCC investiga em que medida preservar a estrutura GEO × tempo altera estimativas, incerteza e avaliação de um MMM, comparado à série nacional. A justificativa é simples: o mesmo total pode combinar trajetórias locais diferentes. Mais linhas, porém, não garantem melhor identificação causal. A comparação dos modelos ainda será executada.
 
-A pesquisa utiliza a **base sintética oficial do Google Meridian**: 40 mercados, 156 semanas, 6.240 observações; cinco canais pagos com impressões e gastos, conversões, população, mídia orgânica, controles, promoção e receita por conversão. Os GEOs não representam cidades identificáveis, e os dados não são campanhas comerciais reais. O Meridian oferece a estrutura Bayesiana hierárquica; esta entrega preserva a EDA e amplia seus diagnósticos temporais, sem estimação MMM.
+A pesquisa utiliza a **base sintética oficial do Google Meridian**: 40 mercados, 156 semanas, 6.240 observações; cinco canais pagos com impressões e gastos, conversões, população, mídia orgânica, controles, promoção e receita por conversão. Os GEOs não representam cidades identificáveis, e os dados não são campanhas comerciais reais. O Meridian oferece a estrutura Bayesiana hierárquica; a fase pré-MCMC está concluída e a estimação posterior continua pendente.
+
+## Notebooks principais de leitura
+
+1. [01 · EDA completa](notebooks/01_EDA_COMPLETA.ipynb) apresenta os mercados, a mídia e a estrutura temporal.
+2. [02 · MMM pré-MCMC completo](notebooks/02_MMM_PRE_MCMC_COMPLETO.ipynb) reconstrói as escolhas GEO e Nacional com tabelas e figuras incorporadas. A leitura dispensa execução.
+
+O [notebook 07](notebooks/07_MMM_ESPECIFICACAO_CONSOLIDADA.ipynb) é operacional e depende do pacote protegido. Os notebooks experimentais 02 consolidado e 03–06 pertencem ao acervo histórico externo. Consulte a [validação final e localização dos insumos](docs/pre_mcmc/ETAPA_02_4_6_VALIDACAO_FINAL.md) e a [transferência para a próxima fase](docs/pre_mcmc/ETAPA_02_4_6_HANDOFF_CONVERSA_CENTRAL.md).
 
 ## Três percursos
 
 | Quero… | Começar por… |
 |---|---|
 | Ler a monografia | [Introdução](tcc/01_introducao.md), [referencial](tcc/02_referencial_teorico.md), [métodos](tcc/03_material_e_metodos.md), [resultados da EDA](tcc/04_resultados_eda.md) e [referências](tcc/referencias.md) |
-| Reproduzir os cálculos | [Notebook único](notebooks/01_EDA_COMPLETA.ipynb) e [guia de reprodução](docs/reproducibilidade.md) |
+| Reproduzir a EDA | [Notebook da EDA](notebooks/01_EDA_COMPLETA.ipynb) e [guia de reprodução](docs/reproducibilidade.md) |
 | Entender o raciocínio | [Guia didático](docs/EDA_DIDACTIC_GUIDE.md), [diagnóstico temporal](docs/DIAGNOSTICO_TEMPORAL_COMPLEMENTAR.md) e [decisões](docs/decisoes_metodologicas.md) |
 
 ## Situação real
@@ -24,11 +31,9 @@ A pesquisa utiliza a **base sintética oficial do Google Meridian**: 40 mercados
 | Migração | Arquivos centralizados e independência operacional verificada |
 | Complementação temporal | Seção 08 executada: 15 CSVs, quatro figuras e relatórios |
 | Execução integral local | Seções 00–08 executadas em cópia isolada via Python/IPython; 129 tabelas históricas concordantes |
-| Interface Google Colab | Validação real pendente |
-| Metodologia/desenho científico | Parcialmente documentados; decisões finais futuras |
-| Modelo GEO | Futuro |
-| Investigação estatística do modelo | Futura |
-| Modelo nacional e comparação | Futuros |
+| Interface Google Colab da EDA | Validação real pendente |
+| Especificação pré-MCMC | GEO-K13 C4/H2 e NAT-K13 D aprovados. Validação Colab do notebook 07 concluída em 7/7 etapas. |
+| Estimação e comparação posterior | Aguardam autorização da Etapa 3 |
 | Revisão acadêmica e LaTeX | Futuros; citações Google dos capítulos 3/4 ainda exigem harmonização |
 
 ## O que a seção 08 acrescentou
@@ -57,7 +62,10 @@ TCC_MMM_Google_Meridian/
 │   ├── referencias.md
 │   ├── figuras/
 │   └── controle_de_elementos.csv
-├── notebooks/01_EDA_COMPLETA.ipynb
+├── notebooks/
+│   ├── 01_EDA_COMPLETA.ipynb
+│   ├── 02_MMM_PRE_MCMC_COMPLETO.ipynb
+│   └── 07_MMM_ESPECIFICACAO_CONSOLIDADA.ipynb
 ├── data/{raw,processed,metadata}/
 ├── docs/
 │   ├── EDA_DIDACTIC_GUIDE.md
@@ -81,7 +89,7 @@ TCC_MMM_Google_Meridian/
 
 A árvore resume diretórios existentes; não inclui notebooks nem capítulos futuros vazios. `outputs/` guarda evidências; `tcc/` guarda o texto e apenas as sete figuras editoriais selecionadas. [Manifesto dos 12 elementos acadêmicos](tcc/controle_de_elementos.csv).
 
-## Executar
+## Executar a EDA
 
 ```bash
 python -m pip install -r requirements.txt
@@ -100,7 +108,7 @@ python scripts/execute_notebook.py --mode temporal --engine inprocess
 
 ## Proveniência, preservação e limites
 
-O notebook tem 136 células: 122 de origem e 14 novas. Dessas originais, 102 permanecem integralmente idênticas, 18 receberam ajustes de navegação/descrição e duas receberam correções de infraestrutura. Todos os outputs históricos permanecem intactos. As funções científicas mantêm AST idêntica; a correção do fingerprint é operacional. A base raw tem checksum verificado, e o Meridian é fixado no commit oficial documentado.
+O notebook da EDA tem 136 células: 122 de origem e 14 novas. Dessas originais, 102 permanecem integralmente idênticas, 18 receberam ajustes de navegação/descrição e duas receberam correções de infraestrutura. Todos os outputs históricos permanecem intactos. As funções científicas mantêm AST idêntica; a correção do fingerprint é operacional. A base raw tem checksum verificado, e o Meridian é fixado no commit oficial documentado.
 
 A [auditoria da migração](docs/auditoria_migracao.md) e a [validação de preservação](docs/VALIDACAO_PRESERVACAO_EDA.md) apresentam hashes, diferenças, testes e limitações. Os projetos anteriores são apenas fontes de proveniência; nenhum é necessário para executar este projeto. A licença original dos dados está em [MERIDIAN_LICENSE](data/metadata/MERIDIAN_LICENSE).
 

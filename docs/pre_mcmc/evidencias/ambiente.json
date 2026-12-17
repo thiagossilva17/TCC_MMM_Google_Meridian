@@ -1,0 +1,66 @@
+{
+  "api_signatures": {
+    "Analyzer.expected_outcome": "(self, use_posterior: bool = True, new_data: meridian.analysis.tensors.DataTensors | None = None, selected_geos: collections.abc.Sequence[str] | None = None, selected_times: collections.abc.Sequence[str] | None = None, aggregate_geos: bool = True, aggregate_times: bool = True, inverse_transform_outcome: bool = True, use_kpi: bool = False, batch_size: int = 100) -> jax.Array",
+    "Analyzer.incremental_outcome": "(self, use_posterior: bool = True, new_data: meridian.analysis.tensors.DataTensors | None = None, non_media_baseline_values: collections.abc.Sequence[float] | None = None, scaling_factor0: float = 0.0, scaling_factor1: float = 1.0, selected_geos: collections.abc.Sequence[str] | None = None, selected_times: collections.abc.Sequence[str] | None = None, media_selected_times: collections.abc.Sequence[str] | None = None, aggregate_geos: bool = True, aggregate_times: bool = True, inverse_transform_outcome: bool = True, use_kpi: bool = False, by_reach: bool = True, include_non_paid_channels: bool = True, batch_size: int = 100) -> jax.Array",
+    "DataTensors": "(media: jax.Array | None = None, media_spend: jax.Array | None = None, reach: jax.Array | None = None, frequency: jax.Array | None = None, rf_impressions: jax.Array | None = None, rf_spend: jax.Array | None = None, organic_media: jax.Array | None = None, organic_reach: jax.Array | None = None, organic_frequency: jax.Array | None = None, non_media_treatments: jax.Array | None = None, controls: jax.Array | None = None, revenue_per_kpi: jax.Array | None = None, time: collections.abc.Sequence[str] | jax.Array | None = None)",
+    "KpiTransformer.forward": "(self, tensor: jax.Array) -> jax.Array",
+    "KpiTransformer.inverse": "(self, tensor: jax.Array) -> jax.Array",
+    "Meridian.sample_prior": "(self, n_draws: int, seed: int | None = None, batch_size: int = 100)",
+    "ModelContext": "(input_data: 'data.InputData', model_spec: 'spec.ModelSpec')",
+    "ModelEquations.adstock_hill_media": "(self, *, media: jax.Array, alpha: jax.Array, ec: jax.Array, slope: jax.Array, decay_functions: str | collections.abc.Sequence[str] = 'geometric', saturation_spec: str | collections.abc.Sequence[str] = 'hill', n_times_output: int | None = None) -> jax.Array",
+    "ModelSpec": "(prior: meridian.model.prior_distribution.PriorDistribution = <factory>, media_effects_dist: str = 'log_normal', hill_before_adstock: bool = False, max_lag: int = 8, unique_sigma_for_each_geo: bool = False, media_prior_type: str | None = None, rf_prior_type: str | None = None, paid_media_prior_type: str | None = None, roi_calibration: meridian.model.spec.CalibrationSpec | None = None, roi_calibration_period: numpy.ndarray | None = None, rf_roi_calibration: meridian.model.spec.CalibrationSpec | None = None, rf_roi_calibration_period: numpy.ndarray | None = None, organic_media_prior_type: str = 'contribution', organic_rf_prior_type: str = 'contribution', non_media_treatments_prior_type: str = 'contribution', non_media_baseline_values: Union[collections.abc.Mapping[str, float | str], Sequence[float | str], NoneType] = None, knots: int | collections.abc.Collection[int] | None = None, baseline_geo: int | str | None = None, holdout: meridian.model.spec.HoldoutSpec | None = None, holdout_id: numpy.ndarray | None = None, population_scaled_controls: Optional[Sequence[str]] = None, control_population_scaling_id: numpy.ndarray | None = None, population_scaled_non_media_channels: Optional[Sequence[str]] = None, non_media_population_scaling_id: numpy.ndarray | None = None, adstock_decay_spec: str | collections.abc.Mapping[str, str] = 'geometric', saturation_spec: str | collections.abc.Mapping[str, str] = 'hill', enable_aks: bool = False) -> None",
+    "PriorDistribution": "(*, knot_values: 'backend.tfd.Distribution' = <factory>, tau_g_excl_baseline: 'backend.tfd.Distribution' = <factory>, beta_m: 'backend.tfd.Distribution' = <factory>, beta_rf: 'backend.tfd.Distribution' = <factory>, beta_om: 'backend.tfd.Distribution' = <factory>, beta_orf: 'backend.tfd.Distribution' = <factory>, eta_m: 'backend.tfd.Distribution' = <factory>, eta_rf: 'backend.tfd.Distribution' = <factory>, eta_om: 'backend.tfd.Distribution' = <factory>, eta_orf: 'backend.tfd.Distribution' = <factory>, gamma_c: 'backend.tfd.Distribution' = <factory>, gamma_n: 'backend.tfd.Distribution' = <factory>, xi_c: 'backend.tfd.Distribution' = <factory>, xi_n: 'backend.tfd.Distribution' = <factory>, alpha_m: 'backend.tfd.Distribution' = <factory>, alpha_rf: 'backend.tfd.Distribution' = <factory>, alpha_om: 'backend.tfd.Distribution' = <factory>, alpha_orf: 'backend.tfd.Distribution' = <factory>, ec_m: 'backend.tfd.Distribution' = <factory>, ec_rf: 'backend.tfd.Distribution' = <factory>, ec_om: 'backend.tfd.Distribution' = <factory>, ec_orf: 'backend.tfd.Distribution' = <factory>, slope_m: 'backend.tfd.Distribution' = <factory>, slope_rf: 'backend.tfd.Distribution' = <factory>, slope_om: 'backend.tfd.Distribution' = <factory>, slope_orf: 'backend.tfd.Distribution' = <factory>, sigma: 'backend.tfd.Distribution' = <factory>, roi_m: 'backend.tfd.Distribution' = <factory>, roi_rf: 'backend.tfd.Distribution' = <factory>, mroi_m: 'backend.tfd.Distribution' = <factory>, mroi_rf: 'backend.tfd.Distribution' = <factory>, contribution_m: 'backend.tfd.Distribution' = <factory>, contribution_rf: 'backend.tfd.Distribution' = <factory>, contribution_om: 'backend.tfd.Distribution' = <factory>, contribution_orf: 'backend.tfd.Distribution' = <factory>, contribution_n: 'backend.tfd.Distribution' = <factory>) -> None",
+    "PriorDistributionSampler.__call__": "(self, n_draws: int, seed: int | None = None, batch_size: int = 100) -> collections.abc.Mapping[str, jax.Array]"
+  },
+  "cpu_backend": "jax",
+  "differences_vs_history": {},
+  "float_dtype": "float64",
+  "jax_prng_impl": "threefry2x32",
+  "origin": {
+    "url": "https://github.com/google/meridian.git",
+    "vcs_info": {
+      "commit_id": "02111531f8661373aa7b6ba31c316c67d72d1dd2",
+      "requested_revision": "02111531f8661373aa7b6ba31c316c67d72d1dd2",
+      "vcs": "git"
+    }
+  },
+  "pinned_source_sha256": {
+    "meridian/analysis/analyzer.py": "3865e7cb5b07fc44c4dfba24687a7967b057908da0784c18d4014221bd44942d",
+    "meridian/analysis/tensors.py": "66e1db4d2a57cc3cd1064d2c0adac364c45057b7a31087bacad76cdb4b3f7f26",
+    "meridian/backend/__init__.py": "1fca6466e37704b6b0f21637e99f51e54b34bc1d080d48716663edc0fce1d9ba",
+    "meridian/backend/config.py": "7d37cef2877494276b4d6ef9e5595340240dbbbbf80d7984f165f8f488631ba0",
+    "meridian/constants.py": "baf108a8dc8d3263b9bc3d17ce886c587ef3c0080bd5168309aa174fa535f608",
+    "meridian/data/data_frame_input_data_builder.py": "436367a85d54755aae65a31c9ddb78e482a3242ba9e2e261d4fabc2c048a988e",
+    "meridian/data/input_data.py": "c1db2a91c312bc62b6f0aaea1666a66812e0f7ae3349e3fe05cfc3314d251b3f",
+    "meridian/data/input_data_builder.py": "4893f81185aca302384cb27876bebac57c3cbad3ca352a6b0e7f992c4213f03b",
+    "meridian/model/adstock_hill.py": "a7a14a35be907b1e680962a8d3872b2c139e5f093e91a1916b2d34ad55aea2ed",
+    "meridian/model/context.py": "0b6c161899dfa3b45344a9407f677737ed8ff20ae8f8de21de5c4281f6145601",
+    "meridian/model/equations.py": "f0c71434c9f0054237c4fda45624c3134f3795dd961a3987383f45397a4209c0",
+    "meridian/model/knots.py": "9f110fcc06ba3547a727e9eb2c49b3f5935e3e7739495e0d6c03054ff636f79a",
+    "meridian/model/model.py": "e3c085af11ad44e124b44c1ba1222ad2d83d48552472caf143a85911cbe4850b",
+    "meridian/model/posterior_sampler.py": "ade6c1b1480133a30844e5b054b646b369aa63306e97c6445cd0d560f516d251",
+    "meridian/model/prior_distribution.py": "1024eed4469f28667b684a75d6cf9213f5c01f79eb56cdca3c59c037e6b50e0c",
+    "meridian/model/prior_sampler.py": "b174d3e9ed8c8805d4dcab39a8a91ba7885f79535d08d64bc1dd0bf878df8a43",
+    "meridian/model/spec.py": "46e38dd7b338c89050d51ed63cd5b38a0689cc3ba22645a14fb034e97f1e0a4d",
+    "meridian/model/transformers.py": "1b64eaf57b839e0cea83fd62c67e6227e114b5fd2fa3652a4a1dafb45b9b8734"
+  },
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "python": "3.13.18",
+  "versions": {
+    "PyYAML": "6.0.2",
+    "arviz": "0.19.0",
+    "google-meridian": "2.1.0",
+    "jax": "0.12.0.1",
+    "jaxlib": "0.12.0.1",
+    "matplotlib": "3.10.8",
+    "ml-dtypes": "0.6.0",
+    "natsort": "7.1.1",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scipy": "1.17.0",
+    "tensorflow": "2.21.0",
+    "tf-keras": "2.21.0",
+    "tfp-nightly": "0.26.0.dev20260130",
+    "xarray": "2026.9.0"
+  }
+}

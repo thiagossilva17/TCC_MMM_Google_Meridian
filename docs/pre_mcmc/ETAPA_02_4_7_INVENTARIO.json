@@ -1,0 +1,3714 @@
+{
+  "etapa": "2.4.7",
+  "situacao": "aguarda avaliação central",
+  "base_caminhos": "Repositório autorizado. Insumos externos referenciados a partir da pasta Projetos.",
+  "hash": "SHA256 sobre bytes originais",
+  "git": {
+    "inicial": {
+      "branch": "etapa-02-pre-mcmc",
+      "head": "27e8f94b3bd6ef93355ee92dc7a304d1b6d3c055",
+      "status": [
+        " M .gitignore",
+        " M .tcc-mmm-root",
+        " M README.md",
+        " M configs/agregacao_nacional.yaml",
+        " M configs/diagnosticos_posteriores.yaml",
+        " M configs/holdouts/holdout_geo_distribuido.csv",
+        " M configs/holdouts/holdout_manifest.json",
+        " M configs/holdouts/holdout_semanas_comuns.csv",
+        " M configs/sensibilidades.yaml",
+        " M configs/temporal_specifications.yaml",
+        " M configs/validacao_holdout.yaml",
+        " M constraints-tested.txt",
+        " M data/metadata/MERIDIAN_LICENSE",
+        " M data/metadata/execution.json",
+        " M data/metadata/meridian_run.json",
+        " M data/metadata/migration.json",
+        " M data/metadata/source.json",
+        " M data/metadata/validated_environment.txt",
+        " M data/processed/geo_time_panel.csv",
+        " M data/processed/national_weekly.csv",
+        " M data/raw/geo_all_channels.csv",
+        " M docs/AUDITORIA_PLANEJAMENTO_INTEGRADO.md",
+        " M docs/AUDIT_RESPONSE.md",
+        " M docs/COLAB_VALIDATION.md",
+        " M docs/CONSOLIDACAO_VALIDACAO.md",
+        " M docs/DIAGNOSTICO_TEMPORAL_COMPLEMENTAR.md",
+        " M docs/EDA_AUDIT_REPORT.md",
+        " M docs/EDA_DIDACTIC_GUIDE.md",
+        " M docs/MAPEAMENTO_EDA_PARA_TCC.md",
+        " M docs/MATRIZ_EXPERIMENTAL.md",
+        " M docs/PROTOCOLO_CIENTIFICO_INTEGRADO.md",
+        " M docs/VALIDACAO_PRESERVACAO_EDA.md",
+        " M docs/auditoria_migracao.md",
+        " M docs/channel_review.md",
+        " M docs/coverage.md",
+        " M docs/data_dictionary.md",
+        " M docs/decisions.md",
+        " M docs/decisoes_metodologicas.md",
+        " M docs/desenho_cientifico.md",
+        " M docs/eda_story.md",
+        " M docs/findings.md",
+        " M docs/methodology_eda.md",
+        " M docs/planejamento/meridian_api_audit.json",
+        " M docs/planejamento/preservation_manifest.json",
+        " M docs/planejamento/testes_planejamento.txt",
+        " M docs/proveniencia/alteracoes_portabilidade.json",
+        " M docs/proveniencia/ambiente_limpo.json",
+        " M docs/proveniencia/ambiente_validacao.json",
+        " M docs/proveniencia/comparacao_reexecucao.json",
+        " M docs/proveniencia/comparacao_temporal_isolada.json",
+        " M docs/proveniencia/execution_specification_historica.md",
+        " M docs/proveniencia/figuras_correspondencia_notebook.json",
+        " M docs/proveniencia/inventario_inicial.json",
+        " M docs/proveniencia/manifesto_migracao.json",
+        " M docs/proveniencia/reexecucao_integral.log",
+        " M docs/proveniencia/reexecucao_integral_manifesto.json",
+        " M docs/proveniencia/reexecucao_temporal_isolada_manifesto.json",
+        " M docs/proveniencia/referencias_auxiliares_capitulos_3_4.md",
+        " M docs/proveniencia/testes.txt",
+        " M docs/proveniencia/verificacao_fonte_oficial.json",
+        " M docs/reproducibilidade.md",
+        " M docs/validation.md",
+        " M notebooks/01_EDA_COMPLETA.ipynb",
+        " M outputs/figures/data_audit/missing_values.svg",
+        " M outputs/figures/data_audit/panel_completeness.svg",
+        " M outputs/figures/general/channel_activity.svg",
+        " M outputs/figures/general/kpi_distribution.svg",
+        " M outputs/figures/general/national_kpi.svg",
+        " M outputs/figures/general/spend_share.svg",
+        " M outputs/figures/geo/competitor_sales_control_geo_time.svg",
+        " M outputs/figures/geo/conversions_geo_time.svg",
+        " M outputs/figures/geo/geo_correlation.svg",
+        " M outputs/figures/geo/geo_time_r2.svg",
+        " M outputs/figures/geo/kpi_by_geo.svg",
+        " M outputs/figures/geo/kpi_concentration.svg",
+        " M outputs/figures/geo/kpi_pc_geo_time.svg",
+        " M outputs/figures/geo/kpi_per_capita.svg",
+        " M outputs/figures/geo/kpi_small_multiples.svg",
+        " M outputs/figures/geo/population_by_geo.svg",
+        " M outputs/figures/geo/population_kpi.svg",
+        " M outputs/figures/geo/sentiment_score_control_geo_time.svg",
+        " M outputs/figures/geo/variance_decomposition.svg",
+        " M outputs/figures/media_geo/Channel0_impression_geo_time.svg",
+        " M outputs/figures/media_geo/Channel0_impression_pc_geo_time.svg",
+        " M outputs/figures/media_geo/Channel0_population.svg",
+        " M outputs/figures/media_geo/Channel0_spend_geo_time.svg",
+        " M outputs/figures/media_geo/Channel0_spend_pc_geo_time.svg",
+        " M outputs/figures/media_geo/Channel1_impression_geo_time.svg",
+        " M outputs/figures/media_geo/Channel1_impression_pc_geo_time.svg",
+        " M outputs/figures/media_geo/Channel1_population.svg",
+        " M outputs/figures/media_geo/Channel1_spend_geo_time.svg",
+        " M outputs/figures/media_geo/Channel1_spend_pc_geo_time.svg",
+        " M outputs/figures/media_geo/Channel2_impression_geo_time.svg",
+        " M outputs/figures/media_geo/Channel2_impression_pc_geo_time.svg",
+        " M outputs/figures/media_geo/Channel2_population.svg",
+        " M outputs/figures/media_geo/Channel2_spend_geo_time.svg",
+        " M outputs/figures/media_geo/Channel2_spend_pc_geo_time.svg",
+        " M outputs/figures/media_geo/Channel3_impression_geo_time.svg",
+        " M outputs/figures/media_geo/Channel3_impression_pc_geo_time.svg",
+        " M outputs/figures/media_geo/Channel3_population.svg",
+        " M outputs/figures/media_geo/Channel3_spend_geo_time.svg",
+        " M outputs/figures/media_geo/Channel3_spend_pc_geo_time.svg",
+        " M outputs/figures/media_geo/Channel4_impression_geo_time.svg",
+        " M outputs/figures/media_geo/Channel4_impression_pc_geo_time.svg",
+        " M outputs/figures/media_geo/Channel4_population.svg",
+        " M outputs/figures/media_geo/Channel4_spend_geo_time.svg",
+        " M outputs/figures/media_geo/Channel4_spend_pc_geo_time.svg",
+        " M outputs/figures/media_geo/geo_allocation.svg",
+        " M outputs/figures/media_geo/media_mix.svg",
+        " M outputs/figures/media_geo/mix_deviations_pp.svg",
+        " M outputs/figures/media_geo/mix_stacked.svg",
+        " M outputs/figures/media_geo/spend_geo_channel.svg",
+        " M outputs/figures/media_geo/spend_per_capita.svg",
+        " M outputs/figures/media_geo/within_cv_distribution.svg",
+        " M outputs/figures/media_geo/within_geo_cv.svg",
+        " M outputs/figures/relationships/correlation_national.svg",
+        " M outputs/figures/relationships/correlation_overall.svg",
+        " M outputs/figures/relationships/correlation_two_way.svg",
+        " M outputs/figures/relationships/correlation_within.svg",
+        " M outputs/figures/relationships/lags.svg",
+        " M outputs/figures/relationships/readiness_dashboard.svg",
+        " M outputs/figures/relationships/vif.svg",
+        " M outputs/figures/temporal/Channel0_kpi_z.svg",
+        " M outputs/figures/temporal/Channel0_timeseries.svg",
+        " M outputs/figures/temporal/Channel1_kpi_z.svg",
+        " M outputs/figures/temporal/Channel1_timeseries.svg",
+        " M outputs/figures/temporal/Channel2_kpi_z.svg",
+        " M outputs/figures/temporal/Channel2_timeseries.svg",
+        " M outputs/figures/temporal/Channel3_kpi_z.svg",
+        " M outputs/figures/temporal/Channel3_timeseries.svg",
+        " M outputs/figures/temporal/Channel4_kpi_z.svg",
+        " M outputs/figures/temporal/Channel4_timeseries.svg",
+        " M outputs/figures/temporal/Organic_channel0_impression_distribution.svg",
+        " M outputs/figures/temporal/Organic_channel0_impression_time.svg",
+        " M outputs/figures/temporal/Promo_distribution.svg",
+        " M outputs/figures/temporal/Promo_time.svg",
+        " M outputs/figures/temporal/competitor_sales_control_distribution.svg",
+        " M outputs/figures/temporal/competitor_sales_control_time.svg",
+        " M outputs/figures/temporal/kpi_stl_52.svg",
+        " M outputs/figures/temporal/kpi_trend.svg",
+        " M outputs/figures/temporal/sentiment_score_control_distribution.svg",
+        " M outputs/figures/temporal/sentiment_score_control_time.svg",
+        " M outputs/logs/artifact_validation.json",
+        " M outputs/logs/cell_execution/00_data_audit.ipynb.log",
+        " M outputs/logs/cell_execution/01_eda_general.ipynb.log",
+        " M outputs/logs/cell_execution/02_eda_temporal.ipynb.log",
+        " M outputs/logs/cell_execution/03_eda_geo.ipynb.log",
+        " M outputs/logs/cell_execution/04_eda_media_geo.ipynb.log",
+        " M outputs/logs/cell_execution/05_eda_relationships.ipynb.log",
+        " M outputs/logs/cell_execution/06_meridian_official_eda.ipynb.log",
+        " M outputs/logs/cell_execution/07_eda_conclusions.ipynb.log",
+        " M outputs/logs/cell_execution/EDA_COMPLETE_COLAB.ipynb.log",
+        " M outputs/logs/execution.log",
+        " M outputs/logs/heatmap_axes.json",
+        " M outputs/logs/nbclient_attempt.txt",
+        " M outputs/logs/notebook_validation.json",
+        " M outputs/logs/pytest.txt",
+        " M outputs/logs/pytest_revision.txt",
+        " M outputs/logs/run_manifest.json",
+        " M outputs/reports/00_data_audit.md",
+        " M outputs/reports/01_eda_general.md",
+        " M outputs/reports/02_eda_temporal.md",
+        " M outputs/reports/03_eda_geo.md",
+        " M outputs/reports/04_eda_media_geo.md",
+        " M outputs/reports/05_eda_relationships.md",
+        " M outputs/reports/06_meridian_official_eda.md",
+        " M outputs/reports/07_eda_conclusions.md",
+        " M outputs/reports/meridian_eda_report.html",
+        " M outputs/tables/activity_intensity_summary.csv",
+        " M outputs/tables/activity_runs.csv",
+        " M outputs/tables/activity_streaks.csv",
+        " M outputs/tables/activity_support_by_geo.csv",
+        " M outputs/tables/channel_activity.csv",
+        " M outputs/tables/channel_geo_concentration.csv",
+        " M outputs/tables/channel_geo_interpretation.csv",
+        " M outputs/tables/channel_integrated_review.csv",
+        " M outputs/tables/channel_summary.csv",
+        " M outputs/tables/control_detailed_profile.csv",
+        " M outputs/tables/control_relationship_review.csv",
+        " M outputs/tables/control_temporal_summary.csv",
+        " M outputs/tables/correlation_national_pearson.csv",
+        " M outputs/tables/correlation_national_spearman.csv",
+        " M outputs/tables/correlation_overall_pearson.csv",
+        " M outputs/tables/correlation_overall_spearman.csv",
+        " M outputs/tables/correlation_summary.csv",
+        " M outputs/tables/correlation_two_way_pearson.csv",
+        " M outputs/tables/correlation_two_way_spearman.csv",
+        " M outputs/tables/correlation_within_pearson.csv",
+        " M outputs/tables/correlation_within_spearman.csv",
+        " M outputs/tables/cost_per_media_unit.csv",
+        " M outputs/tables/custom_official_scale_comparison.csv",
+        " M outputs/tables/custom_vs_meridian.csv",
+        " M outputs/tables/data_audit.csv",
+        " M outputs/tables/data_dictionary.csv",
+        " M outputs/tables/duplicate_summary.csv",
+        " M outputs/tables/exploratory_lags.csv",
+        " M outputs/tables/geo_allocation.csv",
+        " M outputs/tables/geo_cpmu.csv",
+        " M outputs/tables/geo_kpi_correlation.csv",
+        " M outputs/tables/geo_kpi_summary.csv",
+        " M outputs/tables/geo_media_summary.csv",
+        " M outputs/tables/geo_plot_selection.csv",
+        " M outputs/tables/geo_synchronization_pairs.csv",
+        " M outputs/tables/geo_synchronization_summary.csv",
+        " M outputs/tables/geo_time_r2.csv",
+        " M outputs/tables/geo_time_r2_per_capita.csv",
+        " M outputs/tables/impression_correlation_national_pearson.csv",
+        " M outputs/tables/impression_correlation_national_spearman.csv",
+        " M outputs/tables/impression_correlation_overall_pearson.csv",
+        " M outputs/tables/impression_correlation_overall_spearman.csv",
+        " M outputs/tables/impression_correlation_two_way_pearson.csv",
+        " M outputs/tables/impression_correlation_two_way_spearman.csv",
+        " M outputs/tables/impression_correlation_within_pearson.csv",
+        " M outputs/tables/impression_correlation_within_spearman.csv",
+        " M outputs/tables/kpi_acf.csv",
+        " M outputs/tables/kpi_concentration.csv",
+        " M outputs/tables/kpi_level_changes.csv",
+        " M outputs/tables/kpi_stl_52.csv",
+        " M outputs/tables/media_mix.csv",
+        " M outputs/tables/meridian_data_adequacy.csv",
+        " M outputs/tables/meridian_eda_checks.csv",
+        " M outputs/tables/meridian_warnings.csv",
+        " M outputs/tables/missing_by_channel.csv",
+        " M outputs/tables/missing_by_geo.csv",
+        " M outputs/tables/missing_by_time.csv",
+        " M outputs/tables/missing_summary.csv",
+        " M outputs/tables/national_cpmu.csv",
+        " M outputs/tables/national_descriptive.csv",
+        " M outputs/tables/national_timeseries.csv",
+        " M outputs/tables/national_zero_media_weeks.csv",
+        " M outputs/tables/official_check_geo_cost_per_media_unit_0_cost_media_unit_inconsistency_df.csv",
+        " M outputs/tables/official_check_geo_cost_per_media_unit_0_cost_per_media_unit_da.csv",
+        " M outputs/tables/official_check_geo_cost_per_media_unit_0_outlier_df.csv",
+        " M outputs/tables/official_check_geo_pairwise_corr_0_corr_matrix.csv",
+        " M outputs/tables/official_check_geo_pairwise_corr_0_extreme_corr_var_pairs.csv",
+        " M outputs/tables/official_check_geo_pairwise_corr_1_corr_matrix.csv",
+        " M outputs/tables/official_check_geo_pairwise_corr_1_extreme_corr_var_pairs.csv",
+        " M outputs/tables/official_check_geo_std_0_outlier_df.csv",
+        " M outputs/tables/official_check_geo_std_0_std_ds.csv",
+        " M outputs/tables/official_check_geo_std_1_outlier_df.csv",
+        " M outputs/tables/official_check_geo_std_1_std_ds.csv",
+        " M outputs/tables/official_check_geo_vif_0_outlier_df.csv",
+        " M outputs/tables/official_check_geo_vif_0_vif_da.csv",
+        " M outputs/tables/official_check_geo_vif_1_outlier_df.csv",
+        " M outputs/tables/official_check_geo_vif_1_vif_da.csv",
+        " M outputs/tables/official_check_national_cost_per_media_unit_0_cost_media_unit_inconsistency_df.csv",
+        " M outputs/tables/official_check_national_cost_per_media_unit_0_cost_per_media_unit_da.csv",
+        " M outputs/tables/official_check_national_cost_per_media_unit_0_outlier_df.csv",
+        " M outputs/tables/official_check_national_pairwise_corr_0_corr_matrix.csv",
+        " M outputs/tables/official_check_national_pairwise_corr_0_extreme_corr_var_pairs.csv",
+        " M outputs/tables/official_check_national_std_0_outlier_df.csv",
+        " M outputs/tables/official_check_national_std_0_std_ds.csv",
+        " M outputs/tables/official_check_national_std_1_outlier_df.csv",
+        " M outputs/tables/official_check_national_std_1_std_ds.csv",
+        " M outputs/tables/official_check_national_vif_0_outlier_df.csv",
+        " M outputs/tables/official_check_national_vif_0_vif_da.csv",
+        " M outputs/tables/official_check_overall_kpi_invariability_0_kpi_da.csv",
+        " M outputs/tables/official_check_overall_kpi_invariability_0_kpi_stdev.csv",
+        " M outputs/tables/official_check_population_corr_raw_media_0_correlation_ds.csv",
+        " M outputs/tables/official_check_population_corr_scaled_treatment_control_0_correlation_ds.csv",
+        " M outputs/tables/official_check_variable_geo_time_collinearity_0_rsquared_ds.csv",
+        " M outputs/tables/official_correlation_reconciliation.csv",
+        " M outputs/tables/official_cpmu_cases_geo.csv",
+        " M outputs/tables/official_cpmu_cases_national.csv",
+        " M outputs/tables/official_outlier_cases.csv",
+        " M outputs/tables/official_outlier_reconciliation.csv",
+        " M outputs/tables/official_outlier_selected_cases.csv",
+        " M outputs/tables/official_r2_reconciliation.csv",
+        " M outputs/tables/official_review_resolution.csv",
+        " M outputs/tables/official_thresholds.csv",
+        " M outputs/tables/official_vif_reconciliation.csv",
+        " M outputs/tables/outlier_case_review.csv",
+        " M outputs/tables/outlier_case_windows.csv",
+        " M outputs/tables/outlier_coincidence.csv",
+        " M outputs/tables/outlier_group_review.csv",
+        " M outputs/tables/outliers.csv",
+        " M outputs/tables/per_capita_panel.csv",
+        " M outputs/tables/population_kpi_correlation.csv",
+        " M outputs/tables/population_media_correlation.csv",
+        " M outputs/tables/population_summary.csv",
+        " M outputs/tables/predictor_kpi_comparison.csv",
+        " M outputs/tables/readiness_actions.csv",
+        " M outputs/tables/readiness_report.csv",
+        " M outputs/tables/spend_correlation_national_pearson.csv",
+        " M outputs/tables/spend_correlation_national_spearman.csv",
+        " M outputs/tables/spend_correlation_overall_pearson.csv",
+        " M outputs/tables/spend_correlation_overall_spearman.csv",
+        " M outputs/tables/spend_correlation_two_way_pearson.csv",
+        " M outputs/tables/spend_correlation_two_way_spearman.csv",
+        " M outputs/tables/spend_correlation_within_pearson.csv",
+        " M outputs/tables/spend_correlation_within_spearman.csv",
+        " M outputs/tables/spend_share.csv",
+        " M outputs/tables/substantive_pair_comparison.csv",
+        " M outputs/tables/temporal_interpretation.csv",
+        " M outputs/tables/vif_summary.csv",
+        " M outputs/tables/within_between_variance.csv",
+        " M outputs/tables/within_geo_cv.csv",
+        " M outputs/temporal_complement/logs/tc_execution_manifest.json",
+        " M outputs/temporal_complement/reports/DIAGNOSTICO_TEMPORAL_COMPLEMENTAR.md",
+        " M outputs/temporal_complement/tables/tc_geo_media_persistence.csv",
+        " M outputs/temporal_complement/tables/tc_geo_trend_profile.csv",
+        " M outputs/temporal_complement/tables/tc_geo_trend_summary.csv",
+        " M outputs/temporal_complement/tables/tc_instability_windows.csv",
+        " M outputs/temporal_complement/tables/tc_kpi_pacf.csv",
+        " M outputs/temporal_complement/tables/tc_mapeamento_tcc.csv",
+        " M outputs/temporal_complement/tables/tc_media_persistence_summary.csv",
+        " M outputs/temporal_complement/tables/tc_media_temporal_persistence.csv",
+        " M outputs/temporal_complement/tables/tc_rolling_statistics.csv",
+        " M outputs/temporal_complement/tables/tc_seasonality_diagnostic.csv",
+        " M outputs/temporal_complement/tables/tc_seasonality_summary.csv",
+        " M outputs/temporal_complement/tables/tc_stationarity_geo.csv",
+        " M outputs/temporal_complement/tables/tc_stationarity_national.csv",
+        " M outputs/temporal_complement/tables/tc_stationarity_summary.csv",
+        " M outputs/temporal_complement/tables/tc_temporal_acf_summary.csv",
+        " M requirements-planning.txt",
+        " M requirements-temporal.txt",
+        " M requirements.txt",
+        " M scripts/compare_runs.py",
+        " M scripts/execute_notebook.py",
+        " M scripts/export_editorial.py",
+        " M scripts/prepare_planning.py",
+        " M scripts/render_experiment_matrix.py",
+        " M src/planning.py",
+        "AM src/pre_mcmc.py",
+        " M tcc/01_introducao.md",
+        " M tcc/02_referencial_teorico.md",
+        " M tcc/03_material_e_metodos.md",
+        " M tcc/04_resultados_eda.md",
+        " M tcc/referencias.md",
+        " M tests/test_integrity.py",
+        "A  tests/test_meridian_pre_mcmc.py",
+        " M tests/test_planning.py",
+        "?? configs/constraints-pre-mcmc.txt",
+        "?? configs/pre_mcmc.json",
+        "?? docs/pre_mcmc/ETAPA_02_4_6_ESPECIFICACAO_CIENTIFICA.md",
+        "?? docs/pre_mcmc/ETAPA_02_4_6_HANDOFF_CONVERSA_CENTRAL.md",
+        "?? docs/pre_mcmc/ETAPA_02_4_6_INVENTARIO_ALTERACOES.json",
+        "?? docs/pre_mcmc/ETAPA_02_4_6_MAPA_APROVEITAMENTO_TCC.md",
+        "?? docs/pre_mcmc/ETAPA_02_4_6_MATRIZ_DECISOES.csv",
+        "?? docs/pre_mcmc/ETAPA_02_4_6_PLANO_ESTIMACAO_POSTERIOR.md",
+        "?? docs/pre_mcmc/ETAPA_02_4_6_RELATORIO_CONSOLIDACAO.md",
+        "?? docs/pre_mcmc/evidencias/241_resumo.md",
+        "?? docs/pre_mcmc/evidencias/242_relatorio.md",
+        "?? docs/pre_mcmc/evidencias/242_resumo.md",
+        "?? docs/pre_mcmc/evidencias/243_resumo.md",
+        "?? docs/pre_mcmc/evidencias/2451_resumo.md",
+        "?? docs/pre_mcmc/evidencias/API.json",
+        "?? docs/pre_mcmc/evidencias/ambiente.json",
+        "?? docs/pre_mcmc/evidencias/contribuicoes.csv",
+        "?? docs/pre_mcmc/evidencias/convergencia.csv",
+        "?? docs/pre_mcmc/evidencias/decisao_500.json",
+        "?? docs/pre_mcmc/evidencias/momentos.csv",
+        "?? docs/pre_mcmc/evidencias/nao_midia.csv",
+        "?? docs/pre_mcmc/evidencias/parametros.csv",
+        "?? docs/pre_mcmc/evidencias/ppc_500.csv",
+        "?? docs/pre_mcmc/evidencias/pre_mcmc.diff",
+        "?? notebooks/07_MMM_ESPECIFICACAO_CONSOLIDADA.ipynb",
+        "?? src/consolidado.py",
+        "?? src/media_direct_v2.py",
+        "?? tests/ambiente_246.py",
+        "?? tests/test_contrato_246.py",
+        "?? tests/verificar_246.py"
+      ],
+      "index": "7d82d5016bdf0651500da75041187918cdc862b6f3336f132abd36728a03ee2b"
+    },
+    "final": {
+      "branch": "etapa-02-pre-mcmc",
+      "head": "27e8f94b3bd6ef93355ee92dc7a304d1b6d3c055",
+      "status": [
+        " M .gitignore",
+        " M .tcc-mmm-root",
+        " M README.md",
+        " M configs/agregacao_nacional.yaml",
+        " M configs/diagnosticos_posteriores.yaml",
+        " M configs/holdouts/holdout_geo_distribuido.csv",
+        " M configs/holdouts/holdout_manifest.json",
+        " M configs/holdouts/holdout_semanas_comuns.csv",
+        " M configs/sensibilidades.yaml",
+        " M configs/temporal_specifications.yaml",
+        " M configs/validacao_holdout.yaml",
+        " M constraints-tested.txt",
+        " M data/metadata/MERIDIAN_LICENSE",
+        " M data/metadata/execution.json",
+        " M data/metadata/meridian_run.json",
+        " M data/metadata/migration.json",
+        " M data/metadata/source.json",
+        " M data/metadata/validated_environment.txt",
+        " M data/processed/geo_time_panel.csv",
+        " M data/processed/national_weekly.csv",
+        " M data/raw/geo_all_channels.csv",
+        " M docs/AUDITORIA_PLANEJAMENTO_INTEGRADO.md",
+        " M docs/AUDIT_RESPONSE.md",
+        " M docs/COLAB_VALIDATION.md",
+        " M docs/CONSOLIDACAO_VALIDACAO.md",
+        " M docs/DIAGNOSTICO_TEMPORAL_COMPLEMENTAR.md",
+        " M docs/EDA_AUDIT_REPORT.md",
+        " M docs/EDA_DIDACTIC_GUIDE.md",
+        " M docs/MAPEAMENTO_EDA_PARA_TCC.md",
+        " M docs/MATRIZ_EXPERIMENTAL.md",
+        " M docs/PROTOCOLO_CIENTIFICO_INTEGRADO.md",
+        " M docs/VALIDACAO_PRESERVACAO_EDA.md",
+        " M docs/auditoria_migracao.md",
+        " M docs/channel_review.md",
+        " M docs/coverage.md",
+        " M docs/data_dictionary.md",
+        " M docs/decisions.md",
+        " M docs/decisoes_metodologicas.md",
+        " M docs/desenho_cientifico.md",
+        " M docs/eda_story.md",
+        " M docs/findings.md",
+        " M docs/methodology_eda.md",
+        " M docs/planejamento/meridian_api_audit.json",
+        " M docs/planejamento/preservation_manifest.json",
+        " M docs/planejamento/testes_planejamento.txt",
+        " M docs/proveniencia/alteracoes_portabilidade.json",
+        " M docs/proveniencia/ambiente_limpo.json",
+        " M docs/proveniencia/ambiente_validacao.json",
+        " M docs/proveniencia/comparacao_reexecucao.json",
+        " M docs/proveniencia/comparacao_temporal_isolada.json",
+        " M docs/proveniencia/execution_specification_historica.md",
+        " M docs/proveniencia/figuras_correspondencia_notebook.json",
+        " M docs/proveniencia/inventario_inicial.json",
+        " M docs/proveniencia/manifesto_migracao.json",
+        " M docs/proveniencia/reexecucao_integral.log",
+        " M docs/proveniencia/reexecucao_integral_manifesto.json",
+        " M docs/proveniencia/reexecucao_temporal_isolada_manifesto.json",
+        " M docs/proveniencia/referencias_auxiliares_capitulos_3_4.md",
+        " M docs/proveniencia/testes.txt",
+        " M docs/proveniencia/verificacao_fonte_oficial.json",
+        " M docs/reproducibilidade.md",
+        " M docs/validation.md",
+        " M notebooks/01_EDA_COMPLETA.ipynb",
+        " M outputs/figures/data_audit/missing_values.svg",
+        " M outputs/figures/data_audit/panel_completeness.svg",
+        " M outputs/figures/general/channel_activity.svg",
+        " M outputs/figures/general/kpi_distribution.svg",
+        " M outputs/figures/general/national_kpi.svg",
+        " M outputs/figures/general/spend_share.svg",
+        " M outputs/figures/geo/competitor_sales_control_geo_time.svg",
+        " M outputs/figures/geo/conversions_geo_time.svg",
+        " M outputs/figures/geo/geo_correlation.svg",
+        " M outputs/figures/geo/geo_time_r2.svg",
+        " M outputs/figures/geo/kpi_by_geo.svg",
+        " M outputs/figures/geo/kpi_concentration.svg",
+        " M outputs/figures/geo/kpi_pc_geo_time.svg",
+        " M outputs/figures/geo/kpi_per_capita.svg",
+        " M outputs/figures/geo/kpi_small_multiples.svg",
+        " M outputs/figures/geo/population_by_geo.svg",
+        " M outputs/figures/geo/population_kpi.svg",
+        " M outputs/figures/geo/sentiment_score_control_geo_time.svg",
+        " M outputs/figures/geo/variance_decomposition.svg",
+        " M outputs/figures/media_geo/Channel0_impression_geo_time.svg",
+        " M outputs/figures/media_geo/Channel0_impression_pc_geo_time.svg",
+        " M outputs/figures/media_geo/Channel0_population.svg",
+        " M outputs/figures/media_geo/Channel0_spend_geo_time.svg",
+        " M outputs/figures/media_geo/Channel0_spend_pc_geo_time.svg",
+        " M outputs/figures/media_geo/Channel1_impression_geo_time.svg",
+        " M outputs/figures/media_geo/Channel1_impression_pc_geo_time.svg",
+        " M outputs/figures/media_geo/Channel1_population.svg",
+        " M outputs/figures/media_geo/Channel1_spend_geo_time.svg",
+        " M outputs/figures/media_geo/Channel1_spend_pc_geo_time.svg",
+        " M outputs/figures/media_geo/Channel2_impression_geo_time.svg",
+        " M outputs/figures/media_geo/Channel2_impression_pc_geo_time.svg",
+        " M outputs/figures/media_geo/Channel2_population.svg",
+        " M outputs/figures/media_geo/Channel2_spend_geo_time.svg",
+        " M outputs/figures/media_geo/Channel2_spend_pc_geo_time.svg",
+        " M outputs/figures/media_geo/Channel3_impression_geo_time.svg",
+        " M outputs/figures/media_geo/Channel3_impression_pc_geo_time.svg",
+        " M outputs/figures/media_geo/Channel3_population.svg",
+        " M outputs/figures/media_geo/Channel3_spend_geo_time.svg",
+        " M outputs/figures/media_geo/Channel3_spend_pc_geo_time.svg",
+        " M outputs/figures/media_geo/Channel4_impression_geo_time.svg",
+        " M outputs/figures/media_geo/Channel4_impression_pc_geo_time.svg",
+        " M outputs/figures/media_geo/Channel4_population.svg",
+        " M outputs/figures/media_geo/Channel4_spend_geo_time.svg",
+        " M outputs/figures/media_geo/Channel4_spend_pc_geo_time.svg",
+        " M outputs/figures/media_geo/geo_allocation.svg",
+        " M outputs/figures/media_geo/media_mix.svg",
+        " M outputs/figures/media_geo/mix_deviations_pp.svg",
+        " M outputs/figures/media_geo/mix_stacked.svg",
+        " M outputs/figures/media_geo/spend_geo_channel.svg",
+        " M outputs/figures/media_geo/spend_per_capita.svg",
+        " M outputs/figures/media_geo/within_cv_distribution.svg",
+        " M outputs/figures/media_geo/within_geo_cv.svg",
+        " M outputs/figures/relationships/correlation_national.svg",
+        " M outputs/figures/relationships/correlation_overall.svg",
+        " M outputs/figures/relationships/correlation_two_way.svg",
+        " M outputs/figures/relationships/correlation_within.svg",
+        " M outputs/figures/relationships/lags.svg",
+        " M outputs/figures/relationships/readiness_dashboard.svg",
+        " M outputs/figures/relationships/vif.svg",
+        " M outputs/figures/temporal/Channel0_kpi_z.svg",
+        " M outputs/figures/temporal/Channel0_timeseries.svg",
+        " M outputs/figures/temporal/Channel1_kpi_z.svg",
+        " M outputs/figures/temporal/Channel1_timeseries.svg",
+        " M outputs/figures/temporal/Channel2_kpi_z.svg",
+        " M outputs/figures/temporal/Channel2_timeseries.svg",
+        " M outputs/figures/temporal/Channel3_kpi_z.svg",
+        " M outputs/figures/temporal/Channel3_timeseries.svg",
+        " M outputs/figures/temporal/Channel4_kpi_z.svg",
+        " M outputs/figures/temporal/Channel4_timeseries.svg",
+        " M outputs/figures/temporal/Organic_channel0_impression_distribution.svg",
+        " M outputs/figures/temporal/Organic_channel0_impression_time.svg",
+        " M outputs/figures/temporal/Promo_distribution.svg",
+        " M outputs/figures/temporal/Promo_time.svg",
+        " M outputs/figures/temporal/competitor_sales_control_distribution.svg",
+        " M outputs/figures/temporal/competitor_sales_control_time.svg",
+        " M outputs/figures/temporal/kpi_stl_52.svg",
+        " M outputs/figures/temporal/kpi_trend.svg",
+        " M outputs/figures/temporal/sentiment_score_control_distribution.svg",
+        " M outputs/figures/temporal/sentiment_score_control_time.svg",
+        " M outputs/logs/artifact_validation.json",
+        " M outputs/logs/cell_execution/00_data_audit.ipynb.log",
+        " M outputs/logs/cell_execution/01_eda_general.ipynb.log",
+        " M outputs/logs/cell_execution/02_eda_temporal.ipynb.log",
+        " M outputs/logs/cell_execution/03_eda_geo.ipynb.log",
+        " M outputs/logs/cell_execution/04_eda_media_geo.ipynb.log",
+        " M outputs/logs/cell_execution/05_eda_relationships.ipynb.log",
+        " M outputs/logs/cell_execution/06_meridian_official_eda.ipynb.log",
+        " M outputs/logs/cell_execution/07_eda_conclusions.ipynb.log",
+        " M outputs/logs/cell_execution/EDA_COMPLETE_COLAB.ipynb.log",
+        " M outputs/logs/execution.log",
+        " M outputs/logs/heatmap_axes.json",
+        " M outputs/logs/nbclient_attempt.txt",
+        " M outputs/logs/notebook_validation.json",
+        " M outputs/logs/pytest.txt",
+        " M outputs/logs/pytest_revision.txt",
+        " M outputs/logs/run_manifest.json",
+        " M outputs/reports/00_data_audit.md",
+        " M outputs/reports/01_eda_general.md",
+        " M outputs/reports/02_eda_temporal.md",
+        " M outputs/reports/03_eda_geo.md",
+        " M outputs/reports/04_eda_media_geo.md",
+        " M outputs/reports/05_eda_relationships.md",
+        " M outputs/reports/06_meridian_official_eda.md",
+        " M outputs/reports/07_eda_conclusions.md",
+        " M outputs/reports/meridian_eda_report.html",
+        " M outputs/tables/activity_intensity_summary.csv",
+        " M outputs/tables/activity_runs.csv",
+        " M outputs/tables/activity_streaks.csv",
+        " M outputs/tables/activity_support_by_geo.csv",
+        " M outputs/tables/channel_activity.csv",
+        " M outputs/tables/channel_geo_concentration.csv",
+        " M outputs/tables/channel_geo_interpretation.csv",
+        " M outputs/tables/channel_integrated_review.csv",
+        " M outputs/tables/channel_summary.csv",
+        " M outputs/tables/control_detailed_profile.csv",
+        " M outputs/tables/control_relationship_review.csv",
+        " M outputs/tables/control_temporal_summary.csv",
+        " M outputs/tables/correlation_national_pearson.csv",
+        " M outputs/tables/correlation_national_spearman.csv",
+        " M outputs/tables/correlation_overall_pearson.csv",
+        " M outputs/tables/correlation_overall_spearman.csv",
+        " M outputs/tables/correlation_summary.csv",
+        " M outputs/tables/correlation_two_way_pearson.csv",
+        " M outputs/tables/correlation_two_way_spearman.csv",
+        " M outputs/tables/correlation_within_pearson.csv",
+        " M outputs/tables/correlation_within_spearman.csv",
+        " M outputs/tables/cost_per_media_unit.csv",
+        " M outputs/tables/custom_official_scale_comparison.csv",
+        " M outputs/tables/custom_vs_meridian.csv",
+        " M outputs/tables/data_audit.csv",
+        " M outputs/tables/data_dictionary.csv",
+        " M outputs/tables/duplicate_summary.csv",
+        " M outputs/tables/exploratory_lags.csv",
+        " M outputs/tables/geo_allocation.csv",
+        " M outputs/tables/geo_cpmu.csv",
+        " M outputs/tables/geo_kpi_correlation.csv",
+        " M outputs/tables/geo_kpi_summary.csv",
+        " M outputs/tables/geo_media_summary.csv",
+        " M outputs/tables/geo_plot_selection.csv",
+        " M outputs/tables/geo_synchronization_pairs.csv",
+        " M outputs/tables/geo_synchronization_summary.csv",
+        " M outputs/tables/geo_time_r2.csv",
+        " M outputs/tables/geo_time_r2_per_capita.csv",
+        " M outputs/tables/impression_correlation_national_pearson.csv",
+        " M outputs/tables/impression_correlation_national_spearman.csv",
+        " M outputs/tables/impression_correlation_overall_pearson.csv",
+        " M outputs/tables/impression_correlation_overall_spearman.csv",
+        " M outputs/tables/impression_correlation_two_way_pearson.csv",
+        " M outputs/tables/impression_correlation_two_way_spearman.csv",
+        " M outputs/tables/impression_correlation_within_pearson.csv",
+        " M outputs/tables/impression_correlation_within_spearman.csv",
+        " M outputs/tables/kpi_acf.csv",
+        " M outputs/tables/kpi_concentration.csv",
+        " M outputs/tables/kpi_level_changes.csv",
+        " M outputs/tables/kpi_stl_52.csv",
+        " M outputs/tables/media_mix.csv",
+        " M outputs/tables/meridian_data_adequacy.csv",
+        " M outputs/tables/meridian_eda_checks.csv",
+        " M outputs/tables/meridian_warnings.csv",
+        " M outputs/tables/missing_by_channel.csv",
+        " M outputs/tables/missing_by_geo.csv",
+        " M outputs/tables/missing_by_time.csv",
+        " M outputs/tables/missing_summary.csv",
+        " M outputs/tables/national_cpmu.csv",
+        " M outputs/tables/national_descriptive.csv",
+        " M outputs/tables/national_timeseries.csv",
+        " M outputs/tables/national_zero_media_weeks.csv",
+        " M outputs/tables/official_check_geo_cost_per_media_unit_0_cost_media_unit_inconsistency_df.csv",
+        " M outputs/tables/official_check_geo_cost_per_media_unit_0_cost_per_media_unit_da.csv",
+        " M outputs/tables/official_check_geo_cost_per_media_unit_0_outlier_df.csv",
+        " M outputs/tables/official_check_geo_pairwise_corr_0_corr_matrix.csv",
+        " M outputs/tables/official_check_geo_pairwise_corr_0_extreme_corr_var_pairs.csv",
+        " M outputs/tables/official_check_geo_pairwise_corr_1_corr_matrix.csv",
+        " M outputs/tables/official_check_geo_pairwise_corr_1_extreme_corr_var_pairs.csv",
+        " M outputs/tables/official_check_geo_std_0_outlier_df.csv",
+        " M outputs/tables/official_check_geo_std_0_std_ds.csv",
+        " M outputs/tables/official_check_geo_std_1_outlier_df.csv",
+        " M outputs/tables/official_check_geo_std_1_std_ds.csv",
+        " M outputs/tables/official_check_geo_vif_0_outlier_df.csv",
+        " M outputs/tables/official_check_geo_vif_0_vif_da.csv",
+        " M outputs/tables/official_check_geo_vif_1_outlier_df.csv",
+        " M outputs/tables/official_check_geo_vif_1_vif_da.csv",
+        " M outputs/tables/official_check_national_cost_per_media_unit_0_cost_media_unit_inconsistency_df.csv",
+        " M outputs/tables/official_check_national_cost_per_media_unit_0_cost_per_media_unit_da.csv",
+        " M outputs/tables/official_check_national_cost_per_media_unit_0_outlier_df.csv",
+        " M outputs/tables/official_check_national_pairwise_corr_0_corr_matrix.csv",
+        " M outputs/tables/official_check_national_pairwise_corr_0_extreme_corr_var_pairs.csv",
+        " M outputs/tables/official_check_national_std_0_outlier_df.csv",
+        " M outputs/tables/official_check_national_std_0_std_ds.csv",
+        " M outputs/tables/official_check_national_std_1_outlier_df.csv",
+        " M outputs/tables/official_check_national_std_1_std_ds.csv",
+        " M outputs/tables/official_check_national_vif_0_outlier_df.csv",
+        " M outputs/tables/official_check_national_vif_0_vif_da.csv",
+        " M outputs/tables/official_check_overall_kpi_invariability_0_kpi_da.csv",
+        " M outputs/tables/official_check_overall_kpi_invariability_0_kpi_stdev.csv",
+        " M outputs/tables/official_check_population_corr_raw_media_0_correlation_ds.csv",
+        " M outputs/tables/official_check_population_corr_scaled_treatment_control_0_correlation_ds.csv",
+        " M outputs/tables/official_check_variable_geo_time_collinearity_0_rsquared_ds.csv",
+        " M outputs/tables/official_correlation_reconciliation.csv",
+        " M outputs/tables/official_cpmu_cases_geo.csv",
+        " M outputs/tables/official_cpmu_cases_national.csv",
+        " M outputs/tables/official_outlier_cases.csv",
+        " M outputs/tables/official_outlier_reconciliation.csv",
+        " M outputs/tables/official_outlier_selected_cases.csv",
+        " M outputs/tables/official_r2_reconciliation.csv",
+        " M outputs/tables/official_review_resolution.csv",
+        " M outputs/tables/official_thresholds.csv",
+        " M outputs/tables/official_vif_reconciliation.csv",
+        " M outputs/tables/outlier_case_review.csv",
+        " M outputs/tables/outlier_case_windows.csv",
+        " M outputs/tables/outlier_coincidence.csv",
+        " M outputs/tables/outlier_group_review.csv",
+        " M outputs/tables/outliers.csv",
+        " M outputs/tables/per_capita_panel.csv",
+        " M outputs/tables/population_kpi_correlation.csv",
+        " M outputs/tables/population_media_correlation.csv",
+        " M outputs/tables/population_summary.csv",
+        " M outputs/tables/predictor_kpi_comparison.csv",
+        " M outputs/tables/readiness_actions.csv",
+        " M outputs/tables/readiness_report.csv",
+        " M outputs/tables/spend_correlation_national_pearson.csv",
+        " M outputs/tables/spend_correlation_national_spearman.csv",
+        " M outputs/tables/spend_correlation_overall_pearson.csv",
+        " M outputs/tables/spend_correlation_overall_spearman.csv",
+        " M outputs/tables/spend_correlation_two_way_pearson.csv",
+        " M outputs/tables/spend_correlation_two_way_spearman.csv",
+        " M outputs/tables/spend_correlation_within_pearson.csv",
+        " M outputs/tables/spend_correlation_within_spearman.csv",
+        " M outputs/tables/spend_share.csv",
+        " M outputs/tables/substantive_pair_comparison.csv",
+        " M outputs/tables/temporal_interpretation.csv",
+        " M outputs/tables/vif_summary.csv",
+        " M outputs/tables/within_between_variance.csv",
+        " M outputs/tables/within_geo_cv.csv",
+        " M outputs/temporal_complement/logs/tc_execution_manifest.json",
+        " M outputs/temporal_complement/reports/DIAGNOSTICO_TEMPORAL_COMPLEMENTAR.md",
+        " M outputs/temporal_complement/tables/tc_geo_media_persistence.csv",
+        " M outputs/temporal_complement/tables/tc_geo_trend_profile.csv",
+        " M outputs/temporal_complement/tables/tc_geo_trend_summary.csv",
+        " M outputs/temporal_complement/tables/tc_instability_windows.csv",
+        " M outputs/temporal_complement/tables/tc_kpi_pacf.csv",
+        " M outputs/temporal_complement/tables/tc_mapeamento_tcc.csv",
+        " M outputs/temporal_complement/tables/tc_media_persistence_summary.csv",
+        " M outputs/temporal_complement/tables/tc_media_temporal_persistence.csv",
+        " M outputs/temporal_complement/tables/tc_rolling_statistics.csv",
+        " M outputs/temporal_complement/tables/tc_seasonality_diagnostic.csv",
+        " M outputs/temporal_complement/tables/tc_seasonality_summary.csv",
+        " M outputs/temporal_complement/tables/tc_stationarity_geo.csv",
+        " M outputs/temporal_complement/tables/tc_stationarity_national.csv",
+        " M outputs/temporal_complement/tables/tc_stationarity_summary.csv",
+        " M outputs/temporal_complement/tables/tc_temporal_acf_summary.csv",
+        " M requirements-planning.txt",
+        " M requirements-temporal.txt",
+        " M requirements.txt",
+        " M scripts/compare_runs.py",
+        " M scripts/execute_notebook.py",
+        " M scripts/export_editorial.py",
+        " M scripts/prepare_planning.py",
+        " M scripts/render_experiment_matrix.py",
+        " M src/planning.py",
+        "AM src/pre_mcmc.py",
+        " M tcc/01_introducao.md",
+        " M tcc/02_referencial_teorico.md",
+        " M tcc/03_material_e_metodos.md",
+        " M tcc/04_resultados_eda.md",
+        " M tcc/referencias.md",
+        " M tests/test_integrity.py",
+        "A  tests/test_meridian_pre_mcmc.py",
+        " M tests/test_planning.py",
+        "?? configs/constraints-pre-mcmc.txt",
+        "?? configs/pre_mcmc.json",
+        "?? docs/pre_mcmc/ETAPA_02_4_6_ESPECIFICACAO_CIENTIFICA.md",
+        "?? docs/pre_mcmc/ETAPA_02_4_6_HANDOFF_CONVERSA_CENTRAL.md",
+        "?? docs/pre_mcmc/ETAPA_02_4_6_INVENTARIO_ALTERACOES.json",
+        "?? docs/pre_mcmc/ETAPA_02_4_6_MAPA_APROVEITAMENTO_TCC.md",
+        "?? docs/pre_mcmc/ETAPA_02_4_6_MATRIZ_DECISOES.csv",
+        "?? docs/pre_mcmc/ETAPA_02_4_6_PLANO_ESTIMACAO_POSTERIOR.md",
+        "?? docs/pre_mcmc/ETAPA_02_4_6_RELATORIO_CONSOLIDACAO.md",
+        "?? docs/pre_mcmc/ETAPA_02_4_7_AUDITORIA_PEDAGOGICA.csv",
+        "?? docs/pre_mcmc/ETAPA_02_4_7_INVENTARIO.json",
+        "?? docs/pre_mcmc/ETAPA_02_4_7_RASTREABILIDADE_CIENTIFICA.csv",
+        "?? docs/pre_mcmc/ETAPA_02_4_7_RELATORIO_CONSOLIDACAO.md",
+        "?? docs/pre_mcmc/evidencias/241_resumo.md",
+        "?? docs/pre_mcmc/evidencias/242_relatorio.md",
+        "?? docs/pre_mcmc/evidencias/242_resumo.md",
+        "?? docs/pre_mcmc/evidencias/243_resumo.md",
+        "?? docs/pre_mcmc/evidencias/2451_resumo.md",
+        "?? docs/pre_mcmc/evidencias/API.json",
+        "?? docs/pre_mcmc/evidencias/ambiente.json",
+        "?? docs/pre_mcmc/evidencias/contribuicoes.csv",
+        "?? docs/pre_mcmc/evidencias/convergencia.csv",
+        "?? docs/pre_mcmc/evidencias/decisao_500.json",
+        "?? docs/pre_mcmc/evidencias/momentos.csv",
+        "?? docs/pre_mcmc/evidencias/nao_midia.csv",
+        "?? docs/pre_mcmc/evidencias/parametros.csv",
+        "?? docs/pre_mcmc/evidencias/ppc_500.csv",
+        "?? docs/pre_mcmc/evidencias/pre_mcmc.diff",
+        "?? notebooks/02_MMM_PRE_MCMC_COMPLETO.ipynb",
+        "?? notebooks/07_MMM_ESPECIFICACAO_CONSOLIDADA.ipynb",
+        "?? src/consolidado.py",
+        "?? src/media_direct_v2.py",
+        "?? tests/ambiente_246.py",
+        "?? tests/test_contrato_246.py",
+        "?? tests/verificar_246.py"
+      ],
+      "index": "7d82d5016bdf0651500da75041187918cdc862b6f3336f132abd36728a03ee2b"
+    },
+    "resumo_inicial": {
+      " M": 330,
+      "AM": 1,
+      "A ": 1,
+      "??": 30
+    },
+    "resumo_final": {
+      " M": 330,
+      "AM": 1,
+      "A ": 1,
+      "??": 35
+    },
+    "index": "SHA256 da saída de git ls-files -s",
+    "zip_ignorado": true
+  },
+  "criados": {
+    "notebooks/02_MMM_PRE_MCMC_COMPLETO.ipynb": {
+      "bytes": 1071918,
+      "sha256": "7deb05e30dbffc255e876591b679de7d7530d5f0d87f8bc61af3665150b87b9c"
+    },
+    "docs/pre_mcmc/ETAPA_02_4_7_RELATORIO_CONSOLIDACAO.md": {
+      "bytes": 13003,
+      "sha256": "9bd55e6e12617f1f2fe4e3f051b069b46059ba936fdb3cbc71539f1a3d22a27d"
+    },
+    "docs/pre_mcmc/ETAPA_02_4_7_RASTREABILIDADE_CIENTIFICA.csv": {
+      "bytes": 40084,
+      "sha256": "3b988bc3dacfa3ba09dc333dc8446851c4ec1b6f8d16274eb9beb4805df17db8"
+    },
+    "docs/pre_mcmc/ETAPA_02_4_7_AUDITORIA_PEDAGOGICA.csv": {
+      "bytes": 7816,
+      "sha256": "022a50bffee827e293d2bc5299e0894f00f3a1c2b3988194cbae190b07473c01"
+    },
+    "docs/pre_mcmc/ETAPA_02_4_7_INVENTARIO.json": {
+      "bytes": 165746,
+      "sha256": "MANIFESTO_SHA256.txt dentro do ZIP"
+    },
+    "ETAPA_02_4_7_ENTREGA.zip": {
+      "bytes": "comunicado na entrega",
+      "sha256": "comunicado na entrega, fora do contêiner"
+    }
+  },
+  "membro_exclusivo_do_pacote": "MANIFESTO_SHA256.txt · hashes dos cinco artefatos, sem autorreferência",
+  "preservados_repositorio": {
+    ".gitignore": {
+      "bytes": 118,
+      "sha256": "7fc8aac2db734ddf24390835cd48946cdff1275015c4577f0d693a7cbb84a70d"
+    },
+    ".tcc-mmm-root": {
+      "bytes": 25,
+      "sha256": "6708b775e6110ab90d94ee7b96a752d8ac50fd7b1313904a86e7b052e5788ad7"
+    },
+    "ETAPA_02_4_6_DEPENDENCIAS.zip": {
+      "bytes": 416694,
+      "sha256": "391ef63a8937ff4b78d8b530e9bd2178a6ecd143feb880b4ddca0c5f495fc3b8"
+    },
+    "ETAPA_02_4_6_ENTREGA.zip": {
+      "bytes": 545160,
+      "sha256": "b12702ec2075d74529ea97d79fd23a102387cff10b00da7770bfab33c4c0652a"
+    },
+    "README.md": {
+      "bytes": 7415,
+      "sha256": "44cd70d1c7368bb0d37b8416064be12a274116d8dcc5aec3da6b467e1aa70098"
+    },
+    "colab/00_VALIDAR_AMBIENTE.ipynb": {
+      "bytes": 11494,
+      "sha256": "83c507162334b6b30c63bcb97ca064542b5299c7e2566e0af023c2a7b3659857"
+    },
+    "colab/01_VALIDAR_EDA.ipynb": {
+      "bytes": 26038,
+      "sha256": "bfc242185ff3527899f55178e774f6f6b75550b830a0518deb82dc90835673f6"
+    },
+    "configs/agregacao_nacional.yaml": {
+      "bytes": 1294,
+      "sha256": "d56b1767fa4624ce86a2beff0708a24bdcbf7e63e2ee853f9bd7e71fd9441a4b"
+    },
+    "configs/constraints-pre-mcmc.txt": {
+      "bytes": 512,
+      "sha256": "a32f65f28f3c258017820a33f2635fb13f8fe0c00f53c88c3f6e2851f2a722f5"
+    },
+    "configs/diagnosticos_posteriores.yaml": {
+      "bytes": 2843,
+      "sha256": "5eef7bc15ff033b9df7eb3f55a6d841da675ea2fb2155586c9e158eb29a55477"
+    },
+    "configs/holdouts/holdout_geo_distribuido.csv": {
+      "bytes": 146970,
+      "sha256": "47543a6d8641d3470b78bc0d99eb7a231884f7f0acec795ef9346e8ed738ad49"
+    },
+    "configs/holdouts/holdout_manifest.json": {
+      "bytes": 10669,
+      "sha256": "cabe857b28fcf8e3d0831d9f5221c908eddb3fcba42719e25eb483b4d396f62e"
+    },
+    "configs/holdouts/holdout_semanas_comuns.csv": {
+      "bytes": 3724,
+      "sha256": "895aa79d6ab4052db2d80c0c5b506ad7b9f52f539311854414269f83b0fd709e"
+    },
+    "configs/pre_mcmc.json": {
+      "bytes": 27624,
+      "sha256": "585a03550689788a7df2ed0849a2aeb18aa5b9ccd89822e5f80fb7716d5faa9e"
+    },
+    "configs/sensibilidades.yaml": {
+      "bytes": 24037,
+      "sha256": "4fcdc8da02d312048176fdf5fe6349a4ac8146075e59ea23e9de0ff7747d96b9"
+    },
+    "configs/temporal_specifications.yaml": {
+      "bytes": 6249,
+      "sha256": "ad9f3e48226a6e318b243d5dd236616335480f71139e087e821070876b9de4bb"
+    },
+    "configs/validacao_holdout.yaml": {
+      "bytes": 2447,
+      "sha256": "d975f7011cb5f73145b464d3d0f1ee902ce8b1ad052555042c89a72c2a886ece"
+    },
+    "constraints-tested.txt": {
+      "bytes": 2095,
+      "sha256": "509b041572d48d7d6b7ea2455da6f7ac36b867baf47eaa91957c5fdcd673d307"
+    },
+    "data/metadata/MERIDIAN_LICENSE": {
+      "bytes": 11558,
+      "sha256": "49bbe9114e49214df2ccc324cb3ac8d1d1aa1c3a0947f94c286765e86647b32e"
+    },
+    "data/metadata/execution.json": {
+      "bytes": 527,
+      "sha256": "ed4fd396e734d4d86d620f47bfb58f7b7c3cd22ebc83288f60c08b2d6f72136b"
+    },
+    "data/metadata/meridian_run.json": {
+      "bytes": 323,
+      "sha256": "a518abcd24ff8b8bc12823c02f2651f282abb1822353c279e7789daa5840c98e"
+    },
+    "data/metadata/migration.json": {
+      "bytes": 2305,
+      "sha256": "967d437f634f778b1165e504bdb321f5f16a96cecc481acb3f1a0e4fd4fe072d"
+    },
+    "data/metadata/source.json": {
+      "bytes": 522,
+      "sha256": "1717c81d045c5f5d5a5b223b25c4cdfc41750403182a956084a5e78b22a24443"
+    },
+    "data/metadata/validated_environment.txt": {
+      "bytes": 1967,
+      "sha256": "f97a44b4e021f39e935c05b7d501abba80cd19262b707b46fa4d18aab9911a48"
+    },
+    "data/processed/geo_time_panel.csv": {
+      "bytes": 973189,
+      "sha256": "0fcbce30c0abae9ef8c9551842fdbe93fac87647f9d4692573b6571a8eeb7d19"
+    },
+    "data/processed/national_weekly.csv": {
+      "bytes": 36069,
+      "sha256": "e3fa6c12ea1b6acd5be13e71c7df0ee0021fff725daa57f96a0d5401c4c4f47b"
+    },
+    "data/raw/geo_all_channels.csv": {
+      "bytes": 972738,
+      "sha256": "9e64d7b41fd4fcbbf72f83c897ea7f668c24e9d1732f53cd2f9ff71ae97c544c"
+    },
+    "docs/AUDITORIA_PLANEJAMENTO_INTEGRADO.md": {
+      "bytes": 10597,
+      "sha256": "4acf497944060c26ac081ce32921245c563fa38ab0b23255af6042bc3b4422e2"
+    },
+    "docs/AUDIT_RESPONSE.md": {
+      "bytes": 5910,
+      "sha256": "dc20a2cb71f390983e6fb1cbf65d3e953c65a26e2de87d2792e9e947fbd08fe9"
+    },
+    "docs/COLAB_VALIDATION.md": {
+      "bytes": 1020,
+      "sha256": "a6468c5681864fb9a0aae240668e2bb11c1f6956d04c5fbe451e00f7f6e670e3"
+    },
+    "docs/CONSOLIDACAO_VALIDACAO.md": {
+      "bytes": 763,
+      "sha256": "735c418559847c0e3b334aee8f4c2908e68de35c0711b55b86ada3023b47ef75"
+    },
+    "docs/DIAGNOSTICO_TEMPORAL_COMPLEMENTAR.md": {
+      "bytes": 10201,
+      "sha256": "d91041f1b96c65452d1c682a666c73aca4866ab45237dc4b858341eb41f0a61d"
+    },
+    "docs/EDA_AUDIT_REPORT.md": {
+      "bytes": 75841,
+      "sha256": "3ec2b26c0c896c2afe965152565afa37824336561dff0e9709a80caa746b0ad4"
+    },
+    "docs/EDA_DIDACTIC_GUIDE.md": {
+      "bytes": 89893,
+      "sha256": "bbf4e2fff1530102706a330d849ecb1229a6a40adf79517eaabe683511c98df4"
+    },
+    "docs/MAPEAMENTO_EDA_PARA_TCC.md": {
+      "bytes": 4180,
+      "sha256": "d44fe267526a754cca5dd33962335eb6b9430d3383ba07206d577b115f2d2d4f"
+    },
+    "docs/MATRIZ_EXPERIMENTAL.md": {
+      "bytes": 22524,
+      "sha256": "54394d46350877f4f5883bc42b6c7745d36c76b13e4c608abace8ef11477ef52"
+    },
+    "docs/PROTOCOLO_CIENTIFICO_INTEGRADO.md": {
+      "bytes": 25475,
+      "sha256": "a28772dd9ad2ca1ab6ba0ef1b21b1984d877b19f32a392d134713d6f00471b6f"
+    },
+    "docs/VALIDACAO_EDA_COLAB.md": {
+      "bytes": 5934,
+      "sha256": "fa3436e8fabf8d9cd402ea01763bce14316e39f663924e708e89b25b970c1a77"
+    },
+    "docs/VALIDACAO_PRESERVACAO_EDA.md": {
+      "bytes": 4707,
+      "sha256": "11a0001ed57dbe702e24cc64836f7737343c3f1fca99f8958185b947ad1ccda4"
+    },
+    "docs/auditoria_migracao.md": {
+      "bytes": 6257,
+      "sha256": "ffe317cea539bf468b12ada3f8568e3670507ac64fca0ebe79603bb319f277b2"
+    },
+    "docs/channel_review.md": {
+      "bytes": 14392,
+      "sha256": "3c1a66f78c0e54c87cbb76472f88601fc746e1037728e024ae7b5c3b9e239a69"
+    },
+    "docs/coverage.md": {
+      "bytes": 3461,
+      "sha256": "16731c0813a1e5bba5a47135f9408501ed0aec451a67e9b63170e18a4fe24ee0"
+    },
+    "docs/data_dictionary.md": {
+      "bytes": 5659,
+      "sha256": "76a6cd9cd3253a1c22681fc4d649c91bef6a6f43b8498632af554f7a7eee0e9b"
+    },
+    "docs/decisions.md": {
+      "bytes": 3921,
+      "sha256": "be8e0f3e118980cc8dc300f36ff0760dc77f8d8f204f5f8b647b0d79e881d00c"
+    },
+    "docs/decisoes_metodologicas.md": {
+      "bytes": 6157,
+      "sha256": "d6c94c15e86a741a236ce7d7e72b38ccd39ca6ec321d5e3354ed9174c51e4e6a"
+    },
+    "docs/desenho_cientifico.md": {
+      "bytes": 3119,
+      "sha256": "1333aff668d3fcf9d6b0a611cbe7559162bb53653f5276c870206414330f424b"
+    },
+    "docs/eda_story.md": {
+      "bytes": 23009,
+      "sha256": "7a90625232add5b41e061e249e4ba3677a4f101791391877deb5adb5fb125ec2"
+    },
+    "docs/findings.md": {
+      "bytes": 9451,
+      "sha256": "a7044b19280fb68c073ad1c9b95eaa3e8bbd277957c1d9cc6232375ca9bebe5b"
+    },
+    "docs/methodology_eda.md": {
+      "bytes": 9739,
+      "sha256": "ca84ec070f021317cae6d2d29576a13eace86c4bdaa8728e045dfd8e792b49e4"
+    },
+    "docs/planejamento/meridian_api_audit.json": {
+      "bytes": 3219,
+      "sha256": "cd15f705b0c8a7419f75a086875d354b49cd547f5d592159f3ce2879767f737c"
+    },
+    "docs/planejamento/preservation_manifest.json": {
+      "bytes": 43342,
+      "sha256": "887ffa4b6715201f2c66f184d18cf7ead1a01bbb3f0a03786b096115ec999a23"
+    },
+    "docs/planejamento/testes_planejamento.txt": {
+      "bytes": 469,
+      "sha256": "0c5b393279eb32fc2b4f920649850c1293a8737ba08d8390e63f069886da6128"
+    },
+    "docs/pre_mcmc/ETAPA_02_4_6_ESPECIFICACAO_CIENTIFICA.md": {
+      "bytes": 13323,
+      "sha256": "dd662ab90040fb45dcec10fc2143e2b8d5bd5cbd028693e1a0c3f6bdb530a284"
+    },
+    "docs/pre_mcmc/ETAPA_02_4_6_HANDOFF_CONVERSA_CENTRAL.md": {
+      "bytes": 17183,
+      "sha256": "dbdb04fe6007966a8ee3b2b32b87b34166d21563433b4e038d73a257a83ed343"
+    },
+    "docs/pre_mcmc/ETAPA_02_4_6_INVENTARIO_ALTERACOES.json": {
+      "bytes": 164823,
+      "sha256": "932299e90bac8e7cd5789a637b5af81f20736afb65a661a6b6bc521edef4604e"
+    },
+    "docs/pre_mcmc/ETAPA_02_4_6_MAPA_APROVEITAMENTO_TCC.md": {
+      "bytes": 2497,
+      "sha256": "48b9a27ce15ed5cb74a471908e95468ec84c020f08888e3acac1c0d6d5a40a0f"
+    },
+    "docs/pre_mcmc/ETAPA_02_4_6_MATRIZ_DECISOES.csv": {
+      "bytes": 4588,
+      "sha256": "971b408b345f24f36ea19c04fa932cb0f2709752619ce1fa6b916a28c1313ce0"
+    },
+    "docs/pre_mcmc/ETAPA_02_4_6_PLANO_ESTIMACAO_POSTERIOR.md": {
+      "bytes": 8950,
+      "sha256": "a72e2e94d754574d4c89554b7054393692d5614f0fb95fda8e1012dd74075e4a"
+    },
+    "docs/pre_mcmc/ETAPA_02_4_6_RELATORIO_CONSOLIDACAO.md": {
+      "bytes": 14655,
+      "sha256": "a518d3644ef93c1cc7b42b6247c8d1648582d7c283702b871bfdcd41be5ecbbf"
+    },
+    "docs/pre_mcmc/evidencias/241_resumo.md": {
+      "bytes": 633,
+      "sha256": "aee135c322bad05f3b3fe27d48174db2f4bd78335d8d31bc572f0b7e67a231aa"
+    },
+    "docs/pre_mcmc/evidencias/242_relatorio.md": {
+      "bytes": 11486,
+      "sha256": "0cff79a9790ccdac2adbbf0c408578d58de39108641dc50230481f89d97e9d3e"
+    },
+    "docs/pre_mcmc/evidencias/242_resumo.md": {
+      "bytes": 931,
+      "sha256": "3a48f72fc2458e9f7f872a5b4eac08c29972b51473a2b88a7d7b1719fb4708ab"
+    },
+    "docs/pre_mcmc/evidencias/243_resumo.md": {
+      "bytes": 1950,
+      "sha256": "2350e96226ced0a8b7da974eb589e83dc58d1dc4a57286e9db469370b52b8ee1"
+    },
+    "docs/pre_mcmc/evidencias/2451_resumo.md": {
+      "bytes": 3926,
+      "sha256": "fbd4f69734bbde400b632da93bc8cd735c682a4872d98865461e22a04997ea22"
+    },
+    "docs/pre_mcmc/evidencias/API.json": {
+      "bytes": 4245,
+      "sha256": "3707a0de4530e076633be0bb44b6c7d62a92f4d257f9fc3836149e02e216429f"
+    },
+    "docs/pre_mcmc/evidencias/ambiente.json": {
+      "bytes": 8558,
+      "sha256": "bee250de3de1b9e36910b34860619a874c98102494f68699423d3db20a982887"
+    },
+    "docs/pre_mcmc/evidencias/contribuicoes.csv": {
+      "bytes": 3429,
+      "sha256": "4915330be6c1052154dab8f9ba96a2c4d05ed7719148f697eb67c0a2b892306e"
+    },
+    "docs/pre_mcmc/evidencias/convergencia.csv": {
+      "bytes": 3130,
+      "sha256": "2f3960a7721a846631e1476db961d1e28b40021656f8d7e1918461c5a52d0e8c"
+    },
+    "docs/pre_mcmc/evidencias/decisao_500.json": {
+      "bytes": 73,
+      "sha256": "9937b15f97a5366efb5a0e8690c410b5648ff7c04b5b4623c0bb241a334a95c0"
+    },
+    "docs/pre_mcmc/evidencias/momentos.csv": {
+      "bytes": 4111,
+      "sha256": "b44ba7a81babfa62009fa365f0c253ae63fe7cf425de8d17b25c04b815d86534"
+    },
+    "docs/pre_mcmc/evidencias/nao_midia.csv": {
+      "bytes": 873,
+      "sha256": "cb2568b31d0176141429dff625ec4c753730c36cc41aab313f7ed880f7671eb9"
+    },
+    "docs/pre_mcmc/evidencias/parametros.csv": {
+      "bytes": 1209,
+      "sha256": "8f402838f006b4f624d42451ff9e8ac5d4bd364120587ba66ef3ae4bcc5b881a"
+    },
+    "docs/pre_mcmc/evidencias/ppc_500.csv": {
+      "bytes": 14141,
+      "sha256": "5eb1e2c039d3e3140b26418699243d0790f44e09eb9eca683935b93d23d1d815"
+    },
+    "docs/pre_mcmc/evidencias/pre_mcmc.diff": {
+      "bytes": 3809,
+      "sha256": "6e8d7ddda8d0084edf52ab96b1fe1603a10e4db9a10bb032002fd1c1949287ad"
+    },
+    "docs/proveniencia/alteracoes_portabilidade.json": {
+      "bytes": 59859,
+      "sha256": "40930f620184af2f5fca074256c0d3ab76fba28e58557b4deb0583084af047a4"
+    },
+    "docs/proveniencia/ambiente_limpo.json": {
+      "bytes": 3449,
+      "sha256": "b0843fd671b95fdff3ddd28f0549beb8173048ae08f35a871d7400a2d6daddc0"
+    },
+    "docs/proveniencia/ambiente_validacao.json": {
+      "bytes": 2811,
+      "sha256": "f0c4281137fe38e7ec4d3ba19d9a1b06e09dcd961122f7dcc877caa636e9562b"
+    },
+    "docs/proveniencia/comparacao_reexecucao.json": {
+      "bytes": 18477,
+      "sha256": "7d160fa442dcaa41ceca05566ec65673712a0bf0dfd063568d187c74cae9b4f6"
+    },
+    "docs/proveniencia/comparacao_temporal_isolada.json": {
+      "bytes": 1491,
+      "sha256": "e2bfa06acd996b6c7ccbb6403f01618c12cb0be3e349c8f7939a9af4f5e733e5"
+    },
+    "docs/proveniencia/execution_specification_historica.md": {
+      "bytes": 42838,
+      "sha256": "61c803c59fc3998db343b7f91923a5a69b483c0a8d0d3a83bdcedb681b63a9f6"
+    },
+    "docs/proveniencia/figuras_correspondencia_notebook.json": {
+      "bytes": 1695,
+      "sha256": "4e92835a0bce54122a522492ae33d83e8de2b136cd4b68a980abba81ad693b96"
+    },
+    "docs/proveniencia/inventario_inicial.json": {
+      "bytes": 59276,
+      "sha256": "acc082440d630b2197986dd87c6cede31ab702c141b501684cfb33470d7de412"
+    },
+    "docs/proveniencia/manifesto_migracao.json": {
+      "bytes": 116825,
+      "sha256": "ca3f6f0b0ff66b6971b8d1c3a88fff978948669b1781a329e59c250fe93ab476"
+    },
+    "docs/proveniencia/notebook_original.json.gz": {
+      "bytes": 7167689,
+      "sha256": "a338ef344bc169e96be6952e9b291d6c3dba18434149554c37bbc34e65627c9c"
+    },
+    "docs/proveniencia/reexecucao_integral.log": {
+      "bytes": 2352,
+      "sha256": "93fd3dcefeec36ff6133a8a80ec156acd0c01814ffbe39cbc1f5f749ef74c4b1"
+    },
+    "docs/proveniencia/reexecucao_integral_manifesto.json": {
+      "bytes": 71519,
+      "sha256": "ed11cac24ea85bf3ce4c97e5272969c46eee94cfa1dfdd23777c55c9cef4ed87"
+    },
+    "docs/proveniencia/reexecucao_temporal_isolada_manifesto.json": {
+      "bytes": 4316,
+      "sha256": "112b73f6be36ed1b278e2a7036d07006442032a10081538766aafdbcc63cf637"
+    },
+    "docs/proveniencia/referencias_auxiliares_capitulos_3_4.md": {
+      "bytes": 1227,
+      "sha256": "49fed013611a08cbe3e04d489d7f3e2d5fae608bf2ba5985e400be70252fdc86"
+    },
+    "docs/proveniencia/testes.txt": {
+      "bytes": 100,
+      "sha256": "6d2c060178a0903464f786e4e39f66db1f2212ab7637e88231fddfeaf4f5d99c"
+    },
+    "docs/proveniencia/verificacao_fonte_oficial.json": {
+      "bytes": 367,
+      "sha256": "f00c5775d382c516e01fc6133d57d6c7694e3ecab396b4f6e027e7e0b3fb2f13"
+    },
+    "docs/reproducibilidade.md": {
+      "bytes": 5820,
+      "sha256": "1775ee6724b6f3d5b37efc5101c67ebe4f2e1a6043f897226c276abd3dd974d9"
+    },
+    "docs/validation.md": {
+      "bytes": 3090,
+      "sha256": "3ea10ce0e23548f4393887dbfe30483361a333889eca8510d731d5784b2d70f3"
+    },
+    "notebooks/01_EDA_COMPLETA.ipynb": {
+      "bytes": 11993560,
+      "sha256": "430ae129fee4d5edb134b2bc6010130bc1f0165c0c9521189fd3159ac91566d3"
+    },
+    "notebooks/07_MMM_ESPECIFICACAO_CONSOLIDADA.ipynb": {
+      "bytes": 11318,
+      "sha256": "90fe2c20224fb3f600d9e5a713bf0541602ec83450d89d04ec607982236a3367"
+    },
+    "outputs/figures/data_audit/missing_values.svg": {
+      "bytes": 20103,
+      "sha256": "f025d9a3b5cdf56d6fade79ffa40161808ae5ec8204a139778a75a4ce21ef76a"
+    },
+    "outputs/figures/data_audit/panel_completeness.svg": {
+      "bytes": 53218,
+      "sha256": "d9e8c7e3fe84efec80f4bd7936c14bc01dfe9e56a0277f53baf45ad453860a7a"
+    },
+    "outputs/figures/general/channel_activity.svg": {
+      "bytes": 10656,
+      "sha256": "bf3a8b005a229ee1dc5024c4dea7dfef385803f5b39e83f6d36c9afaa5a575c3"
+    },
+    "outputs/figures/general/kpi_distribution.svg": {
+      "bytes": 24117,
+      "sha256": "b5620c097637275e23303f852b9d7f5009b2e8118921547bba8d9199c4506bd4"
+    },
+    "outputs/figures/general/national_kpi.svg": {
+      "bytes": 24319,
+      "sha256": "5c65d33a456d629c68d789eb7f8327a605fff1b1680c2820eaa973460bb3e487"
+    },
+    "outputs/figures/general/spend_share.svg": {
+      "bytes": 12308,
+      "sha256": "a1004d12818df9aa70c80e3095338e8bb1c29d6c69668f4acfc8b6868f238f96"
+    },
+    "outputs/figures/geo/competitor_sales_control_geo_time.svg": {
+      "bytes": 96933,
+      "sha256": "d4a0f0694e5067128d322988e2a91b37a9cd0aa3034beffd37b324ad643bc210"
+    },
+    "outputs/figures/geo/conversions_geo_time.svg": {
+      "bytes": 92837,
+      "sha256": "10e61dbba702f89b98de234ee75a1410bfccaff345c6bb5363297900555b0c04"
+    },
+    "outputs/figures/geo/geo_correlation.svg": {
+      "bytes": 84996,
+      "sha256": "fb0fb1d26cba7639f9d5d2bbd3ff2d100683194c785eb7937263aaa47446f381"
+    },
+    "outputs/figures/geo/geo_time_r2.svg": {
+      "bytes": 24813,
+      "sha256": "ced928feef043663b466e115ee819368a114beb710bfa12334954668d6ccf52c"
+    },
+    "outputs/figures/geo/kpi_by_geo.svg": {
+      "bytes": 37070,
+      "sha256": "07bf8dab6fc51ab4683b88ca0e5824f477d009780cc3b780ab995b733c0861e5"
+    },
+    "outputs/figures/geo/kpi_concentration.svg": {
+      "bytes": 13630,
+      "sha256": "80a82656e6b2304ed69a506178512c031a160bee0c6bf39080fe43b0843ead5b"
+    },
+    "outputs/figures/geo/kpi_pc_geo_time.svg": {
+      "bytes": 95402,
+      "sha256": "39a29d747f2e53e9281c9c0f2565976c206510d57328f92960317a5f12ff7572"
+    },
+    "outputs/figures/geo/kpi_per_capita.svg": {
+      "bytes": 36145,
+      "sha256": "492a09e0e96b021ec2a8a5e7b0e8f19d03d703aaa7156e8ed0acb9fa08469369"
+    },
+    "outputs/figures/geo/kpi_small_multiples.svg": {
+      "bytes": 65561,
+      "sha256": "83039009f25e6cef3011e093b65365fcca6dfc6ff624df2c768ca3cfb174a1d0"
+    },
+    "outputs/figures/geo/population_by_geo.svg": {
+      "bytes": 36439,
+      "sha256": "6826c1bacca1cfd73291a6f5469f969c8dd7c04e676701a12b36a2be9b129c29"
+    },
+    "outputs/figures/geo/population_kpi.svg": {
+      "bytes": 17037,
+      "sha256": "c933fd6093f69185c6b0ca59f2b958bd4aa07e34c2d39bb7eaa2eacadaa81978"
+    },
+    "outputs/figures/geo/sentiment_score_control_geo_time.svg": {
+      "bytes": 96438,
+      "sha256": "3804341768ac33788b4b036b39e683070a3bf75fe16117d26b6ecaf84641b9aa"
+    },
+    "outputs/figures/geo/variance_decomposition.svg": {
+      "bytes": 22637,
+      "sha256": "27749494c69b18400143c708ea5b569e9dd44b821164caa5cca3aec8fc1c4f2a"
+    },
+    "outputs/figures/media_geo/Channel0_impression_geo_time.svg": {
+      "bytes": 94496,
+      "sha256": "941cd0c0f5e088abdbf19dbf4484ee9fa2269b84ce2afaa29509ab70710d3088"
+    },
+    "outputs/figures/media_geo/Channel0_impression_pc_geo_time.svg": {
+      "bytes": 96755,
+      "sha256": "aaedf0b66b66ac2c768d351e8ec2b5f6706cef75d31c3ebee67ba6385d99a8ce"
+    },
+    "outputs/figures/media_geo/Channel0_population.svg": {
+      "bytes": 16497,
+      "sha256": "741c83e93d9a7774a5cf7c0d4adb4045ff2ea688377bf23e297df68b9e9d6451"
+    },
+    "outputs/figures/media_geo/Channel0_spend_geo_time.svg": {
+      "bytes": 95294,
+      "sha256": "e06f314ff1ae1722328238f34588eeeac849cceaa5f6952660a7d61945fc1acc"
+    },
+    "outputs/figures/media_geo/Channel0_spend_pc_geo_time.svg": {
+      "bytes": 97869,
+      "sha256": "130d220909c5b9134cab579bb8209e3645e88b0604e151c9d23e6848b0591126"
+    },
+    "outputs/figures/media_geo/Channel1_impression_geo_time.svg": {
+      "bytes": 93573,
+      "sha256": "45e55e62715641f7795eb11d3913c33c3f76e53352886a38be6eac979eccaad8"
+    },
+    "outputs/figures/media_geo/Channel1_impression_pc_geo_time.svg": {
+      "bytes": 93960,
+      "sha256": "316711f25ed1374f456443f62a4f5bec510d6666729cfce18c1af68e554cc31a"
+    },
+    "outputs/figures/media_geo/Channel1_population.svg": {
+      "bytes": 17606,
+      "sha256": "8ce5b0da196c935e6fab52180c70df8f71c8164c1841f9fdbfcc80caa66c5f88"
+    },
+    "outputs/figures/media_geo/Channel1_spend_geo_time.svg": {
+      "bytes": 93239,
+      "sha256": "0b896100d16b1af79c11ce5e7905da3a53506173a2769ecbfc373f584a1bc3e0"
+    },
+    "outputs/figures/media_geo/Channel1_spend_pc_geo_time.svg": {
+      "bytes": 93400,
+      "sha256": "21d867e77906ceebd8256d05164fea717a0756363dfcd4571585c054225dcf54"
+    },
+    "outputs/figures/media_geo/Channel2_impression_geo_time.svg": {
+      "bytes": 77856,
+      "sha256": "a51e2744a026eedf098ed8a57fa6a1cf1f4fd1e225a518d04505ace3d22f59a9"
+    },
+    "outputs/figures/media_geo/Channel2_impression_pc_geo_time.svg": {
+      "bytes": 79750,
+      "sha256": "c73a7542d99eb260d9288c819e519bfe210c9177ff559a6099d64515c6f10a55"
+    },
+    "outputs/figures/media_geo/Channel2_population.svg": {
+      "bytes": 17994,
+      "sha256": "70adf2959b0b3eb4a714b08b512862f7487f7f703e6539b3eb562c511ab42f1b"
+    },
+    "outputs/figures/media_geo/Channel2_spend_geo_time.svg": {
+      "bytes": 79216,
+      "sha256": "d9dd5760be4a6d4c72720b6b9910d32cd29b203d1fbf2c6b8fbe9757427abde2"
+    },
+    "outputs/figures/media_geo/Channel2_spend_pc_geo_time.svg": {
+      "bytes": 81421,
+      "sha256": "cbe1b41c13178f1b43e40fe7ae6cb58471bb0297736f0268e12b86471db25ccc"
+    },
+    "outputs/figures/media_geo/Channel3_impression_geo_time.svg": {
+      "bytes": 95597,
+      "sha256": "909a13990d13f0215489228b02476f2d85273867010a324987a5af215cfae14e"
+    },
+    "outputs/figures/media_geo/Channel3_impression_pc_geo_time.svg": {
+      "bytes": 95643,
+      "sha256": "a9b4580ee6b775bac3154542056cef72cae1009e0182f3b2ff68ccbfe59ac006"
+    },
+    "outputs/figures/media_geo/Channel3_population.svg": {
+      "bytes": 16380,
+      "sha256": "7dabe4addab8cfdd833d4a5e568eb1007a7e21b95b4d94ae1244b4be4b5fcd7b"
+    },
+    "outputs/figures/media_geo/Channel3_spend_geo_time.svg": {
+      "bytes": 94159,
+      "sha256": "adf1aea377cce23be5e5eec6753fa3a3577f3aba641920e8401792723b7f5c82"
+    },
+    "outputs/figures/media_geo/Channel3_spend_pc_geo_time.svg": {
+      "bytes": 96751,
+      "sha256": "8abe1aeba0084498720c26ee6117752af46f2ea9af480c0ab7840025a05b6d6d"
+    },
+    "outputs/figures/media_geo/Channel4_impression_geo_time.svg": {
+      "bytes": 93739,
+      "sha256": "4c9ac53566bd4dc1047acee6fec7d19a7801b312e70b60bb63a2e753ecd3a3ed"
+    },
+    "outputs/figures/media_geo/Channel4_impression_pc_geo_time.svg": {
+      "bytes": 96930,
+      "sha256": "c63ef00dfcf58486d062006d9218c3aaed20aeb1c3c81d18edadb547b959f786"
+    },
+    "outputs/figures/media_geo/Channel4_population.svg": {
+      "bytes": 16499,
+      "sha256": "aff9d2c8dc8da575b147a00f99264fe063c87ebeed0be2b8af05557ba2b58c94"
+    },
+    "outputs/figures/media_geo/Channel4_spend_geo_time.svg": {
+      "bytes": 92860,
+      "sha256": "f16cc63166cefff79c257787c69104b5dd79e01f3e1bc7a18daccc9d8f19c545"
+    },
+    "outputs/figures/media_geo/Channel4_spend_pc_geo_time.svg": {
+      "bytes": 95802,
+      "sha256": "977552d25388e3b13994403edd93eef63facb5cc4495093e811c3e456088672e"
+    },
+    "outputs/figures/media_geo/geo_allocation.svg": {
+      "bytes": 52779,
+      "sha256": "f587bc537772be3593af8429f84a8719efbc97cb0abfd1c4ceecebd0196fc4aa"
+    },
+    "outputs/figures/media_geo/media_mix.svg": {
+      "bytes": 52910,
+      "sha256": "235aa343a4b1d20b3544714048cb6d8fcd18ca0eba428f53f8b5719da6dbe410"
+    },
+    "outputs/figures/media_geo/mix_deviations_pp.svg": {
+      "bytes": 55478,
+      "sha256": "36f8ff0055306f7054ba41af24307625d99013e3941fabce4b003a5839a00a0f"
+    },
+    "outputs/figures/media_geo/mix_stacked.svg": {
+      "bytes": 72638,
+      "sha256": "3020ce27eaa0eb43e3448331ece459335a309460918f17508ee9a2b44f484d00"
+    },
+    "outputs/figures/media_geo/spend_geo_channel.svg": {
+      "bytes": 54219,
+      "sha256": "8841068598ad86b554af7db2287f0f5d92ba8013ca1ec6925201799108f1d498"
+    },
+    "outputs/figures/media_geo/spend_per_capita.svg": {
+      "bytes": 54381,
+      "sha256": "95a2b5f2b3d633be730f7a28e5f9a630a4e84424b2a9781c587dd12b18543899"
+    },
+    "outputs/figures/media_geo/within_cv_distribution.svg": {
+      "bytes": 19893,
+      "sha256": "c98394c9a7492e5b32e66c96192cc873aaeadcf9c429573ca3c5808d86a6fdba"
+    },
+    "outputs/figures/media_geo/within_geo_cv.svg": {
+      "bytes": 54503,
+      "sha256": "966b353e30630bc1c148b7866eb9d2e101d9c8012c3f0c852fe480ed30bf5571"
+    },
+    "outputs/figures/relationships/correlation_national.svg": {
+      "bytes": 30707,
+      "sha256": "2249bf7428ac26c83041b134695ef55152eaaab3accd55d24318435778b49c3a"
+    },
+    "outputs/figures/relationships/correlation_overall.svg": {
+      "bytes": 30706,
+      "sha256": "33c5f5e41201c0134f24a2a1034c3a65dd825976469d656e67d92ba307aa9415"
+    },
+    "outputs/figures/relationships/correlation_two_way.svg": {
+      "bytes": 30638,
+      "sha256": "affb5401d0b33556a1fc7b6820b814f8aff0d19cffa120d737928568c566dd7f"
+    },
+    "outputs/figures/relationships/correlation_within.svg": {
+      "bytes": 30637,
+      "sha256": "5a4b07ea161bd65426834959812eb60cdbaff76fdfc1a50bfdc5890eae7d9453"
+    },
+    "outputs/figures/relationships/lags.svg": {
+      "bytes": 18174,
+      "sha256": "c077e7c8f2d0faa891317af5744dbe10d8404bd32e7eced7a79a0d318b2c9716"
+    },
+    "outputs/figures/relationships/readiness_dashboard.svg": {
+      "bytes": 21613,
+      "sha256": "045cd8eabdecf4304f2a6f560b796ab0c488a6782ba10828682fe5884ec262af"
+    },
+    "outputs/figures/relationships/vif.svg": {
+      "bytes": 21509,
+      "sha256": "5c3593690edfccba469ed486fac972de2577bfc7189e831d2f4904e7c711357e"
+    },
+    "outputs/figures/temporal/Channel0_kpi_z.svg": {
+      "bytes": 27462,
+      "sha256": "d66ea5d95fbfd88121aa988b5c2b70430c767b13a4852d80118eb2cf06cf4759"
+    },
+    "outputs/figures/temporal/Channel0_timeseries.svg": {
+      "bytes": 30839,
+      "sha256": "aad428492357d0b9fc5bbc0c29d9f658fa41fdcd3a4b84a0098027ef8ceb0642"
+    },
+    "outputs/figures/temporal/Channel1_kpi_z.svg": {
+      "bytes": 27983,
+      "sha256": "0c0d37f8ad2b204625f6ad09b9c1eeba8df3f433e8efd793fe8dc9e22f62a1a8"
+    },
+    "outputs/figures/temporal/Channel1_timeseries.svg": {
+      "bytes": 33899,
+      "sha256": "f9abc66ae57498187900d4628c4bd29c3b9d5e9c9f87e649786ec10c4919c7f1"
+    },
+    "outputs/figures/temporal/Channel2_kpi_z.svg": {
+      "bytes": 28533,
+      "sha256": "6ed7208f89a58b18c733562061e4b44da000b413b7a1f5110afb6fbe60882555"
+    },
+    "outputs/figures/temporal/Channel2_timeseries.svg": {
+      "bytes": 32749,
+      "sha256": "fb0066e45f9aa76368797228f4237f73ea8fb9b2620776c026c8b3de02b2232a"
+    },
+    "outputs/figures/temporal/Channel3_kpi_z.svg": {
+      "bytes": 27962,
+      "sha256": "4567797659af4b89cf0d058d6d0425b22ed65904975c48969c33efda7b07dda2"
+    },
+    "outputs/figures/temporal/Channel3_timeseries.svg": {
+      "bytes": 33715,
+      "sha256": "3ba7aa4e530bdc2d873bff6ad37862a066b1c7e81e9a38046fb4a84d1b7f8d0f"
+    },
+    "outputs/figures/temporal/Channel4_kpi_z.svg": {
+      "bytes": 27923,
+      "sha256": "feded7790ddf815c7d1510869c489beb89fef785c92be632938347c304cb59bf"
+    },
+    "outputs/figures/temporal/Channel4_timeseries.svg": {
+      "bytes": 31358,
+      "sha256": "ba49dcd7edc9dd890455f17a4231ab259d5e1e66366dbb8fa9f99d91fce83294"
+    },
+    "outputs/figures/temporal/Organic_channel0_impression_distribution.svg": {
+      "bytes": 16696,
+      "sha256": "2876c23bf9eceb17193e12cee6ef15b4293cdf02ebfdecd7c580d2771a6681ab"
+    },
+    "outputs/figures/temporal/Organic_channel0_impression_time.svg": {
+      "bytes": 23670,
+      "sha256": "69dd357e579c3237764977384d1bd28b5f58932411d94cb554189d4da269e8b6"
+    },
+    "outputs/figures/temporal/Promo_distribution.svg": {
+      "bytes": 16536,
+      "sha256": "e629e32825626d15cd681c649c6a62a13212667eeca194850c5a7629f4901a4c"
+    },
+    "outputs/figures/temporal/Promo_time.svg": {
+      "bytes": 24006,
+      "sha256": "5154727a4c49f04c88bfb8b3d34f94b40af888e5aa10a35dc4c35c45a5b6022c"
+    },
+    "outputs/figures/temporal/competitor_sales_control_distribution.svg": {
+      "bytes": 15793,
+      "sha256": "6a4151ca91eecd943d5aedb0dca1350f764fbf2852973122d2ca09ae20196fb2"
+    },
+    "outputs/figures/temporal/competitor_sales_control_time.svg": {
+      "bytes": 24603,
+      "sha256": "79805d1619bb18854c89da9e7e93934f299a51f03ab1f82aecd56a83c87ba8bb"
+    },
+    "outputs/figures/temporal/kpi_stl_52.svg": {
+      "bytes": 52027,
+      "sha256": "19cae1c792fa4860051e93a2c87900b6b2634dc5323e23d3a40efa03309016d1"
+    },
+    "outputs/figures/temporal/kpi_trend.svg": {
+      "bytes": 28701,
+      "sha256": "1222a10c2931b04497d328db6d60bb48a5a8b21805e6ed4d41f59e0f6222e67c"
+    },
+    "outputs/figures/temporal/sentiment_score_control_distribution.svg": {
+      "bytes": 15787,
+      "sha256": "ee3976c192b4c235088af5b86616275ecd1d39b935222c9faf3f19a5a2809bf7"
+    },
+    "outputs/figures/temporal/sentiment_score_control_time.svg": {
+      "bytes": 24605,
+      "sha256": "6fa8b083c0046390015fb4dbcf7042a4600b826b01693b6fc4f46acdf943e880"
+    },
+    "outputs/logs/artifact_validation.json": {
+      "bytes": 16080,
+      "sha256": "b435877aca765ef97a1aa12e56fcb03bb05ced36589dd5288a5fa4ba66215011"
+    },
+    "outputs/logs/cell_execution/00_data_audit.ipynb.log": {
+      "bytes": 469,
+      "sha256": "3a293d37dc4241b103c2ce7085665b924f0c791d9a4ce524547666e3c56fa2ff"
+    },
+    "outputs/logs/cell_execution/01_eda_general.ipynb.log": {
+      "bytes": 481,
+      "sha256": "b37b226467d02abe057ddeb7699ba405248e3992cbd76b1a4835c2ad35be35f8"
+    },
+    "outputs/logs/cell_execution/02_eda_temporal.ipynb.log": {
+      "bytes": 481,
+      "sha256": "b37b226467d02abe057ddeb7699ba405248e3992cbd76b1a4835c2ad35be35f8"
+    },
+    "outputs/logs/cell_execution/03_eda_geo.ipynb.log": {
+      "bytes": 481,
+      "sha256": "b37b226467d02abe057ddeb7699ba405248e3992cbd76b1a4835c2ad35be35f8"
+    },
+    "outputs/logs/cell_execution/04_eda_media_geo.ipynb.log": {
+      "bytes": 481,
+      "sha256": "b37b226467d02abe057ddeb7699ba405248e3992cbd76b1a4835c2ad35be35f8"
+    },
+    "outputs/logs/cell_execution/05_eda_relationships.ipynb.log": {
+      "bytes": 481,
+      "sha256": "b37b226467d02abe057ddeb7699ba405248e3992cbd76b1a4835c2ad35be35f8"
+    },
+    "outputs/logs/cell_execution/06_meridian_official_eda.ipynb.log": {
+      "bytes": 1483,
+      "sha256": "72a4f7b7d1cc80446f69844c5efa3fb378ed99a8ce98ff26d3a89aed0386c93f"
+    },
+    "outputs/logs/cell_execution/07_eda_conclusions.ipynb.log": {
+      "bytes": 481,
+      "sha256": "b37b226467d02abe057ddeb7699ba405248e3992cbd76b1a4835c2ad35be35f8"
+    },
+    "outputs/logs/cell_execution/EDA_COMPLETE_COLAB.ipynb.log": {
+      "bytes": 1727,
+      "sha256": "ffbbe7f7e8b297abcac64ca10cf47e3210d5fef2e53179317b0e5f81a8af82ba"
+    },
+    "outputs/logs/execution.log": {
+      "bytes": 232263,
+      "sha256": "c6a85bc8adf23e5800d4179f9b1969f4f3f6010815475ef7fcd94bae7ec5fcbb"
+    },
+    "outputs/logs/heatmap_axes.json": {
+      "bytes": 110461,
+      "sha256": "69b3b1e9f953625e7001d28ad8c613c25329d9bb016a0dcdc92e44569455795c"
+    },
+    "outputs/logs/nbclient_attempt.txt": {
+      "bytes": 3565,
+      "sha256": "3ae821fbede40e093981be81f3eeb056a4e1a1a8c80b0fd1ef9c88bb5f645172"
+    },
+    "outputs/logs/notebook_validation.json": {
+      "bytes": 2230,
+      "sha256": "81a1ed325393b8dcec03638de377b2c862c9580129d68384c8010ff3223fe6a7"
+    },
+    "outputs/logs/pytest.txt": {
+      "bytes": 101,
+      "sha256": "c42e9fd9844c58cf3d979985512bf126467c7854f6ac6e10c7dc41a7aae8ddf3"
+    },
+    "outputs/logs/pytest_revision.txt": {
+      "bytes": 101,
+      "sha256": "f138f71a59cf19872359e367cd34ece5cd422facede79f2e12f38e96876b7953"
+    },
+    "outputs/logs/run_manifest.json": {
+      "bytes": 37324,
+      "sha256": "599865f227d7f0cb594f0c38fee760006f3ec5c542b9a40866532e699e6ba554"
+    },
+    "outputs/reports/00_data_audit.md": {
+      "bytes": 1896,
+      "sha256": "a2a4f20d5674e64b35377e2c1ee5b8d978785ced9c1df6fb1e46f83ae547bc07"
+    },
+    "outputs/reports/01_eda_general.md": {
+      "bytes": 2526,
+      "sha256": "33e8b209d47fbd4a85f396d609639e3778d8d43235a044d8a28efb7e12ae6257"
+    },
+    "outputs/reports/02_eda_temporal.md": {
+      "bytes": 2978,
+      "sha256": "7365614a39df1921ac84f2906e3d51e6aca69026f0b96edaa084b3b1645b3a05"
+    },
+    "outputs/reports/03_eda_geo.md": {
+      "bytes": 2195,
+      "sha256": "fe9015e69cc3a1cf54d2961ae7053083968257c4f7b194c0871f0bb880b0557a"
+    },
+    "outputs/reports/04_eda_media_geo.md": {
+      "bytes": 3018,
+      "sha256": "1305cdc45f511c03655c7b36ada10c153effc0d918b220d8dd0e635e7e94624f"
+    },
+    "outputs/reports/05_eda_relationships.md": {
+      "bytes": 3040,
+      "sha256": "9beca33a71bb564d66c078bba54e44394f135d43f95e39e161f5d231b430b049"
+    },
+    "outputs/reports/06_meridian_official_eda.md": {
+      "bytes": 3299,
+      "sha256": "93736bdfa09418e4f4953c027a8e407746eea3d6b34e596c489ea8483f3ef6a7"
+    },
+    "outputs/reports/07_eda_conclusions.md": {
+      "bytes": 4960,
+      "sha256": "cc9cf864e5aaf5c8440f91d65515a093063a4032ab86a62e5cf3240abd8b8fdb"
+    },
+    "outputs/reports/meridian_eda_report.html": {
+      "bytes": 349141,
+      "sha256": "505f953d88ad00621ba67eb537427e92f493a969320f5a77b79e0a144879135e"
+    },
+    "outputs/tables/activity_intensity_summary.csv": {
+      "bytes": 879,
+      "sha256": "0044bd71853ae19042222b8682dc1aa4be768bf4d56f84b0470f9259dc35e26c"
+    },
+    "outputs/tables/activity_runs.csv": {
+      "bytes": 381531,
+      "sha256": "ca2904aea7c98accc53af3313e7914899a5c2f4ae9a2634272f0230cf2bac29a"
+    },
+    "outputs/tables/activity_streaks.csv": {
+      "bytes": 445,
+      "sha256": "6e5428da7ba848a8d8e8187d7e0c06706b46f5e8b53dfa796aac36d9e6426992"
+    },
+    "outputs/tables/activity_support_by_geo.csv": {
+      "bytes": 28255,
+      "sha256": "845a64a095b523c5425434e3cd35c59ff9bc8447ef38d30236d777db385085ce"
+    },
+    "outputs/tables/channel_activity.csv": {
+      "bytes": 300,
+      "sha256": "fcfb2088f0d220792a40d324c61991cf75014194a8c7ccb77332dad115dabe87"
+    },
+    "outputs/tables/channel_geo_concentration.csv": {
+      "bytes": 479,
+      "sha256": "7821cc9b6babe980f55d2c49d6e247a069f7d01234ba2b57e69cf307ec9e49bf"
+    },
+    "outputs/tables/channel_geo_interpretation.csv": {
+      "bytes": 1164,
+      "sha256": "beb2c22443690bef8f62f9da391f86806883251c9f9bcd55900678242a5aee74"
+    },
+    "outputs/tables/channel_integrated_review.csv": {
+      "bytes": 3557,
+      "sha256": "ceb03e450f040a2567747ac31f7fd9cead4dc85b5108c488788c8fc8ff348b57"
+    },
+    "outputs/tables/channel_summary.csv": {
+      "bytes": 1828,
+      "sha256": "bad8f4e8b60d18505ae36749dfbebf36398dc53fd60968edb81e5f814377fe17"
+    },
+    "outputs/tables/control_detailed_profile.csv": {
+      "bytes": 618,
+      "sha256": "2174c9884aec4369500405c403a0b98cc05b65b942e4069262f918b133165552"
+    },
+    "outputs/tables/control_relationship_review.csv": {
+      "bytes": 749,
+      "sha256": "76c78a11adb2ee4c1070253228ce563e768259b247181f87d51677cd330aaf49"
+    },
+    "outputs/tables/control_temporal_summary.csv": {
+      "bytes": 1353,
+      "sha256": "e2ae27e0964dd6f95e293e3e9e89346180b2b9bc5b353a93209774ddde8168d8"
+    },
+    "outputs/tables/correlation_national_pearson.csv": {
+      "bytes": 4683,
+      "sha256": "2a43a1a884cd505a8a79cf55a804723a6c2f4934dc8744ee4bb2de005e29507b"
+    },
+    "outputs/tables/correlation_national_spearman.csv": {
+      "bytes": 4559,
+      "sha256": "4c7e3cfb912b880d0895ae1cf838919c0e875ae698d79608a0f5a85709a62a84"
+    },
+    "outputs/tables/correlation_overall_pearson.csv": {
+      "bytes": 4699,
+      "sha256": "18036d2e9d0ee07457914b2e936a841c193e4fa42225580faccef7124d18dbe0"
+    },
+    "outputs/tables/correlation_overall_spearman.csv": {
+      "bytes": 4593,
+      "sha256": "e3d61fe6b8d309f39302a956f5923ac66cd783311f3d5649779a996eb19db6b2"
+    },
+    "outputs/tables/correlation_summary.csv": {
+      "bytes": 61147,
+      "sha256": "75818c8a95902687134a665a6b566ec8fe4143d0760ff12da257889372705044"
+    },
+    "outputs/tables/correlation_two_way_pearson.csv": {
+      "bytes": 4769,
+      "sha256": "afbc1ed7cd13b1e93e13db45a72188b26fc187fde96d37df909742b0b29aa93c"
+    },
+    "outputs/tables/correlation_two_way_spearman.csv": {
+      "bytes": 4653,
+      "sha256": "e3662e13d6a3011408ec66ebf8526787f766fd62491810149845231da4b45250"
+    },
+    "outputs/tables/correlation_within_pearson.csv": {
+      "bytes": 4723,
+      "sha256": "d8bd6506670430bce792217abb7d3276114b229d7be91502b99102b8fe8ecf9f"
+    },
+    "outputs/tables/correlation_within_spearman.csv": {
+      "bytes": 4597,
+      "sha256": "fca08b082f450219095604babff2937a014108005c35a04b55b42a6975c318f1"
+    },
+    "outputs/tables/cost_per_media_unit.csv": {
+      "bytes": 2045,
+      "sha256": "7782e02fb16ee708baf91e42ccff17e8be427109c997698ac8d0783064f0185e"
+    },
+    "outputs/tables/custom_official_scale_comparison.csv": {
+      "bytes": 16313,
+      "sha256": "f37d7e63a7131e972ab2e6ba612dbb1029b3188e7f7feaadbd3d7bdf9c1c3373"
+    },
+    "outputs/tables/custom_vs_meridian.csv": {
+      "bytes": 1793,
+      "sha256": "029ecb6f5ee98908a94fe35975240d3d2b76a536ea0b50cb613403feb6271c1a"
+    },
+    "outputs/tables/data_audit.csv": {
+      "bytes": 779,
+      "sha256": "7819a6efb5a749861b52de7bac7e71b2f78705744602733ee394633eb87e6936"
+    },
+    "outputs/tables/data_dictionary.csv": {
+      "bytes": 2686,
+      "sha256": "a75900fbda301faaf42a1a967726b1f015d0c3a2398445e2a5ae4fb257e0d66e"
+    },
+    "outputs/tables/duplicate_summary.csv": {
+      "bytes": 314,
+      "sha256": "d0b9e80b06656dfa0ef6effc5371b3ec58ccae976c0c6bd864b8f7d4d1310a6c"
+    },
+    "outputs/tables/exploratory_lags.csv": {
+      "bytes": 1674,
+      "sha256": "8ff1bc8956aa2f4f2304d110664aa9e2d74bd6f7c34614a456373e9fa1f84336"
+    },
+    "outputs/tables/geo_allocation.csv": {
+      "bytes": 4429,
+      "sha256": "baf993056446c2e641ecae4887eaa1ec9a3fadbad637907cdabf5a7666bcd7a8"
+    },
+    "outputs/tables/geo_cpmu.csv": {
+      "bytes": 20251,
+      "sha256": "2aa9120071d8390835917f51d77828f40ad716338c16142bc2be6ef811fc86b9"
+    },
+    "outputs/tables/geo_kpi_correlation.csv": {
+      "bytes": 32673,
+      "sha256": "c912f8245603c48f4392643df2281a27f292fd2edd37c82fda0caf813598165a"
+    },
+    "outputs/tables/geo_kpi_summary.csv": {
+      "bytes": 5941,
+      "sha256": "b3eee3e456d8d248ce8a82150325185456264d2460f25bb58157ff29edf04251"
+    },
+    "outputs/tables/geo_media_summary.csv": {
+      "bytes": 3095,
+      "sha256": "c1f042cf4721d53acf5252590df9acc297c2575e8880a8065948453b53108134"
+    },
+    "outputs/tables/geo_plot_selection.csv": {
+      "bytes": 419,
+      "sha256": "0cd533cda87a2e67f18c8f8d3d57348df225985a2229464d3deb691111cea890"
+    },
+    "outputs/tables/geo_synchronization_pairs.csv": {
+      "bytes": 24814,
+      "sha256": "d7c37f3b8a4caedada237d010984704ef4569d6a140c3dc77c1fd2daab7d44b6"
+    },
+    "outputs/tables/geo_synchronization_summary.csv": {
+      "bytes": 145,
+      "sha256": "7721946e9f945cd913a3f65a5c44f85f38befb6266727d427c2dabb16b24a904"
+    },
+    "outputs/tables/geo_time_r2.csv": {
+      "bytes": 1519,
+      "sha256": "35288c3838e6b771e21452a0410f65102c6139b0c3242d3c46b80c3ad7b1a12c"
+    },
+    "outputs/tables/geo_time_r2_per_capita.csv": {
+      "bytes": 2447,
+      "sha256": "93e45b3b2669b1cc747ce9d4e58b7b414679baed1e00a6fcf2894ddbafe686c9"
+    },
+    "outputs/tables/impression_correlation_national_pearson.csv": {
+      "bytes": 613,
+      "sha256": "2149ac1fa4b8075227bd13f032d542374a93cb69b39853cc04fc6980c78e6273"
+    },
+    "outputs/tables/impression_correlation_national_spearman.csv": {
+      "bytes": 613,
+      "sha256": "843e15121005e67f6b9443a6904d44eba8e31db3a3308cfa541d3865edea913e"
+    },
+    "outputs/tables/impression_correlation_overall_pearson.csv": {
+      "bytes": 609,
+      "sha256": "c882ee970582c7aa46bf3582875524c0b889d4818eedf92996be8037fa23c1cf"
+    },
+    "outputs/tables/impression_correlation_overall_spearman.csv": {
+      "bytes": 623,
+      "sha256": "c9590403d72d417bdcc9a4a21d742ef096af912da53e4aaa04f089ac167cf0b2"
+    },
+    "outputs/tables/impression_correlation_two_way_pearson.csv": {
+      "bytes": 617,
+      "sha256": "db034885d08ccdf332bdd38e288682c7f59c3bcbd8b7095459eb153ea3ac061b"
+    },
+    "outputs/tables/impression_correlation_two_way_spearman.csv": {
+      "bytes": 615,
+      "sha256": "99fede4e9a017adbd3ea8c746dcd8ce7c9764d8bbc34aa6f79e614bf736a84d6"
+    },
+    "outputs/tables/impression_correlation_within_pearson.csv": {
+      "bytes": 617,
+      "sha256": "dd64b5ba16fc4f471af4d7c31c57e76155164b7d132c37c0b797f47587870264"
+    },
+    "outputs/tables/impression_correlation_within_spearman.csv": {
+      "bytes": 613,
+      "sha256": "d3ae969e2a414e3a7a3649d89fb55255ef72587427f2d3d59c704c0c2176c693"
+    },
+    "outputs/tables/kpi_acf.csv": {
+      "bytes": 1293,
+      "sha256": "11a3a33a70a400fc9ffbe25a04bb69afb79f3a7c0624ed1650be42fde5c0bc6b"
+    },
+    "outputs/tables/kpi_concentration.csv": {
+      "bytes": 1165,
+      "sha256": "5cf37669ecbe2822ce6225699d85e7a7dace221279c3b4a5de6b781809196ecc"
+    },
+    "outputs/tables/kpi_level_changes.csv": {
+      "bytes": 9784,
+      "sha256": "1f2caa8809d3bb3f60a05ee5b9dbd1766538ef2b29ef51d82bdc3e26c84d60ff"
+    },
+    "outputs/tables/kpi_stl_52.csv": {
+      "bytes": 12708,
+      "sha256": "40b2bfc262e972739c6332ffbc2de69ccbbfc76b69ce0da6c8334515100a505c"
+    },
+    "outputs/tables/media_mix.csv": {
+      "bytes": 4261,
+      "sha256": "a654fa51e61fc24f3a22d0581f527a2f2837a1f407d31fade8b5648f4d00a795"
+    },
+    "outputs/tables/meridian_data_adequacy.csv": {
+      "bytes": 124,
+      "sha256": "5831821294e4014fe5f1f67c11ec2a4ae511a89bb6ae8007956f7f6f03d5fcda"
+    },
+    "outputs/tables/meridian_eda_checks.csv": {
+      "bytes": 4298,
+      "sha256": "c79744b10888bb8cc9af0f9fc4ec69f2b78625058c6eb5392a1e7ee5154a401f"
+    },
+    "outputs/tables/meridian_warnings.csv": {
+      "bytes": 300,
+      "sha256": "bef22bf3074f56cf57ac824d91a26f01ed90f02c4245408b9a21262a18e4b203"
+    },
+    "outputs/tables/missing_by_channel.csv": {
+      "bytes": 125,
+      "sha256": "5cf9f1d8b6f0a29cfa92601e6aa0178fe74721bf13c30f4f2b4f756f65ac8011"
+    },
+    "outputs/tables/missing_by_geo.csv": {
+      "bytes": 2108,
+      "sha256": "dee69b6f435740bd1621338e38de9a3b6455e679fbcbc8c923c2435b17de90b8"
+    },
+    "outputs/tables/missing_by_time.csv": {
+      "bytes": 8119,
+      "sha256": "d9dc37e1d02219259693237b95dfd7c00dc0f8d52fcf0f9d1cd6b72c732015e4"
+    },
+    "outputs/tables/missing_summary.csv": {
+      "bytes": 380,
+      "sha256": "dafd0af38ceae73b3ad320a5ce1f667f42074e7d83a014b40b8129a410e592a2"
+    },
+    "outputs/tables/national_cpmu.csv": {
+      "bytes": 18225,
+      "sha256": "52020ca0563ed68f68d3e8c3b8533bc56b1ab2102986b3e7eaa81d22588e19a2"
+    },
+    "outputs/tables/national_descriptive.csv": {
+      "bytes": 4707,
+      "sha256": "f3a1bca0e5713508d6c3a5cd4ee618ee90f11c20ca3d1608e691dd91fff3be0b"
+    },
+    "outputs/tables/national_timeseries.csv": {
+      "bytes": 39610,
+      "sha256": "32ba4283679587e4597964212eff7a6a7695cebf44f7f9cf5b9d3ea5c8b9380d"
+    },
+    "outputs/tables/national_zero_media_weeks.csv": {
+      "bytes": 98,
+      "sha256": "e70491e1b4b4e5195dcc6a62b080800c2f22771cb2c1f202825457c5594d8570"
+    },
+    "outputs/tables/official_check_geo_cost_per_media_unit_0_cost_media_unit_inconsistency_df.csv": {
+      "bytes": 36,
+      "sha256": "705e658a0fdf70e906dfb331788bd02e89ee65aa8409eb7b0a6afaeb0d15074e"
+    },
+    "outputs/tables/official_check_geo_cost_per_media_unit_0_cost_per_media_unit_da.csv": {
+      "bytes": 1339837,
+      "sha256": "a1ce23768d56c756a7f2e482b4fb2ac2d5659d52ebe6b40c7830d0fd993b9f2d"
+    },
+    "outputs/tables/official_check_geo_cost_per_media_unit_0_outlier_df.csv": {
+      "bytes": 17250,
+      "sha256": "48d71eea6d4047e5ef94c224ca4cd3c83fdebf82bd83d530e1ac2a56803483f8"
+    },
+    "outputs/tables/official_check_geo_pairwise_corr_0_corr_matrix.csv": {
+      "bytes": 3776,
+      "sha256": "1d1e86c973bdeeb25eaa144d0286c9c888714b7ae58ae77372dfd0aeded1ff30"
+    },
+    "outputs/tables/official_check_geo_pairwise_corr_0_extreme_corr_var_pairs.csv": {
+      "bytes": 39,
+      "sha256": "2ab6df30b87fd7dca923661b7aec27c4ae1445e68edcbef1be5c79b471238228"
+    },
+    "outputs/tables/official_check_geo_pairwise_corr_1_corr_matrix.csv": {
+      "bytes": 166411,
+      "sha256": "7f7d5042477be41bdfef0610d930db1c5ee6880b5c2683f180cfc799fae43ec0"
+    },
+    "outputs/tables/official_check_geo_pairwise_corr_1_extreme_corr_var_pairs.csv": {
+      "bytes": 43,
+      "sha256": "31d68cdec839de2be42a612c415ddcb7eaab4793e3dbbcd8e8e57d670e9f8493"
+    },
+    "outputs/tables/official_check_geo_std_0_outlier_df.csv": {
+      "bytes": 2010,
+      "sha256": "a772d3807f5cf754b2c583de8238f8ff323bb535f67ea6810d55f341d232b63e"
+    },
+    "outputs/tables/official_check_geo_std_0_std_ds.csv": {
+      "bytes": 1821,
+      "sha256": "65ed43cac4205c3a6e3e76f545f1c027d5b78dd16051c11c09906417428a5cd2"
+    },
+    "outputs/tables/official_check_geo_std_1_outlier_df.csv": {
+      "bytes": 95458,
+      "sha256": "b2c0a3e757b9f100ed3d6d50eeb210b81bf8b8b878baa2813c8a3618037caa34"
+    },
+    "outputs/tables/official_check_geo_std_1_std_ds.csv": {
+      "bytes": 20762,
+      "sha256": "d1f9acd427d269ff29ac0452c325878315cef6141c783155092ff3f383896536"
+    },
+    "outputs/tables/official_check_geo_vif_0_outlier_df.csv": {
+      "bytes": 9,
+      "sha256": "53e243c2f469ae90bcfbbe7db7aebc8b10482e7cf807989ececd8ef3b80d335c"
+    },
+    "outputs/tables/official_check_geo_vif_0_vif_da.csv": {
+      "bytes": 308,
+      "sha256": "e415738b487cef078b8465a43ba42e4eea4bff440f81bbfadd5875a8119a3c34"
+    },
+    "outputs/tables/official_check_geo_vif_1_outlier_df.csv": {
+      "bytes": 13,
+      "sha256": "783157971a7dc32860d5289025ed1026cd4d9837b92c74bea21a3a012fdd1471"
+    },
+    "outputs/tables/official_check_geo_vif_1_vif_da.csv": {
+      "bytes": 13837,
+      "sha256": "c7a3373f1111f875c4a7401375a5788b3c1c4e1cc89dcbcc70929f54a6669beb"
+    },
+    "outputs/tables/official_check_national_cost_per_media_unit_0_cost_media_unit_inconsistency_df.csv": {
+      "bytes": 32,
+      "sha256": "55bd4ff2462f98f6d4dfb47c8b325189ba9ee708d3f33d7afb3cad8572bab8f2"
+    },
+    "outputs/tables/official_check_national_cost_per_media_unit_0_cost_per_media_unit_da.csv": {
+      "bytes": 32718,
+      "sha256": "19c43bc03126f6357fe4659b32a247357f47de57917bc950c568500ffaedf992"
+    },
+    "outputs/tables/official_check_national_cost_per_media_unit_0_outlier_df.csv": {
+      "bytes": 1374,
+      "sha256": "c0ea3329131e73194e22abc610733b3ebe688e82eeb364136c068b7fb479d3a2"
+    },
+    "outputs/tables/official_check_national_pairwise_corr_0_corr_matrix.csv": {
+      "bytes": 3704,
+      "sha256": "9365da1e26907fb3c588e0a2301b1dd8ce886c80ce8bd07a11c47560a44d1b0f"
+    },
+    "outputs/tables/official_check_national_pairwise_corr_0_extreme_corr_var_pairs.csv": {
+      "bytes": 39,
+      "sha256": "2ab6df30b87fd7dca923661b7aec27c4ae1445e68edcbef1be5c79b471238228"
+    },
+    "outputs/tables/official_check_national_std_0_outlier_df.csv": {
+      "bytes": 77,
+      "sha256": "6a378459c741ccf816618e617f641a2eb3ed50196edb6255e87edbab6f7f37f6"
+    },
+    "outputs/tables/official_check_national_std_0_std_ds.csv": {
+      "bytes": 81,
+      "sha256": "51f70a0d1c373de81abfb8e48231354f28b506ef6e0f5febd2edcf1231da813b"
+    },
+    "outputs/tables/official_check_national_std_1_outlier_df.csv": {
+      "bytes": 1310,
+      "sha256": "36eff6e1b6c72e8ab27cebfd81f42755dc9ab9bd5c2ae8b67a066f5f771c4432"
+    },
+    "outputs/tables/official_check_national_std_1_std_ds.csv": {
+      "bytes": 511,
+      "sha256": "a10aa540e79b0e1ab77665ba4462e3f2ea67e2df671914030bc38b4b9db07852"
+    },
+    "outputs/tables/official_check_national_vif_0_outlier_df.csv": {
+      "bytes": 9,
+      "sha256": "53e243c2f469ae90bcfbbe7db7aebc8b10482e7cf807989ececd8ef3b80d335c"
+    },
+    "outputs/tables/official_check_national_vif_0_vif_da.csv": {
+      "bytes": 307,
+      "sha256": "99bfccd69807797d32afb35225c6b59f4271691392b67d1d5edbed977a88f58b"
+    },
+    "outputs/tables/official_check_overall_kpi_invariability_0_kpi_da.csv": {
+      "bytes": 233314,
+      "sha256": "481fdc3edccae0af4703c36a347715235ca14674871452745a74a2fa8f71a6b4"
+    },
+    "outputs/tables/official_check_overall_kpi_invariability_0_kpi_stdev.csv": {
+      "bytes": 34,
+      "sha256": "c92777be9f2916d264d3300f2ad66a7b2fa3f2de934ab2af044dfe0a406141dc"
+    },
+    "outputs/tables/official_check_population_corr_raw_media_0_correlation_ds.csv": {
+      "bytes": 382,
+      "sha256": "6882597e626040d8381f495121ba2954b0cf8b538adb18716f7287f05aaace01"
+    },
+    "outputs/tables/official_check_population_corr_scaled_treatment_control_0_correlation_ds.csv": {
+      "bytes": 1506,
+      "sha256": "5d69015bb11a29adebb59275d6944dff2ed46aa45fbccdf7aa379cd5b4211d27"
+    },
+    "outputs/tables/official_check_variable_geo_time_collinearity_0_rsquared_ds.csv": {
+      "bytes": 540,
+      "sha256": "4c1e815fb4cf499a782950b4e51bbb78592d5f6e461df469fb829f1f95da1b83"
+    },
+    "outputs/tables/official_correlation_reconciliation.csv": {
+      "bytes": 6785,
+      "sha256": "ff4bb786d91086e90567f217e0737e7882c0690663ba4f41fd748ac7c46361ca"
+    },
+    "outputs/tables/official_cpmu_cases_geo.csv": {
+      "bytes": 17250,
+      "sha256": "48d71eea6d4047e5ef94c224ca4cd3c83fdebf82bd83d530e1ac2a56803483f8"
+    },
+    "outputs/tables/official_cpmu_cases_national.csv": {
+      "bytes": 1374,
+      "sha256": "c0ea3329131e73194e22abc610733b3ebe688e82eeb364136c068b7fb479d3a2"
+    },
+    "outputs/tables/official_outlier_cases.csv": {
+      "bytes": 469103,
+      "sha256": "729fbc6eb27068cf6857c634c4f616c1a41698b69838da55d5b63dad5e4fb884"
+    },
+    "outputs/tables/official_outlier_reconciliation.csv": {
+      "bytes": 177,
+      "sha256": "dda066d10c130ef755e1f6296e252d0ee1ff9e4258d8b22e0f481b4e69c9281e"
+    },
+    "outputs/tables/official_outlier_selected_cases.csv": {
+      "bytes": 11247,
+      "sha256": "56f209e75245526248344178f09787ddfe60f98e6c83a9c98bb2ba49d253df2b"
+    },
+    "outputs/tables/official_r2_reconciliation.csv": {
+      "bytes": 3069,
+      "sha256": "c762d8cf3c98aebbbf7c42d5317c87222833db03e55a4fff74354ee011d4a2a7"
+    },
+    "outputs/tables/official_review_resolution.csv": {
+      "bytes": 4126,
+      "sha256": "3f888b0f96c41ba5c2c186ea39881da322e347582582b7c8028fdbbd46b0b4b5"
+    },
+    "outputs/tables/official_thresholds.csv": {
+      "bytes": 1096,
+      "sha256": "12d677a530c5eec0ff3607be0112b9f376d18e7e343314aea9c2b3095fa3f1b4"
+    },
+    "outputs/tables/official_vif_reconciliation.csv": {
+      "bytes": 1434,
+      "sha256": "5216e1d263560c19e35890cfba5906f16134e514741e23d8d7f0763b44ca11b7"
+    },
+    "outputs/tables/outlier_case_review.csv": {
+      "bytes": 15064,
+      "sha256": "cab10126613d552788cae6c51b54d3a67c76eb7a75265f6f6a0871d79207bc38"
+    },
+    "outputs/tables/outlier_case_windows.csv": {
+      "bytes": 13958,
+      "sha256": "3357b395cb34d8bc518fff7ddc1d5a79669d8e4144c675121f5ccc5f7705d6c3"
+    },
+    "outputs/tables/outlier_coincidence.csv": {
+      "bytes": 150556,
+      "sha256": "30a150cefe25a0f26d244c2bf5e17b0e2e5cd8ed72391fb5bf31bdd13b9de76c"
+    },
+    "outputs/tables/outlier_group_review.csv": {
+      "bytes": 3158,
+      "sha256": "a42f76acc669b76147234e94899cb66191d7f436cf446989b4e82c83d363978c"
+    },
+    "outputs/tables/outliers.csv": {
+      "bytes": 684497,
+      "sha256": "eb64b6150978b32d6324fdcb853f90c0fc9485dc8a6b7a18f33600c57630720b"
+    },
+    "outputs/tables/per_capita_panel.csv": {
+      "bytes": 1246814,
+      "sha256": "a6f9fd5acf1bbd9f802b94315100387974a3038a91df53ecfb4e94d3162707c9"
+    },
+    "outputs/tables/population_kpi_correlation.csv": {
+      "bytes": 74,
+      "sha256": "0e5384a43dc54cbd9626c74c0fb33ed14c90eceb9c47fd879fe22280d45e2f45"
+    },
+    "outputs/tables/population_media_correlation.csv": {
+      "bytes": 420,
+      "sha256": "a82d91296a8621418b450bcb27c68369d325f7c51c5b1f564fb1e17989eb03c7"
+    },
+    "outputs/tables/population_summary.csv": {
+      "bytes": 1509,
+      "sha256": "b98220a206dd1cf648774426d4631d1cd28075f19b1480ac030b600084905d0d"
+    },
+    "outputs/tables/predictor_kpi_comparison.csv": {
+      "bytes": 5025,
+      "sha256": "523fbd6b9aca745104989c8e3f216737f029cfa0cc15f0334d07462646731768"
+    },
+    "outputs/tables/readiness_actions.csv": {
+      "bytes": 6204,
+      "sha256": "84fb942f66aeedf5d303a90a93e421acf6db0816929612027bf051e3a562e18b"
+    },
+    "outputs/tables/readiness_report.csv": {
+      "bytes": 3179,
+      "sha256": "fac7a435df404b4988b788373e6d42f3e33a9519edc4150bcfb7a4838edee1c2"
+    },
+    "outputs/tables/spend_correlation_national_pearson.csv": {
+      "bytes": 563,
+      "sha256": "a6e010de3a6d1c0dce90fd8b8b7a25fa55e5559aac1a1f9aef30c5cded14190b"
+    },
+    "outputs/tables/spend_correlation_national_spearman.csv": {
+      "bytes": 563,
+      "sha256": "f162a4c1c07def2ca7e70e935abe101ec5851c22826d65bfaa6aeb05defae8fb"
+    },
+    "outputs/tables/spend_correlation_overall_pearson.csv": {
+      "bytes": 563,
+      "sha256": "12768c17687b393887ec4f7e8c29a67faf82aa94e97d6883b552e14f813b031e"
+    },
+    "outputs/tables/spend_correlation_overall_spearman.csv": {
+      "bytes": 573,
+      "sha256": "a12a8c62479c88b62bc64b8a3630d79a64e0e3b6f52464d364bc6e90ab260f08"
+    },
+    "outputs/tables/spend_correlation_two_way_pearson.csv": {
+      "bytes": 569,
+      "sha256": "f3dd6bb21d4a079e88e689e45f9449090cdc6fa2558b1d16e1eda2e839f00d2d"
+    },
+    "outputs/tables/spend_correlation_two_way_spearman.csv": {
+      "bytes": 563,
+      "sha256": "7d13a1aa90e80a674bda3bbc3f321b83ec94880150ceb6d5967a2fd63ee0717b"
+    },
+    "outputs/tables/spend_correlation_within_pearson.csv": {
+      "bytes": 569,
+      "sha256": "a9392aa7acb6dcc85586180fb35fea71ac62694367b6f65d13a1a0857512ce9b"
+    },
+    "outputs/tables/spend_correlation_within_spearman.csv": {
+      "bytes": 563,
+      "sha256": "ca07725afe010a9d1923604c9a5b5857966e63ad089f8f955948cd47c0bece17"
+    },
+    "outputs/tables/spend_share.csv": {
+      "bytes": 266,
+      "sha256": "81335ef6edeae62cb283f9319f4774502687ce9664e5fed9d6697164b23c7738"
+    },
+    "outputs/tables/substantive_pair_comparison.csv": {
+      "bytes": 10530,
+      "sha256": "a9748a087a3cdb8d8858884587182c8a24ec64c711936df71ef28f2b6bcc00b0"
+    },
+    "outputs/tables/temporal_interpretation.csv": {
+      "bytes": 337,
+      "sha256": "87e88b7ff4ae075c414df8293f7b0f1d19c18d6a0643ceac3ede552a91aa45be"
+    },
+    "outputs/tables/vif_summary.csv": {
+      "bytes": 2010,
+      "sha256": "9b6742f6d630f26e69537f2e5db886cf4acce3fb561067fd5751a8c1aa373ecc"
+    },
+    "outputs/tables/within_between_variance.csv": {
+      "bytes": 3004,
+      "sha256": "81a78d1b4c4a8ec74970fe44856216b0fe4f4a1310a2d8bb103a5146dd888ce0"
+    },
+    "outputs/tables/within_geo_cv.csv": {
+      "bytes": 14561,
+      "sha256": "4e50cc0d8196f7b7d003f55a912ae046186bb66796c0fdfe8edef527b16b78f6"
+    },
+    "outputs/temporal_complement/figures/tc_geo_trends.png": {
+      "bytes": 745063,
+      "sha256": "148a71ac9d81192899e6f6f6ad0abc3dbd303a8755fcd0bef8a35b1cf0c391fb"
+    },
+    "outputs/temporal_complement/figures/tc_instability_rolling.png": {
+      "bytes": 183188,
+      "sha256": "c683f4364a0ee2177fe3245638bd0b2263be2c5a0d0baadc7468cae17e16fb88"
+    },
+    "outputs/temporal_complement/figures/tc_media_persistence.png": {
+      "bytes": 62311,
+      "sha256": "032a32a53f7f88a4885bfe74a6152f732934147858c88acdd3315609e86e0976"
+    },
+    "outputs/temporal_complement/figures/tc_seasonality_stability.png": {
+      "bytes": 297329,
+      "sha256": "fff3290f42ccf27a29e7ca7476187e4e47628ae82482540e95f9cf3ae05cb047"
+    },
+    "outputs/temporal_complement/logs/tc_execution_manifest.json": {
+      "bytes": 4316,
+      "sha256": "e6bb35ed4695b401762d4c8db9286546f50979cbe50ee1bcac1f2d23eb2fed86"
+    },
+    "outputs/temporal_complement/reports/DIAGNOSTICO_TEMPORAL_COMPLEMENTAR.md": {
+      "bytes": 10201,
+      "sha256": "d91041f1b96c65452d1c682a666c73aca4866ab45237dc4b858341eb41f0a61d"
+    },
+    "outputs/temporal_complement/tables/tc_geo_media_persistence.csv": {
+      "bytes": 299658,
+      "sha256": "f5cf158ee3a760eadbcfe3dfb701fcc17ec0cd55bb9de3002cdfb43e0b168f0c"
+    },
+    "outputs/temporal_complement/tables/tc_geo_trend_profile.csv": {
+      "bytes": 6523,
+      "sha256": "195425ed8b96ed80b0f52bfb7602f6fb25ce591d28224a704daca4afe76bfa10"
+    },
+    "outputs/temporal_complement/tables/tc_geo_trend_summary.csv": {
+      "bytes": 67,
+      "sha256": "f29d45ae6a7950d0ee91d3be0ec1b9775d21017be9466fc5a2336852f3923858"
+    },
+    "outputs/temporal_complement/tables/tc_instability_windows.csv": {
+      "bytes": 18722,
+      "sha256": "2a3c7cabec2c808820f5ed157c1662ea0208e0245f4d3edad5e6fa41267dbeac"
+    },
+    "outputs/temporal_complement/tables/tc_kpi_pacf.csv": {
+      "bytes": 627,
+      "sha256": "36ba4bde1a9d4daf8d2a7da7537e21684cd87f99d6daf6c94b8e5b74c543a550"
+    },
+    "outputs/temporal_complement/tables/tc_mapeamento_tcc.csv": {
+      "bytes": 2093,
+      "sha256": "bec62ceb63818625676370421eade5e565de0a530f81d5a496de6837d519a62d"
+    },
+    "outputs/temporal_complement/tables/tc_media_persistence_summary.csv": {
+      "bytes": 7842,
+      "sha256": "2e50b52034a6a8090baa24bd8efaaa93cd3f6fc6f08b41aa04feced6ec0c90f7"
+    },
+    "outputs/temporal_complement/tables/tc_media_temporal_persistence.csv": {
+      "bytes": 8702,
+      "sha256": "35559215f3e10bdef33bfcb660e0bcd92a036da54c18d12ec7235bdc4da9eb33"
+    },
+    "outputs/temporal_complement/tables/tc_rolling_statistics.csv": {
+      "bytes": 438557,
+      "sha256": "278ab5e9b943605e9b457ac1043e4f7296778e65669672bbbc3f247dfc02b412"
+    },
+    "outputs/temporal_complement/tables/tc_seasonality_diagnostic.csv": {
+      "bytes": 11273,
+      "sha256": "5cda3755e55a171bdf7907368b7e499cee7d3362274e79804ac6f76e1e6c9c0d"
+    },
+    "outputs/temporal_complement/tables/tc_seasonality_summary.csv": {
+      "bytes": 502,
+      "sha256": "6ec83e8832c844c01e2995df0385094896145d4d7f8284242489bf0d8662a77a"
+    },
+    "outputs/temporal_complement/tables/tc_stationarity_geo.csv": {
+      "bytes": 172056,
+      "sha256": "584cf6b98e9cdffac7c9fff90b3d55d0228274a22b3776bac778ad13dc3199a4"
+    },
+    "outputs/temporal_complement/tables/tc_stationarity_national.csv": {
+      "bytes": 4165,
+      "sha256": "634ce767d36691490c130242655181064653ecf20db071f423507210ba32cb33"
+    },
+    "outputs/temporal_complement/tables/tc_stationarity_summary.csv": {
+      "bytes": 355,
+      "sha256": "04f8c64a3b4cfda086221854cf28c2ec68f04c89c69033517bb84bff9c9e9fe1"
+    },
+    "outputs/temporal_complement/tables/tc_temporal_acf_summary.csv": {
+      "bytes": 2945,
+      "sha256": "c39bad1952a25c21dd97dca2762386d9a4c81030216eb3ecf9b442c2753f89c0"
+    },
+    "requirements-planning.txt": {
+      "bytes": 172,
+      "sha256": "4d68662528cab93ce4e830d1cafc96b2539dc0071109be640d91a7aef63f88d5"
+    },
+    "requirements-temporal.txt": {
+      "bytes": 189,
+      "sha256": "c3ba99ad11a2cc00e81858c90c49d417a3afb3a123912b48f5bc89ee3a7ff778"
+    },
+    "requirements.txt": {
+      "bytes": 160,
+      "sha256": "ecba8b06a0090ff6d864005a688094b604cb861e702ba3a278511f1d13e119ed"
+    },
+    "scripts/compare_runs.py": {
+      "bytes": 2637,
+      "sha256": "78c46554d5d58a8a0adf9ac761eeff66080a46267e6cc73a6f2934959b753293"
+    },
+    "scripts/execute_notebook.py": {
+      "bytes": 3267,
+      "sha256": "a9e00978aef9830fbac1601b8fa6f6133051c9c8abcb5f9031133d27191deb88"
+    },
+    "scripts/export_editorial.py": {
+      "bytes": 2894,
+      "sha256": "680ae00381aeb35fd4cdcb1bf2a544bf25300d3eb2a52e5a1cf5a1d75438bb52"
+    },
+    "scripts/prepare_planning.py": {
+      "bytes": 2785,
+      "sha256": "d650ad31a4f0f8f3af7f395f4de34d95511b770bdb01081799d3d507b37f54be"
+    },
+    "scripts/render_experiment_matrix.py": {
+      "bytes": 1294,
+      "sha256": "02b44277e40dfb46ab563cc5adc01b8bed9fa6239c3d170e4e17da210d759edf"
+    },
+    "src/consolidado.py": {
+      "bytes": 14865,
+      "sha256": "428d133935ef24bd872ffd2271195e2bd2059255907f7e83249a2f5e74a96653"
+    },
+    "src/media_direct_v2.py": {
+      "bytes": 3953,
+      "sha256": "50a4de60cb03ba03a077800c768aa0d7b663857a084155a99b8dba1d537b64cd"
+    },
+    "src/planning.py": {
+      "bytes": 7463,
+      "sha256": "b20241135a7222cad07aea21823bd382a19bba662f475b7e819f78798e7af27b"
+    },
+    "src/pre_mcmc.py": {
+      "bytes": 12617,
+      "sha256": "b4f429d94465bb3ec2f8ce8d96ba6b193980fbd9e7bc006ac9910a25169eaa53"
+    },
+    "tcc/01_introducao.md": {
+      "bytes": 9835,
+      "sha256": "24196cb5f1409bb4ebb859bdf52d6b2b609b0108b8c34ab6ab332155708800fc"
+    },
+    "tcc/02_referencial_teorico.md": {
+      "bytes": 21655,
+      "sha256": "227221fd2412e9643e9b92e657587d469c58984a855dc34911922a6d6bddb235"
+    },
+    "tcc/03_material_e_metodos.md": {
+      "bytes": 30518,
+      "sha256": "ad0d5fbc9be61bef2b540053c9bb9071bb3c8600ba0faf61588e411fe1739dac"
+    },
+    "tcc/04_resultados_eda.md": {
+      "bytes": 23886,
+      "sha256": "c67a418320a1b8660bcc26fe0bab5f724818f4de56fb2c2bef12ffd3a8619ab1"
+    },
+    "tcc/controle_de_elementos.csv": {
+      "bytes": 5820,
+      "sha256": "9433bd38fc3f5b5eeec76c50df48d98322c4cccb6421ea9e0364f908044dc85e"
+    },
+    "tcc/figuras/fig01_populacao_kpi.png": {
+      "bytes": 74282,
+      "sha256": "67c0d82a5d5ef57b72a15572737f2b80521d7fb2542609a2d7af489ba858317d"
+    },
+    "tcc/figuras/fig02_decomposicao_bruta.png": {
+      "bytes": 138343,
+      "sha256": "89f84d31532708ad3ad4855ed76aba89515b7908b337509cdbe9218f4ecd25d5"
+    },
+    "tcc/figuras/fig03_geo_time.png": {
+      "bytes": 138289,
+      "sha256": "236890d84153238a72e5cc7ff8269cc662d229b4385d413fab2ff296de4d22f1"
+    },
+    "tcc/figuras/fig04_channel2_calendario.png": {
+      "bytes": 223314,
+      "sha256": "812d417edc52675651425ec38a8e498ab2819db1e82210ee813f86b78e8dcb57"
+    },
+    "tcc/figuras/fig05_channel3_calendario.png": {
+      "bytes": 249602,
+      "sha256": "f86298b302ba4e5ec7fda0fde0e91feb41cd089f775acb63571a975c2bcb7cfb"
+    },
+    "tcc/figuras/fig06_correlacao_residual.png": {
+      "bytes": 141771,
+      "sha256": "071101c53df233910014c715899c655a39ff561053fcef5f6a1a9ebdc82631b9"
+    },
+    "tcc/figuras/fig07_stl.png": {
+      "bytes": 281721,
+      "sha256": "9aaefa7f7e567a7bf9b11e2edb0c0712cca5b8e8e13ff335597ff1b3aa21245b"
+    },
+    "tcc/referencias.md": {
+      "bytes": 4186,
+      "sha256": "2e7b3f585fbad923c479aabf97dfb048498651573b5c1bad14439b52441ef996"
+    },
+    "tests/ambiente_246.py": {
+      "bytes": 3471,
+      "sha256": "02d9db604577506174ac1db2c7faf7a857de17427f63ca414dbf8bcd80e87f42"
+    },
+    "tests/test_compare_runs.py": {
+      "bytes": 3356,
+      "sha256": "957cceeb3c4673f3665ed817935ddf9c5a201db6659ba74ded2e15988ad3334a"
+    },
+    "tests/test_contrato_246.py": {
+      "bytes": 3939,
+      "sha256": "d871ccd0763df8a1b7522868dc2446b8b64a38943b3cfd72e186b467bdb61169"
+    },
+    "tests/test_integrity.py": {
+      "bytes": 11059,
+      "sha256": "91c802755faf179726ec9cc663e947ea1a43852f7dc9d9298ebc7bdc1bcd24e7"
+    },
+    "tests/test_meridian_pre_mcmc.py": {
+      "bytes": 13242,
+      "sha256": "4340dd22b4637bb5cd80daee7790af42661a02609f24db40a8bcc891543475ef"
+    },
+    "tests/test_planning.py": {
+      "bytes": 9276,
+      "sha256": "a80f0c381d01fa0948963109fd70455812a9f36b765da27753c150696cd48825"
+    },
+    "tests/verificar_246.py": {
+      "bytes": 7329,
+      "sha256": "03e25721231911fb262fa87d5446e53ea92e1e2e1a8a5bd7df8e9094c0cfce71"
+    }
+  },
+  "preservacao": "Todos os arquivos preexistentes inventariados fora de .git e caches foram reconferidos por tamanho e SHA256, sem alteração.",
+  "insumos_externos_referenciados": {
+    "01_EDA_COMPLETA.ipynb": {
+      "bytes": 10198825,
+      "sha256": "c184cd07d2313fd0f84c2f5a5b805e9a881e006dfe1804da04bb95dea198387d"
+    },
+    "02_MMM_PRE_MCMC_CONSOLIDADO.ipynb": {
+      "bytes": 295278,
+      "sha256": "1ca249e4e72e4fe23e7271c67fe10cc2d39e2e9a2e9ffd77b3b7a0eed22137af"
+    },
+    "03_DIAGNOSTICO_PRIORS_NEGATIVIDADE.ipynb": {
+      "bytes": 471408,
+      "sha256": "88e34e52306337e464ea2abab471abb1d30fe49b70e3a7bc2a29e959207f97c7"
+    },
+    "04_INVESTIGACAO_COMPONENTES_PRIORS.ipynb": {
+      "bytes": 175818,
+      "sha256": "4d6776f1bd270c04b867ba25bf2fd1ecdadf2ea7bf8ee419af8a513b30b94e86"
+    },
+    "05_HETEROGENEIDADE_GEOGRAFICA_PRIORS.ipynb": {
+      "bytes": 976979,
+      "sha256": "dba85ecd21aa3905cf26077fb485aac42eecad5e5f5679da55caad8dda4bca63"
+    },
+    "06_HARMONIZACAO_GEO_NACIONAL.ipynb": {
+      "bytes": 574767,
+      "sha256": "98117f570e29d820f7eb6cf4eec6fa0669f2c843311c7888a313f05a12b0131a"
+    },
+    "07_MMM_ESPECIFICACAO_CONSOLIDADA.ipynb": {
+      "bytes": 27267,
+      "sha256": "5a630f4a359b9adc685aee9b40b8b3945fd1ab887ca317023647c32a0016407b"
+    },
+    "EDA_DIDACTIC_GUIDE.md": {
+      "bytes": 88716,
+      "sha256": "b4175822b5342ec9c81011d42839ea821f137c8fc1376041a5d51c4a0dcf23b2"
+    },
+    "ETAPA_02_1_3_COLAB/02_VALIDAR_PRE_MCMC.ipynb": {
+      "bytes": 110309,
+      "sha256": "4df50227e3c8661da52556d1c2a32ce901d45b23ebf8d0e5f21e418f3622188b"
+    },
+    "ETAPA_02_1_3_COLAB/ETAPA_02_1_3_CORRECAO_GEO_COLAB.py": {
+      "bytes": 17210,
+      "sha256": "f27bd6e673c8cb34cd48060b7abf72b3b74b3241753c91cd9a269b9908ae3bca"
+    },
+    "ETAPA_02_1_3_COLAB/ETAPA_02_1_3_GUIA_EXECUCAO.md": {
+      "bytes": 1405,
+      "sha256": "4954f2572c0e24727130a9014b62eeef23ac24c54c8a2277bfe5e27ff54de849"
+    },
+    "ETAPA_02_1_3_COLAB/ETAPA_02_1_3_RELATORIO_CORRECAO_GEO.md": {
+      "bytes": 4534,
+      "sha256": "eeb29bf739e07474a4ac6ffbb63cdbbbe45877f09196949733387760996156b2"
+    },
+    "ETAPA_02_1_3_COLAB/ETAPA_02_1_3_RELATORIO_EXECUCAO_COLAB (1).md": {
+      "bytes": 32020,
+      "sha256": "e71959d2938a4b26f5c0908fef80abdc16ee6019ca84b78455217f6b0e94a3c8"
+    },
+    "ETAPA_02_2_PRIORS/02_MMM_PRE_MCMC_CONSOLIDADO.ipynb": {
+      "bytes": 213659,
+      "sha256": "c26ac9792f1b64b05086865fc619aa174d25502a7213ca0a8adf4cf038854d29"
+    },
+    "ETAPA_02_2_PRIORS/ETAPA_02_2_1_RELATORIO_CORRECAO_API.md": {
+      "bytes": 6392,
+      "sha256": "c1b7a428622c4861bafae938a01fd2126d85e8f8dc932b23c9b2c99fb16c3ea9"
+    },
+    "ETAPA_02_2_PRIORS/ETAPA_02_2_CALIBRACAO_PRIORS_COLAB.py": {
+      "bytes": 37307,
+      "sha256": "aaa8adbe1a5736cef98364e54ee5bd7bc77fcc0491cd4169b02814ba133bd054"
+    },
+    "ETAPA_02_2_PRIORS/ETAPA_02_2_CALIBRACAO_PRIORS_COLAB_V2.py": {
+      "bytes": 40134,
+      "sha256": "41e233148c1517821b32b958404cdb25b7e34ac38b7ee27b53f2acfb4d5e44db"
+    },
+    "ETAPA_02_2_PRIORS/ETAPA_02_2_RELATORIO_DESENHO_PRIORS.md": {
+      "bytes": 17301,
+      "sha256": "6538b355ee2ed0987da3da4a61bbf3a6049db49cb62b36d80ec0e4be8371bfa5"
+    },
+    "ETAPA_02_2_PRIORS/ETAPA_02_2_RESULTADOS_PRIORS.zip": {
+      "bytes": 95653,
+      "sha256": "2f63bb25a412073bf0e7c39dfe1021f11288f30327009d50a879f56e3a291839"
+    },
+    "ETAPA_02_2_PRIORS/ETAPA_02_3_REVISAO_CIENTIFICA_INDEPENDENTE.md": {
+      "bytes": 66226,
+      "sha256": "44db3bc45316e9e0e37f36a7cb6c69bdbdff7be99eafbcbd65f4f71781389311"
+    },
+    "ETAPA_02_4_1/03_DIAGNOSTICO_PRIORS_NEGATIVIDADE.ipynb": {
+      "bytes": 172852,
+      "sha256": "29db66ec3ab1ae7b2449635895b70b6609e55bf88111462989ce6301ad3f31dc"
+    },
+    "ETAPA_02_4_1/ETAPA_02_4_1_DEPENDENCIAS.zip": {
+      "bytes": 428381,
+      "sha256": "5ada7c3fa12ecf456a33d166aebc7219d08aa2f557fe99421fd5673e52bdde99"
+    },
+    "ETAPA_02_4_1/ETAPA_02_4_1_RELATORIO_IMPLEMENTACAO.md": {
+      "bytes": 16762,
+      "sha256": "cfa70c533e384c6d1965ec720aa6e0abf8f522517cc14812da5b76ee0319b654"
+    },
+    "ETAPA_02_4_1/ETAPA_02_4_1_RESULTADOS.zip": {
+      "bytes": 27985096,
+      "sha256": "4c44303e387c0042cafce1c99c8d74713576e8e82d103a7ce0c68266f21b8b9d"
+    },
+    "ETAPA_02_4_2/04_INVESTIGACAO_COMPONENTES_PRIORS.ipynb": {
+      "bytes": 31703,
+      "sha256": "132d050224319d9df24a23757f1b47e31fda85b2808d13c9692cc5fd0702f806"
+    },
+    "ETAPA_02_4_2/ETAPA_02_4_2_DEPENDENCIAS.zip": {
+      "bytes": 3710937,
+      "sha256": "0724f528bdf77fa47f81c688107bd4a60a9aab1259bd0b0e2492124e93a6b1e8"
+    },
+    "ETAPA_02_4_2/ETAPA_02_4_2_RELATORIO_IMPLEMENTACAO.md": {
+      "bytes": 23683,
+      "sha256": "ed3635d7345288cd9209208fd8d83db8b73fbc74a298f38451f4c6aa724b7c11"
+    },
+    "ETAPA_02_4_2/ETAPA_02_4_2_RESULTADOS.zip": {
+      "bytes": 35381671,
+      "sha256": "de6f8f6b11e201885ffd13fb6f03008737ab446d51e036c3846ccdbbd3e097f7"
+    },
+    "ETAPA_02_4_3/05_HETEROGENEIDADE_GEOGRAFICA_PRIORS.ipynb": {
+      "bytes": 35884,
+      "sha256": "b616be8bf67541ec4a6590aa8e4e6fb2ae95b73519fb4df1865eebb81d7acb69"
+    },
+    "ETAPA_02_4_3/05_HETEROGENEIDADE_GEOGRAFICA_PRIORS_V2.ipynb": {
+      "bytes": 36650,
+      "sha256": "f61ada5f890a0d3158831e3387deb65db15cff1a13e5293cd83ded04f84dfa23"
+    },
+    "ETAPA_02_4_3/ETAPA_02_4_3_1_CELULA_DIAGNOSTICO.py": {
+      "bytes": 12168,
+      "sha256": "106e54608c82aa3e757f82a293a59198c16fa08ab85e434507fab5902e518c81"
+    },
+    "ETAPA_02_4_3/ETAPA_02_4_3_1_RELATORIO_CORRECAO.md": {
+      "bytes": 5290,
+      "sha256": "d44b4c2b8cf2ee2e99dac5af17dbad12652379c93add101af9fa5c1bdb476949"
+    },
+    "ETAPA_02_4_3/ETAPA_02_4_3_2_CELULA_CORRECAO.py": {
+      "bytes": 215152,
+      "sha256": "0b15b4898d8315d23c10ad1d86216bebb7e0a38ec61dadf3717847ebd376432f"
+    },
+    "ETAPA_02_4_3/ETAPA_02_4_3_2_RELATORIO_CORRECAO.md": {
+      "bytes": 7776,
+      "sha256": "eddb59be2fd26b173e81aca10f92947207c7626b35cf4638fe729bfc715ddadc"
+    },
+    "ETAPA_02_4_3/ETAPA_02_4_3_DEPENDENCIAS.zip": {
+      "bytes": 3694588,
+      "sha256": "9094e2d2d9f42687c3615857caed5b924271d32c747c7fd71c4e0f9ea824460f"
+    },
+    "ETAPA_02_4_3/ETAPA_02_4_3_DEPENDENCIAS_V2.zip": {
+      "bytes": 3714579,
+      "sha256": "fbe549556f6c3e4f16feb2c0e3b92b59f6a802ce317306d580a0258d57b68b51"
+    },
+    "ETAPA_02_4_3/ETAPA_02_4_3_RELATORIO_IMPLEMENTACAO.md": {
+      "bytes": 17310,
+      "sha256": "1622ea10358fb7a39712ac4931367d5721f74d9ebc29d4719db1b012ec427a75"
+    },
+    "ETAPA_02_4_3/ETAPA_02_4_3_RESULTADOS.zip": {
+      "bytes": 816358,
+      "sha256": "7fdc0ef78ed008864299184e7ec7849a3fd36e137083ac73a3fc508d4678bdd3"
+    },
+    "ETAPA_02_4_4/ETAPA_02_4_4_AVALIACAO_PRIORS_CONTRIBUICAO.md": {
+      "bytes": 44285,
+      "sha256": "9614557ed7c3e9e83ab965f543f000fcccf56a53074c8684e889757ddb287ad7"
+    },
+    "ETAPA_02_4_5/ETAPA_02_4_5_DESENHO_HARMONIZACAO_GEO_NAT.md": {
+      "bytes": 54525,
+      "sha256": "3993ca85602f4b8000db8aa88b3fc96d3e842c2143744927078a8360654d0735"
+    },
+    "ETAPA_02_4_5_1/06_HARMONIZACAO_GEO_NACIONAL.ipynb": {
+      "bytes": 19260,
+      "sha256": "007d3ec1e62c2d788b09654f1f86f51a650b9e454c242810b5537d8627880cfa"
+    },
+    "ETAPA_02_4_5_1/ETAPA_02_4_5_1_DEPENDENCIAS.zip": {
+      "bytes": 474646,
+      "sha256": "23c74b982610d7febb81d1a7d9af7c94e4cbaa7294293208fdf01c7edc1d347d"
+    },
+    "ETAPA_02_4_5_1/ETAPA_02_4_5_1_RELATORIO_IMPLEMENTACAO.md": {
+      "bytes": 29831,
+      "sha256": "1f9827d5076612b2a3657e530f78a0ed3a89ad00d78b9c32cf9ab03672aad6c3"
+    },
+    "ETAPA_02_4_5_1/ETAPA_02_4_5_1_RESULTADOS.zip": {
+      "bytes": 337808,
+      "sha256": "6b556702d16c992427a833b0748aac251756b8b29d8f2a3eb2525d5031316cd5"
+    },
+    "ETAPA_02_4_6_ENTREGA.zip": {
+      "bytes": 545160,
+      "sha256": "b12702ec2075d74529ea97d79fd23a102387cff10b00da7770bfab33c4c0652a"
+    },
+    "ETAPA_02_4_6_VALIDACAO_COLAB.zip": {
+      "bytes": 23214,
+      "sha256": "1a416ca1a5a53a4990dc2698ffc63692e04cfbb32667982fc36749df52556060"
+    }
+  },
+  "notebooks_de_referencia": {
+    "01_EDA_COMPLETA.ipynb": {
+      "bytes": 10198825,
+      "sha256": "c184cd07d2313fd0f84c2f5a5b805e9a881e006dfe1804da04bb95dea198387d",
+      "celulas": 122,
+      "codigo": 47,
+      "saidas": 315,
+      "png": 79,
+      "png_identicos_no_resultado": {}
+    },
+    "02_MMM_PRE_MCMC_CONSOLIDADO.ipynb": {
+      "bytes": 295278,
+      "sha256": "1ca249e4e72e4fe23e7271c67fe10cc2d39e2e9a2e9ffd77b3b7a0eed22137af",
+      "celulas": 21,
+      "codigo": 13,
+      "saidas": 15,
+      "png": 1,
+      "png_identicos_no_resultado": {
+        "22": [
+          "comparacao_semanal.png"
+        ]
+      }
+    },
+    "03_DIAGNOSTICO_PRIORS_NEGATIVIDADE.ipynb": {
+      "bytes": 471408,
+      "sha256": "88e34e52306337e464ea2abab471abb1d30fe49b70e3a7bc2a29e959207f97c7",
+      "celulas": 25,
+      "codigo": 15,
+      "saidas": 23,
+      "png": 3,
+      "png_identicos_no_resultado": {
+        "241": [
+          "figures/01_estabilidade_taxa_cell.png",
+          "figures/08_sinais.png",
+          "figures/14_agregacao.png"
+        ]
+      }
+    },
+    "04_INVESTIGACAO_COMPONENTES_PRIORS.ipynb": {
+      "bytes": 175818,
+      "sha256": "4d6776f1bd270c04b867ba25bf2fd1ecdadf2ea7bf8ee419af8a513b30b94e86",
+      "celulas": 28,
+      "codigo": 15,
+      "saidas": 18,
+      "png": 1,
+      "png_identicos_no_resultado": {
+        "242": [
+          "figures/01_matriz_experimental.png"
+        ]
+      }
+    },
+    "05_HETEROGENEIDADE_GEOGRAFICA_PRIORS.ipynb": {
+      "bytes": 976979,
+      "sha256": "dba85ecd21aa3905cf26077fb485aac42eecad5e5f5679da55caad8dda4bca63",
+      "celulas": 19,
+      "codigo": 10,
+      "saidas": 30,
+      "png": 8,
+      "png_identicos_no_resultado": {
+        "243": [
+          "figuras/01.png",
+          "figuras/02.png",
+          "figuras/03.png",
+          "figuras/04.png",
+          "figuras/05.png",
+          "figuras/06.png",
+          "figuras/07.png",
+          "figuras/08.png"
+        ]
+      }
+    },
+    "06_HARMONIZACAO_GEO_NACIONAL.ipynb": {
+      "bytes": 574767,
+      "sha256": "98117f570e29d820f7eb6cf4eec6fa0669f2c843311c7888a313f05a12b0131a",
+      "celulas": 18,
+      "codigo": 9,
+      "saidas": 52,
+      "png": 7,
+      "png_identicos_no_resultado": {
+        "2451": [
+          "figura_01.png",
+          "figura_02.png",
+          "figura_03.png",
+          "figura_04.png",
+          "figura_05.png",
+          "figura_06.png",
+          "figura_07.png"
+        ]
+      }
+    },
+    "07_MMM_ESPECIFICACAO_CONSOLIDADA.ipynb": {
+      "bytes": 27267,
+      "sha256": "5a630f4a359b9adc685aee9b40b8b3945fd1ab887ca317023647c32a0016407b",
+      "celulas": 16,
+      "codigo": 8,
+      "saidas": 9,
+      "png": 0,
+      "png_identicos_no_resultado": {}
+    },
+    "ETAPA_02_1_3_COLAB/02_VALIDAR_PRE_MCMC.ipynb": {
+      "bytes": 110309,
+      "sha256": "4df50227e3c8661da52556d1c2a32ce901d45b23ebf8d0e5f21e418f3622188b",
+      "celulas": 12,
+      "codigo": 12,
+      "saidas": 13,
+      "png": 0,
+      "png_identicos_no_resultado": {}
+    },
+    "ETAPA_02_2_PRIORS/02_MMM_PRE_MCMC_CONSOLIDADO.ipynb": {
+      "bytes": 213659,
+      "sha256": "c26ac9792f1b64b05086865fc619aa174d25502a7213ca0a8adf4cf038854d29",
+      "celulas": 21,
+      "codigo": 13,
+      "saidas": 0,
+      "png": 0,
+      "png_identicos_no_resultado": {}
+    },
+    "ETAPA_02_4_1/03_DIAGNOSTICO_PRIORS_NEGATIVIDADE.ipynb": {
+      "bytes": 172852,
+      "sha256": "29db66ec3ab1ae7b2449635895b70b6609e55bf88111462989ce6301ad3f31dc",
+      "celulas": 25,
+      "codigo": 15,
+      "saidas": 0,
+      "png": 0,
+      "png_identicos_no_resultado": {}
+    },
+    "ETAPA_02_4_2/04_INVESTIGACAO_COMPONENTES_PRIORS.ipynb": {
+      "bytes": 31703,
+      "sha256": "132d050224319d9df24a23757f1b47e31fda85b2808d13c9692cc5fd0702f806",
+      "celulas": 25,
+      "codigo": 12,
+      "saidas": 0,
+      "png": 0,
+      "png_identicos_no_resultado": {}
+    },
+    "ETAPA_02_4_3/05_HETEROGENEIDADE_GEOGRAFICA_PRIORS.ipynb": {
+      "bytes": 35884,
+      "sha256": "b616be8bf67541ec4a6590aa8e4e6fb2ae95b73519fb4df1865eebb81d7acb69",
+      "celulas": 17,
+      "codigo": 8,
+      "saidas": 0,
+      "png": 0,
+      "png_identicos_no_resultado": {}
+    },
+    "ETAPA_02_4_3/05_HETEROGENEIDADE_GEOGRAFICA_PRIORS_V2.ipynb": {
+      "bytes": 36650,
+      "sha256": "f61ada5f890a0d3158831e3387deb65db15cff1a13e5293cd83ded04f84dfa23",
+      "celulas": 17,
+      "codigo": 8,
+      "saidas": 0,
+      "png": 0,
+      "png_identicos_no_resultado": {}
+    },
+    "ETAPA_02_4_5_1/06_HARMONIZACAO_GEO_NACIONAL.ipynb": {
+      "bytes": 19260,
+      "sha256": "007d3ec1e62c2d788b09654f1f86f51a650b9e454c242810b5537d8627880cfa",
+      "celulas": 18,
+      "codigo": 9,
+      "saidas": 0,
+      "png": 0,
+      "png_identicos_no_resultado": {}
+    },
+    "notebooks/01_EDA_COMPLETA.ipynb": {
+      "bytes": 11993560,
+      "sha256": "430ae129fee4d5edb134b2bc6010130bc1f0165c0c9521189fd3159ac91566d3",
+      "celulas": 136,
+      "codigo": 54,
+      "saidas": 329,
+      "png": 83,
+      "png_identicos_no_resultado": {}
+    },
+    "notebooks/07_MMM_ESPECIFICACAO_CONSOLIDADA.ipynb": {
+      "bytes": 11318,
+      "sha256": "90fe2c20224fb3f600d9e5a713bf0541602ec83450d89d04ec607982236a3367",
+      "celulas": 16,
+      "codigo": 8,
+      "saidas": 0,
+      "png": 0,
+      "png_identicos_no_resultado": {}
+    }
+  },
+  "arquivos_resultados_e_entregas": {
+    "ETAPA_02_2_RESULTADOS_PRIORS.zip": {
+      "bytes": 95653,
+      "sha256": "2f63bb25a412073bf0e7c39dfe1021f11288f30327009d50a879f56e3a291839",
+      "membros": 19,
+      "formatos": {
+        ".md": 1,
+        ".json": 9,
+        ".log": 5,
+        ".csv": 3,
+        ".png": 1
+      },
+      "crc": "ok",
+      "tabelas": [
+        "comparacao.csv",
+        "componentes.csv",
+        "incrementos_canais.csv"
+      ],
+      "figuras": [
+        "comparacao_semanal.png"
+      ],
+      "itens_manifesto": 0,
+      "proveniencia": "02.2.1",
+      "sha256_local_por_membro": {
+        "ETAPA_02_2_RELATORIO_RESULTADOS_PRIORS.md": "c5360b6752a89f54adeec32d1b4057d6149e79fa8580b2dcea787439fb03aa3e",
+        "GEO-K13_A1.json": "bda8c4a5fc1f4d6d8e934f9cee5286b69a0426297efa2fa57ce0212087a09444",
+        "GEO-K13_A1.log": "a25f2271dbf9601dee50fc5a0e083174acc8cd6c6dd0d08cda6b7f570f7f56ab",
+        "GEO-K13_A2.json": "e9318dc9fc5dd273f7d3ed67e4f28b6672534eb91de15b873445ddfad27d1c1a",
+        "GEO-K13_A2.log": "c92f904dd0b2b3c9f9e1376f9f48fcbd6b3820158f024970c64534312e6ebdf1",
+        "GEO-K13_A3.json": "461441bc9e56167607374611010f5cb717af336f90cea5251be35eb02fff59a9",
+        "GEO-K13_A3.log": "6cc6f441d213607450a0e9792c45fab246ab6be50a800387102ee3c59430ab6d",
+        "NAT-K13_A1.json": "1d448a9fd179cfd39106b7ea17936c83ca6090fbe1ef88c0f07d8242a5d19543",
+        "NAT-K13_A1.log": "9b87e0260acce24737c3b6648f592b3831359f36190c37acf198e16f07f86396",
+        "NAT-K13_A2.json": "26d449df63cd37e5df8cdd820309904cc2776560b5a2865cabf941600fce46fb",
+        "NAT-K13_A3.json": "b8777f5c96c1ce3b89495318185f997cb2a16c4f9a6dd279879e2074d16d5d7d",
+        "NAT-K13_A3.log": "64e8c7139a3422470dabf92b4a5d9afacbc74c47db02763fdcdc72b8ee50c778",
+        "comparacao.csv": "e3c8bd116b049844e405f5e2a144c13d76523ea7b588a610819356bb1cf09b1a",
+        "comparacao_semanal.png": "046a3d4da42eac1a8cf614b6f4648d5312800bd89953297b4308dc85da0c9f3a",
+        "componentes.csv": "df4c5de76559d92a772646a162cc0510d71d163ba2580b1989c88714fde30af1",
+        "execucao.json": "b9127eea283cd4a469d9fe944fb2b52bb3e0e3733750b3bd95957c2e8257d0e8",
+        "incrementos_canais.csv": "f14db17fc9713c1448f48b84c064211a24a65970f433bafaec656b0bd04d0951",
+        "proveniencia.json": "89d5813291b9a157f5db62befc5c1882aee92631ecc5260e6b8c67fcd6fb0feb",
+        "referencia_historica.json": "c3ee4b9e9b55f018d8fb895b83aad716ad9aba42ddcfc07f4053f10b34aa921a"
+      }
+    },
+    "ETAPA_02_4_1_RESULTADOS.zip": {
+      "bytes": 27985096,
+      "sha256": "4c44303e387c0042cafce1c99c8d74713576e8e82d103a7ce0c68266f21b8b9d",
+      "membros": 132,
+      "formatos": {
+        ".md": 2,
+        ".json": 41,
+        ".npz": 6,
+        ".png": 16,
+        ".log": 16,
+        ".csv": 51
+      },
+      "crc": "ok",
+      "tabelas": [
+        "reports/A3_menos_A2.csv",
+        "reports/GEO-K13_A2/agregacao.csv",
+        "reports/GEO-K13_A2/associacoes.csv",
+        "reports/GEO-K13_A2/classificacao_populacao.csv",
+        "reports/GEO-K13_A2/componentes.csv",
+        "reports/GEO-K13_A2/componentes_marginais.csv",
+        "reports/GEO-K13_A2/composicao_conjunta.csv",
+        "reports/GEO-K13_A2/draws.csv",
+        "reports/GEO-K13_A2/estabilidade.csv",
+        "reports/GEO-K13_A2/estratos.csv",
+        "reports/GEO-K13_A2/gaussiana.csv",
+        "reports/GEO-K13_A2/heatmap.csv",
+        "reports/GEO-K13_A2/mercados.csv",
+        "reports/GEO-K13_A2/metricas_globais.csv",
+        "reports/GEO-K13_A2/semanas.csv",
+        "reports/GEO-K13_A2/sinais.csv",
+        "reports/GEO-K13_A2/waterfalls.csv",
+        "reports/GEO-K13_A3/agregacao.csv",
+        "reports/GEO-K13_A3/associacoes.csv",
+        "reports/GEO-K13_A3/classificacao_populacao.csv",
+        "reports/GEO-K13_A3/componentes.csv",
+        "reports/GEO-K13_A3/componentes_marginais.csv",
+        "reports/GEO-K13_A3/composicao_conjunta.csv",
+        "reports/GEO-K13_A3/draws.csv",
+        "reports/GEO-K13_A3/estabilidade.csv",
+        "reports/GEO-K13_A3/estratos.csv",
+        "reports/GEO-K13_A3/gaussiana.csv",
+        "reports/GEO-K13_A3/heatmap.csv",
+        "reports/GEO-K13_A3/mercados.csv",
+        "reports/GEO-K13_A3/metricas_globais.csv",
+        "reports/GEO-K13_A3/semanas.csv",
+        "reports/GEO-K13_A3/sinais.csv",
+        "reports/GEO-K13_A3/waterfalls.csv",
+        "reports/GEO_menos_NAT.csv",
+        "reports/NAT-K13_A3/associacoes.csv",
+        "reports/NAT-K13_A3/componentes.csv",
+        "reports/NAT-K13_A3/componentes_marginais.csv",
+        "reports/NAT-K13_A3/composicao_conjunta.csv",
+        "reports/NAT-K13_A3/draws.csv",
+        "reports/NAT-K13_A3/estabilidade.csv",
+        "reports/NAT-K13_A3/gaussiana.csv",
+        "reports/NAT-K13_A3/heatmap.csv",
+        "reports/NAT-K13_A3/mercados.csv",
+        "reports/NAT-K13_A3/metricas_globais.csv",
+        "reports/NAT-K13_A3/semanas.csv",
+        "reports/NAT-K13_A3/sinais.csv",
+        "reports/NAT-K13_A3/waterfalls.csv",
+        "reports/componentes_comparados.csv",
+        "reports/concentracao_A3_menos_A2_geo.csv",
+        "reports/concentracao_A3_menos_A2_week.csv",
+        "reports/principal_menos_replicacao.csv"
+      ],
+      "figuras": [
+        "figures/01_estabilidade_taxa_cell.png",
+        "figures/01_estabilidade_taxa_week.png",
+        "figures/02_estabilidade_quantis_cell.png",
+        "figures/02_estabilidade_quantis_week.png",
+        "figures/03_mercados_taxa.png",
+        "figures/04_mercados_severidade.png",
+        "figures/05_heatmap.png",
+        "figures/06_estratos.png",
+        "figures/07_temporal.png",
+        "figures/08_sinais.png",
+        "figures/09_componentes.png",
+        "figures/10_waterfalls.png",
+        "figures/11_comparacao.png",
+        "figures/12_comparacao.png",
+        "figures/13_massa_por_draw.png",
+        "figures/14_agregacao.png"
+      ],
+      "itens_manifesto": 131,
+      "manifesto_sha256": "6d2353deda0564beecb19c15f4c4d7b68206e11b396332a940a524e9792c9b2f"
+    },
+    "ETAPA_02_4_2_RESULTADOS.zip": {
+      "bytes": 35381671,
+      "sha256": "de6f8f6b11e201885ffd13fb6f03008737ab446d51e036c3846ccdbbd3e097f7",
+      "membros": 986,
+      "formatos": {
+        ".md": 2,
+        ".json": 685,
+        ".csv": 224,
+        ".png": 13,
+        ".log": 44,
+        ".npz": 18
+      },
+      "crc": "ok",
+      "tabelas": [
+        "contrastes.csv",
+        "contrastes_flexibilidade.csv",
+        "contrastes_historicos.csv",
+        "contrastes_quantis.csv",
+        "estabilidade_contrastes.csv",
+        "historico_241/GEO-K13_A2/agregacao.csv",
+        "historico_241/GEO-K13_A2/componentes.csv",
+        "historico_241/GEO-K13_A2/componentes_marginais.csv",
+        "historico_241/GEO-K13_A2/draws.csv",
+        "historico_241/GEO-K13_A2/estratos.csv",
+        "historico_241/GEO-K13_A2/mercados.csv",
+        "historico_241/GEO-K13_A2/metricas_globais.csv",
+        "historico_241/GEO-K13_A2/semanas.csv",
+        "historico_241/GEO-K13_A2/sinais.csv",
+        "historico_241/GEO-K13_A3/agregacao.csv",
+        "historico_241/GEO-K13_A3/componentes.csv",
+        "historico_241/GEO-K13_A3/componentes_marginais.csv",
+        "historico_241/GEO-K13_A3/draws.csv",
+        "historico_241/GEO-K13_A3/estratos.csv",
+        "historico_241/GEO-K13_A3/mercados.csv",
+        "historico_241/GEO-K13_A3/metricas_globais.csv",
+        "historico_241/GEO-K13_A3/semanas.csv",
+        "historico_241/GEO-K13_A3/sinais.csv",
+        "historico_241/NAT-K13_A3/componentes.csv",
+        "historico_241/NAT-K13_A3/componentes_marginais.csv",
+        "historico_241/NAT-K13_A3/draws.csv",
+        "historico_241/NAT-K13_A3/mercados.csv",
+        "historico_241/NAT-K13_A3/metricas_globais.csv",
+        "historico_241/NAT-K13_A3/semanas.csv",
+        "historico_241/NAT-K13_A3/sinais.csv",
+        "interacoes.csv",
+        "matriz_especificacoes.csv",
+        "matriz_evidencias.csv",
+        "reports/GEO-K13_A3/agregacao.csv",
+        "reports/GEO-K13_A3/associacao_componentes.csv",
+        "reports/GEO-K13_A3/associacoes.csv",
+        "reports/GEO-K13_A3/componentes.csv",
+        "reports/GEO-K13_A3/cruzamentos_essenciais.csv",
+        "reports/GEO-K13_A3/draws.csv",
+        "reports/GEO-K13_A3/estratos.csv",
+        "reports/GEO-K13_A3/flexibilidade_draws.csv",
+        "reports/GEO-K13_A3/gaussiana.csv",
+        "reports/GEO-K13_A3/geo_tempo_essencial.csv",
+        "reports/GEO-K13_A3/heatmap.csv",
+        "reports/GEO-K13_A3/mercados.csv",
+        "reports/GEO-K13_A3/metricas.csv",
+        "reports/GEO-K13_A3/parametros_draws.csv",
+        "reports/GEO-K13_A3/populacao.csv",
+        "reports/GEO-K13_A3/semanas.csv",
+        "reports/GEO-K13_A3/sinais.csv",
+        "reports/GEO-K13_C1/associacao_componentes.csv",
+        "reports/GEO-K13_C1/componentes.csv",
+        "reports/GEO-K13_C1/cruzamentos_essenciais.csv",
+        "reports/GEO-K13_C1/draws.csv",
+        "reports/GEO-K13_C1/flexibilidade_draws.csv",
+        "reports/GEO-K13_C1/geo_tempo_essencial.csv",
+        "reports/GEO-K13_C1/metricas.csv",
+        "reports/GEO-K13_C1/parametros_draws.csv",
+        "reports/GEO-K13_C2/associacao_componentes.csv",
+        "reports/GEO-K13_C2/componentes.csv",
+        "reports/GEO-K13_C2/cruzamentos_essenciais.csv",
+        "reports/GEO-K13_C2/draws.csv",
+        "reports/GEO-K13_C2/flexibilidade_draws.csv",
+        "reports/GEO-K13_C2/geo_tempo_essencial.csv",
+        "reports/GEO-K13_C2/metricas.csv",
+        "reports/GEO-K13_C2/parametros_draws.csv",
+        "reports/GEO-K13_C4/associacao_componentes.csv",
+        "reports/GEO-K13_C4/componentes.csv",
+        "reports/GEO-K13_C4/cruzamentos_essenciais.csv",
+        "reports/GEO-K13_C4/draws.csv",
+        "reports/GEO-K13_C4/flexibilidade_draws.csv",
+        "reports/GEO-K13_C4/geo_tempo_essencial.csv",
+        "reports/GEO-K13_C4/metricas.csv",
+        "reports/GEO-K13_C4/parametros_draws.csv",
+        "reports/GEO-K13_F1/associacao_componentes.csv",
+        "reports/GEO-K13_F1/componentes.csv",
+        "reports/GEO-K13_F1/cruzamentos_essenciais.csv",
+        "reports/GEO-K13_F1/draws.csv",
+        "reports/GEO-K13_F1/flexibilidade_draws.csv",
+        "reports/GEO-K13_F1/geo_tempo_essencial.csv",
+        "reports/GEO-K13_F1/metricas.csv",
+        "reports/GEO-K13_F1/parametros_draws.csv",
+        "reports/GEO-K13_F2/associacao_componentes.csv",
+        "reports/GEO-K13_F2/componentes.csv",
+        "reports/GEO-K13_F2/cruzamentos_essenciais.csv",
+        "reports/GEO-K13_F2/draws.csv",
+        "reports/GEO-K13_F2/flexibilidade_draws.csv",
+        "reports/GEO-K13_F2/geo_tempo_essencial.csv",
+        "reports/GEO-K13_F2/metricas.csv",
+        "reports/GEO-K13_F2/parametros_draws.csv",
+        "reports/GEO-K13_F3/agregacao.csv",
+        "reports/GEO-K13_F3/associacao_componentes.csv",
+        "reports/GEO-K13_F3/associacoes.csv",
+        "reports/GEO-K13_F3/componentes.csv",
+        "reports/GEO-K13_F3/cruzamentos_essenciais.csv",
+        "reports/GEO-K13_F3/draws.csv",
+        "reports/GEO-K13_F3/estratos.csv",
+        "reports/GEO-K13_F3/flexibilidade_draws.csv",
+        "reports/GEO-K13_F3/gaussiana.csv",
+        "reports/GEO-K13_F3/geo_tempo_essencial.csv",
+        "reports/GEO-K13_F3/heatmap.csv",
+        "reports/GEO-K13_F3/mercados.csv",
+        "reports/GEO-K13_F3/metricas.csv",
+        "reports/GEO-K13_F3/parametros_draws.csv",
+        "reports/GEO-K13_F3/populacao.csv",
+        "reports/GEO-K13_F3/semanas.csv",
+        "reports/GEO-K13_F3/sinais.csv",
+        "reports/GEO-K13_F4/agregacao.csv",
+        "reports/GEO-K13_F4/associacao_componentes.csv",
+        "reports/GEO-K13_F4/associacoes.csv",
+        "reports/GEO-K13_F4/componentes.csv",
+        "reports/GEO-K13_F4/cruzamentos_essenciais.csv",
+        "reports/GEO-K13_F4/draws.csv",
+        "reports/GEO-K13_F4/estratos.csv",
+        "reports/GEO-K13_F4/flexibilidade_draws.csv",
+        "reports/GEO-K13_F4/gaussiana.csv",
+        "reports/GEO-K13_F4/geo_tempo_essencial.csv",
+        "reports/GEO-K13_F4/heatmap.csv",
+        "reports/GEO-K13_F4/mercados.csv",
+        "reports/GEO-K13_F4/metricas.csv",
+        "reports/GEO-K13_F4/parametros_draws.csv",
+        "reports/GEO-K13_F4/populacao.csv",
+        "reports/GEO-K13_F4/semanas.csv",
+        "reports/GEO-K13_F4/sinais.csv",
+        "reports/GEO-K13_F5/associacao_componentes.csv",
+        "reports/GEO-K13_F5/componentes.csv",
+        "reports/GEO-K13_F5/cruzamentos_essenciais.csv",
+        "reports/GEO-K13_F5/draws.csv",
+        "reports/GEO-K13_F5/flexibilidade_draws.csv",
+        "reports/GEO-K13_F5/geo_tempo_essencial.csv",
+        "reports/GEO-K13_F5/metricas.csv",
+        "reports/GEO-K13_F5/parametros_draws.csv",
+        "reports/GEO-K13_R1/associacao_componentes.csv",
+        "reports/GEO-K13_R1/componentes.csv",
+        "reports/GEO-K13_R1/cruzamentos_essenciais.csv",
+        "reports/GEO-K13_R1/draws.csv",
+        "reports/GEO-K13_R1/flexibilidade_draws.csv",
+        "reports/GEO-K13_R1/geo_tempo_essencial.csv",
+        "reports/GEO-K13_R1/metricas.csv",
+        "reports/GEO-K13_R1/parametros_draws.csv",
+        "reports/GEO-K13_R2/associacao_componentes.csv",
+        "reports/GEO-K13_R2/componentes.csv",
+        "reports/GEO-K13_R2/cruzamentos_essenciais.csv",
+        "reports/GEO-K13_R2/draws.csv",
+        "reports/GEO-K13_R2/flexibilidade_draws.csv",
+        "reports/GEO-K13_R2/geo_tempo_essencial.csv",
+        "reports/GEO-K13_R2/metricas.csv",
+        "reports/GEO-K13_R2/parametros_draws.csv",
+        "reports/GEO-K13_R3/agregacao.csv",
+        "reports/GEO-K13_R3/associacao_componentes.csv",
+        "reports/GEO-K13_R3/associacoes.csv",
+        "reports/GEO-K13_R3/componentes.csv",
+        "reports/GEO-K13_R3/cruzamentos_essenciais.csv",
+        "reports/GEO-K13_R3/draws.csv",
+        "reports/GEO-K13_R3/estratos.csv",
+        "reports/GEO-K13_R3/flexibilidade_draws.csv",
+        "reports/GEO-K13_R3/gaussiana.csv",
+        "reports/GEO-K13_R3/geo_tempo_essencial.csv",
+        "reports/GEO-K13_R3/heatmap.csv",
+        "reports/GEO-K13_R3/mercados.csv",
+        "reports/GEO-K13_R3/metricas.csv",
+        "reports/GEO-K13_R3/parametros_draws.csv",
+        "reports/GEO-K13_R3/populacao.csv",
+        "reports/GEO-K13_R3/semanas.csv",
+        "reports/GEO-K13_R3/sinais.csv",
+        "reports/GEO-K13_R34/associacao_componentes.csv",
+        "reports/GEO-K13_R34/componentes.csv",
+        "reports/GEO-K13_R34/cruzamentos_essenciais.csv",
+        "reports/GEO-K13_R34/draws.csv",
+        "reports/GEO-K13_R34/flexibilidade_draws.csv",
+        "reports/GEO-K13_R34/geo_tempo_essencial.csv",
+        "reports/GEO-K13_R34/metricas.csv",
+        "reports/GEO-K13_R34/parametros_draws.csv",
+        "reports/GEO-K13_R4/agregacao.csv",
+        "reports/GEO-K13_R4/associacao_componentes.csv",
+        "reports/GEO-K13_R4/associacoes.csv",
+        "reports/GEO-K13_R4/componentes.csv",
+        "reports/GEO-K13_R4/cruzamentos_essenciais.csv",
+        "reports/GEO-K13_R4/draws.csv",
+        "reports/GEO-K13_R4/estratos.csv",
+        "reports/GEO-K13_R4/flexibilidade_draws.csv",
+        "reports/GEO-K13_R4/gaussiana.csv",
+        "reports/GEO-K13_R4/geo_tempo_essencial.csv",
+        "reports/GEO-K13_R4/heatmap.csv",
+        "reports/GEO-K13_R4/mercados.csv",
+        "reports/GEO-K13_R4/metricas.csv",
+        "reports/GEO-K13_R4/parametros_draws.csv",
+        "reports/GEO-K13_R4/populacao.csv",
+        "reports/GEO-K13_R4/semanas.csv",
+        "reports/GEO-K13_R4/sinais.csv",
+        "reports/GEO-K13_R5/associacao_componentes.csv",
+        "reports/GEO-K13_R5/componentes.csv",
+        "reports/GEO-K13_R5/cruzamentos_essenciais.csv",
+        "reports/GEO-K13_R5/draws.csv",
+        "reports/GEO-K13_R5/flexibilidade_draws.csv",
+        "reports/GEO-K13_R5/geo_tempo_essencial.csv",
+        "reports/GEO-K13_R5/metricas.csv",
+        "reports/GEO-K13_R5/parametros_draws.csv",
+        "reports/NAT-K13_A3/associacao_componentes.csv",
+        "reports/NAT-K13_A3/componentes.csv",
+        "reports/NAT-K13_A3/cruzamentos_essenciais.csv",
+        "reports/NAT-K13_A3/draws.csv",
+        "reports/NAT-K13_A3/flexibilidade_draws.csv",
+        "reports/NAT-K13_A3/geo_tempo_essencial.csv",
+        "reports/NAT-K13_A3/metricas.csv",
+        "reports/NAT-K13_A3/parametros_draws.csv",
+        "reports/NAT-K13_R3/associacao_componentes.csv",
+        "reports/NAT-K13_R3/componentes.csv",
+        "reports/NAT-K13_R3/cruzamentos_essenciais.csv",
+        "reports/NAT-K13_R3/draws.csv",
+        "reports/NAT-K13_R3/flexibilidade_draws.csv",
+        "reports/NAT-K13_R3/geo_tempo_essencial.csv",
+        "reports/NAT-K13_R3/metricas.csv",
+        "reports/NAT-K13_R3/parametros_draws.csv",
+        "reports/NAT-K13_R34/associacao_componentes.csv",
+        "reports/NAT-K13_R34/componentes.csv",
+        "reports/NAT-K13_R34/cruzamentos_essenciais.csv",
+        "reports/NAT-K13_R34/draws.csv",
+        "reports/NAT-K13_R34/flexibilidade_draws.csv",
+        "reports/NAT-K13_R34/geo_tempo_essencial.csv",
+        "reports/NAT-K13_R34/metricas.csv",
+        "reports/NAT-K13_R34/parametros_draws.csv",
+        "transportabilidade_quantis.csv",
+        "transportabilidade_semanal.csv"
+      ],
+      "figuras": [
+        "figures/01_matriz_experimental.png",
+        "figures/02_restauracoes.png",
+        "figures/03_regularizacao.png",
+        "figures/04_frequencia_severidade.png",
+        "figures/05_distribuicoes_preditivas.png",
+        "figures/06_componentes.png",
+        "figures/07_tempo_interceptos.png",
+        "figures/08_controles_promo.png",
+        "figures/09_tradeoff.png",
+        "figures/10_interacoes.png",
+        "figures/11_verificacao_nacional.png",
+        "figures/12_estabilidade.png",
+        "figures/13_diagnosticos_geo_tempo.png"
+      ],
+      "itens_manifesto": 985,
+      "manifesto_sha256": "eb6fba50d7d8521f95016bd3df2d4ab0c2bde9ccdc0a22bd25c6d2d00bb9d20a"
+    },
+    "ETAPA_02_4_3_RESULTADOS.zip": {
+      "bytes": 816358,
+      "sha256": "7fdc0ef78ed008864299184e7ec7849a3fd36e137083ac73a3fc508d4678bdd3",
+      "membros": 118,
+      "formatos": {
+        ".md": 4,
+        ".json": 95,
+        ".csv": 7,
+        ".png": 8,
+        ".log": 4
+      },
+      "crc": "ok",
+      "tabelas": [
+        "associacoes.csv",
+        "canais.csv",
+        "contrastes.csv",
+        "estabilidade.csv",
+        "mercados.csv",
+        "momentos.csv",
+        "preditiva.csv"
+      ],
+      "figuras": [
+        "figuras/01.png",
+        "figuras/02.png",
+        "figuras/03.png",
+        "figuras/04.png",
+        "figuras/05.png",
+        "figuras/06.png",
+        "figuras/07.png",
+        "figuras/08.png"
+      ],
+      "itens_manifesto": 117,
+      "manifesto_sha256": "0b759f2127ab86a637fe61eecae72a93891f182a742796d8ef963eb0ac92c4c5"
+    },
+    "ETAPA_02_4_5_1_RESULTADOS.zip": {
+      "bytes": 337808,
+      "sha256": "6b556702d16c992427a833b0748aac251756b8b29d8f2a3eb2525d5031316cd5",
+      "membros": 57,
+      "formatos": {
+        ".json": 32,
+        ".md": 2,
+        ".csv": 9,
+        ".png": 7,
+        ".log": 7
+      },
+      "crc": "ok",
+      "tabelas": [
+        "contribuicoes.csv",
+        "convergencia.csv",
+        "momentos.csv",
+        "nao_midia.csv",
+        "parametros.csv",
+        "ppc_500.csv",
+        "precisao_lotes_500.csv",
+        "transformacoes.csv",
+        "viabilidade.csv"
+      ],
+      "figuras": [
+        "figura_01.png",
+        "figura_02.png",
+        "figura_03.png",
+        "figura_04.png",
+        "figura_05.png",
+        "figura_06.png",
+        "figura_07.png"
+      ],
+      "itens_manifesto": 56,
+      "manifesto_sha256": "37e178229a506b443db636a7e5a00042fc56c35b4378c8c6f57101fb5860095c"
+    },
+    "ETAPA_02_4_6_ENTREGA.zip": {
+      "bytes": 545160,
+      "sha256": "b12702ec2075d74529ea97d79fd23a102387cff10b00da7770bfab33c4c0652a",
+      "membros": 33,
+      "formatos": {
+        ".zip": 1,
+        ".json": 6,
+        ".txt": 1,
+        ".md": 10,
+        ".csv": 7,
+        ".diff": 1,
+        ".ipynb": 1,
+        ".py": 6
+      },
+      "crc": "ok",
+      "tabelas": [
+        "docs/pre_mcmc/ETAPA_02_4_6_MATRIZ_DECISOES.csv",
+        "docs/pre_mcmc/evidencias/contribuicoes.csv",
+        "docs/pre_mcmc/evidencias/convergencia.csv",
+        "docs/pre_mcmc/evidencias/momentos.csv",
+        "docs/pre_mcmc/evidencias/nao_midia.csv",
+        "docs/pre_mcmc/evidencias/parametros.csv",
+        "docs/pre_mcmc/evidencias/ppc_500.csv"
+      ],
+      "figuras": [],
+      "itens_manifesto": 32,
+      "manifesto_sha256": "3a1c1f7f34fcf425d167ad2efa31866b0d3867599090df95d035974aadad6086"
+    },
+    "ETAPA_02_4_6_VALIDACAO_COLAB.zip": {
+      "bytes": 23214,
+      "sha256": "1a416ca1a5a53a4990dc2698ffc63692e04cfbb32667982fc36749df52556060",
+      "membros": 25,
+      "formatos": {
+        ".json": 21,
+        ".log": 4
+      },
+      "crc": "ok",
+      "tabelas": [],
+      "figuras": [],
+      "itens_manifesto": 24,
+      "manifesto_sha256": "48fb3490a4d007a09054498b83a6f6866748aa4d5f17a69b072f8c67305ab118"
+    }
+  },
+  "proveniencia": {
+    "22": "02.2.1, script V2 idêntico à célula de índice 17. Texto do worker conferido com proveniencia.json. Sem manifesto global.",
+    "22_worker": "35c102b15fbbebede00cf81eb147b3c5e928628ed2facab20d03c087db48da3f",
+    "241": "GEO A3 e NAT A3 com 2.000 draws por modelo. A2 4.000 mais 1.000 independentes.",
+    "242": "C4 idêntico a reference/c4.json das dependências V2.",
+    "243": "Método V2. spec_H2.json idêntico a GEO_H2.json da 2.4.5.1.",
+    "2451": "Resultados de 500 draws. D em seis canais.",
+    "246": "32 arquivos idênticos ao pacote 2.4.6. Contrato idêntico ao oficial.json da validação.",
+    "246_validacao": {
+      "completo": true,
+      "etapas": {
+        "07.status.json": {
+          "ok": true
+        },
+        "06.status.json": {
+          "ok": true
+        },
+        "04.status.json": {
+          "ok": true
+        },
+        "01.status.json": {
+          "ok": true
+        },
+        "03.status.json": {
+          "ok": true
+        },
+        "05.status.json": {
+          "ok": true
+        },
+        "02.status.json": {
+          "ok": true
+        }
+      },
+      "limites": "Verificação técnica pré-MCMC. Sem inferência, convergência, PPC ou avaliação reservada. Exige revisão central."
+    }
+  },
+  "evidencias": {
+    "c01-porte": {
+      "tipo": "tabela histórica selecionada e formatada",
+      "fonte": "outputs/tables/channel_geo_interpretation.csv",
+      "sha256": "0c3e37de956a987d436c5ca85a1e3dbdb6ec44c6882f7ee66fe731476f97d551",
+      "bytes": 580,
+      "interpretacao": "c01-ritmo"
+    },
+    "c02-datas": {
+      "tipo": "máscaras recuperadas",
+      "fonte": "configs/holdouts/holdout_semanas_comuns.csv",
+      "sha256": "6fd386f8833d0f64c3f51b3a35e81e93f76bf7e7abf180468a2ef7317add110f",
+      "bytes": 571,
+      "interpretacao": "c02-escala"
+    },
+    "c03-primeiro-ppc": {
+      "tipo": "tabela histórica selecionada e formatada",
+      "fonte": "ETAPA_02_1_3_RELATORIO_EXECUCAO_COLAB (1).md · §9",
+      "sha256": "e8ded4ba3f29423517d1489a246d740ecaf7d90334894ecb647c5b487217f143",
+      "bytes": 426,
+      "interpretacao": "c03-alertas"
+    },
+    "c04-limites": {
+      "tipo": "dedução ilustrada",
+      "fonte": "ETAPA_02_2_RELATORIO_DESENHO_PRIORS.md + ETAPA_02_3_REVISAO_CIENTIFICA_INDEPENDENTE.md · §§3–4",
+      "sha256": "a528c90f25659308ccbd71627354f38756057ef482b7a78c08e1abb21ba98329",
+      "bytes": 237,
+      "interpretacao": "c04-cauda"
+    },
+    "c05-ancoras": {
+      "tipo": "tabela histórica selecionada e formatada",
+      "fonte": "ETAPA_02_2_RESULTADOS_PRIORS.zip / GEO-K13_A1.json + NAT-K13_A1.json · calibracao",
+      "sha256": "836493aea95d3ae2cd21591da5a6af4945524812f211dc4cb99785cd983cc9e0",
+      "bytes": 512,
+      "interpretacao": "c05-etapas"
+    },
+    "c05-retirada": {
+      "tipo": "tabela histórica selecionada e formatada",
+      "fonte": "ETAPA_02_2_RESULTADOS_PRIORS.zip / incrementos_canais.csv",
+      "sha256": "4f80642ea15148004247e645547c913b46e0d24bc8781c3a4c0c6741a01bcf6f",
+      "bytes": 197,
+      "interpretacao": "c05-centro-cauda"
+    },
+    "c05-semanas": {
+      "tipo": "PNG histórico integral",
+      "fonte": "ETAPA_02_2_RESULTADOS_PRIORS.zip / comparacao_semanal.png",
+      "sha256": "046a3d4da42eac1a8cf614b6f4648d5312800bd89953297b4308dc85da0c9f3a",
+      "bytes": 43308,
+      "interpretacao": "c05-intervalos"
+    },
+    "c05-sinais": {
+      "tipo": "tabela histórica selecionada e formatada",
+      "fonte": "ETAPA_02_2_RESULTADOS_PRIORS.zip / comparacao.csv",
+      "sha256": "7e149e2b231ce9cda04a112e83775670a641e75ac75552822d8523401bcf0fa5",
+      "bytes": 614,
+      "interpretacao": "c05-restante"
+    },
+    "c06-exemplo-massa": {
+      "tipo": "exemplo ilustrativo executável",
+      "fonte": "ETAPA_02_4_1_RESULTADOS.zip / RELATORIO_CIENTIFICO.md",
+      "sha256": "e46827729f97bdcc01c93efdfad1efb1ddf7afa277ba61bd339ebd94ed12bb5b",
+      "bytes": 97,
+      "interpretacao": "c06-incerteza"
+    },
+    "c06-estabilidade": {
+      "tipo": "PNG histórico integral",
+      "fonte": "ETAPA_02_4_1_RESULTADOS.zip / figures/01_estabilidade_taxa_cell.png",
+      "sha256": "1d0c0364c523b526a1d18432f0cebfd584e0c348d7f4917d11909d012b34c645",
+      "bytes": 106306,
+      "interpretacao": "c06-precisao"
+    },
+    "c06-peso": {
+      "tipo": "tabela histórica selecionada e formatada",
+      "fonte": "ETAPA_02_4_1_RESULTADOS.zip / reports/GEO-K13_A3/metricas_globais.csv",
+      "sha256": "5613f85190623ce266ebfa52668e1fe5d52a7be4e2ce33fd37dbff9fadd56473",
+      "bytes": 532,
+      "interpretacao": "c06-gravidade"
+    },
+    "c06-compensacao": {
+      "tipo": "PNG histórico integral",
+      "fonte": "ETAPA_02_4_1_RESULTADOS.zip / figures/14_agregacao.png",
+      "sha256": "ae3a52752d0bbe76e2b1a0fe6b6d413f2db2c3c596ed87f69aa483555f73b143",
+      "bytes": 50299,
+      "interpretacao": "c06-geografia"
+    },
+    "c07-restaurar": {
+      "tipo": "PNG histórico integral",
+      "fonte": "ETAPA_02_4_2_RESULTADOS.zip / figures/02_restauracoes.png",
+      "sha256": "a1bfab1acefb28880b363ed025f41a773e946905ca8215f6f0f423c1fb6d8865",
+      "bytes": 76733,
+      "interpretacao": "c07-diagnostico-r"
+    },
+    "c07-reduzir": {
+      "tipo": "PNG histórico integral",
+      "fonte": "ETAPA_02_4_2_RESULTADOS.zip / figures/03_regularizacao.png",
+      "sha256": "7afb3520ec050b889e6fdbbbcb93e7768af1e85cd5f3c489680d0d0f205d6640",
+      "bytes": 77612,
+      "interpretacao": "c07-diagnostico-f"
+    },
+    "c07-combinar": {
+      "tipo": "tabela histórica selecionada e formatada",
+      "fonte": "ETAPA_02_4_2_RESULTADOS.zip / matriz_evidencias.csv",
+      "sha256": "cb781247b68f8bbebace0a3c4bc151bad321946119cecfb812371e59919bf531",
+      "bytes": 568,
+      "interpretacao": "c07-decisao-c4"
+    },
+    "c08-razoes": {
+      "tipo": "PNG histórico integral",
+      "fonte": "ETAPA_02_4_3_RESULTADOS.zip / figuras/03.png",
+      "sha256": "9371387bf5ee37815a615158d902656bcd9babd8a7627a344c76eee6ae584848",
+      "bytes": 65276,
+      "interpretacao": "c08-percentis"
+    },
+    "c08-efeitos": {
+      "tipo": "tabela histórica selecionada e formatada",
+      "fonte": "ETAPA_02_4_3_RESULTADOS.zip / momentos.csv + preditiva.csv",
+      "sha256": "d03cd7b4b76e320a8126d4bedf3b1b588e315cf8a405e4e7271b87fbc7daa976",
+      "bytes": 484,
+      "interpretacao": "c08-dispersao"
+    },
+    "c08-parcelas": {
+      "tipo": "PNG histórico integral",
+      "fonte": "ETAPA_02_4_3_RESULTADOS.zip / figuras/05.png",
+      "sha256": "577159b32d54151e0198922674af403f327bb7752d5648fc00440a813315ae8d",
+      "bytes": 41088,
+      "interpretacao": "c08-escolha"
+    },
+    "c08-concentracao": {
+      "tipo": "tabela histórica selecionada e formatada",
+      "fonte": "ETAPA_02_4_3_RESULTADOS.zip / canais.csv + associacoes.csv",
+      "sha256": "c5d423b3da7d36eab8db3bbcc19348daf453e6aaacb72e32ef6581ae3f87a98d",
+      "bytes": 353,
+      "interpretacao": "c08-volume"
+    },
+    "c09-denominador": {
+      "tipo": "identidade e exemplo ilustrativo",
+      "fonte": "ETAPA_02_4_4_AVALIACAO_PRIORS_CONTRIBUICAO.md · §§3–7",
+      "sha256": "2fe6205afcbd153e1205cd8d0f650984920f6f893b7acc5a1defd572010bbdec",
+      "bytes": 123,
+      "interpretacao": "c09-escolha-parametro"
+    },
+    "c11-convergencia": {
+      "tipo": "tabela histórica selecionada e formatada",
+      "fonte": "ETAPA_02_4_5_1_RESULTADOS.zip / convergencia.csv",
+      "sha256": "d339f93318aedbf217f1ebbcb2d3f5d5f7a0918253c44e087324307be1fcf30b",
+      "bytes": 739,
+      "interpretacao": "c11-grade"
+    },
+    "c11-fronteira": {
+      "tipo": "PNG histórico integral",
+      "fonte": "ETAPA_02_4_5_1_RESULTADOS.zip / figura_01.png",
+      "sha256": "c659bc33266d81d143b412da9a3f875acba3cd9241351bce2fa6c60f32e78c04",
+      "bytes": 81088,
+      "interpretacao": "c11-espaco"
+    },
+    "c11-medias": {
+      "tipo": "integração e simulações históricas",
+      "fonte": "ETAPA_02_4_5_1_RESULTADOS.zip / contribuicoes.csv + ppc_500.csv",
+      "sha256": "4fb6aee49dbfe6596e75e619fa23141343df7cd772ac319b7b79b37b24bbea9b",
+      "bytes": 770,
+      "interpretacao": "c11-erro"
+    },
+    "c11-forma": {
+      "tipo": "PNG histórico integral",
+      "fonte": "ETAPA_02_4_5_1_RESULTADOS.zip / figura_04.png",
+      "sha256": "ac711047546f5f3a91d92cc43a5454e838f7ca0b6a3fb1bfe7aab42042be4b0e",
+      "bytes": 37557,
+      "interpretacao": "c11-quantis"
+    },
+    "c11-ppc": {
+      "tipo": "PNG histórico integral",
+      "fonte": "ETAPA_02_4_5_1_RESULTADOS.zip / figura_07.png",
+      "sha256": "2796b191656f7918f78b08ed315fe611ff96e56df57e0b634d344152f0f14c5d",
+      "bytes": 60704,
+      "interpretacao": "c11-eventos"
+    },
+    "c11-condicional": {
+      "tipo": "tabela histórica selecionada e formatada",
+      "fonte": "ETAPA_02_4_5_1_RESULTADOS.zip / ppc_500.csv · cond_*",
+      "sha256": "f378eff6f011f43ed9a233a753af197e3b5c792e3a396a21bd569e50d1809108",
+      "bytes": 566,
+      "interpretacao": "c11-parada"
+    },
+    "c11-amplitude": {
+      "tipo": "tabela histórica selecionada e formatada",
+      "fonte": "ETAPA_02_4_5_1_RESULTADOS.zip / ppc_500.csv · expected_week_amplitude",
+      "sha256": "cd1843513fd272b5ff3a8f8a61a688f2ab082acb8512b14c963206649c280cb2",
+      "bytes": 314,
+      "interpretacao": "c11-encerramento"
+    },
+    "c11-nao-midia": {
+      "tipo": "PNG histórico integral",
+      "fonte": "ETAPA_02_4_5_1_RESULTADOS.zip / figura_06.png",
+      "sha256": "77a706a1c55eeee498bfb29dbe8a40bde755a7a17b4e930af2a367b710e5d7a0",
+      "bytes": 40057,
+      "interpretacao": "c11-competicao"
+    },
+    "c12-contrato": {
+      "tipo": "contrato oficial em precisão integral",
+      "fonte": "configs/pre_mcmc.json · modelos → parametros + ETAPA_02_4_5_1_RESULTADOS.zip / parametros.csv",
+      "sha256": "9a30426737237704a01cb6484935ef49284765a4a656521334b1a53c9451aaee",
+      "bytes": 786,
+      "interpretacao": "c12-construcao"
+    },
+    "c12-colab": {
+      "tipo": "validação computacional Colab",
+      "fonte": "ETAPA_02_4_6_VALIDACAO_COLAB.zip / GEO-K13_resolvido.json + NAT-K13_resolvido.json + GEO-K13_holdouts.json + NAT-K13_holdouts.json",
+      "sha256": "6d8b4c25d0d7cf81667107336a16402a66a6d87798409b1c06a40ac490b89104",
+      "bytes": 414,
+      "interpretacao": "c12-residuo"
+    },
+    "c12-reconciliar": {
+      "tipo": "diagnóstico de arredondamento recuperado",
+      "fonte": "ETAPA_02_4_6_VALIDACAO_COLAB.zip / GEO-K13_contrastes.json + NAT-K13_contrastes.json",
+      "sha256": "6781bc0d2b6ee295aca4f449e821a361a2d196150e3fe950ec2e28d5f065c9be",
+      "bytes": 1212,
+      "interpretacao": "c12-fronteira"
+    }
+  },
+  "imagens": {
+    "c05-semanas": {
+      "fonte": "ETAPA_02_2_RESULTADOS_PRIORS.zip / comparacao_semanal.png",
+      "bytes": 43308,
+      "sha256": "046a3d4da42eac1a8cf614b6f4648d5312800bd89953297b4308dc85da0c9f3a",
+      "pixels": [
+        960,
+        540
+      ]
+    },
+    "c06-estabilidade": {
+      "fonte": "ETAPA_02_4_1_RESULTADOS.zip / figures/01_estabilidade_taxa_cell.png",
+      "bytes": 106306,
+      "sha256": "1d0c0364c523b526a1d18432f0cebfd584e0c348d7f4917d11909d012b34c645",
+      "pixels": [
+        2329,
+        679
+      ]
+    },
+    "c06-compensacao": {
+      "fonte": "ETAPA_02_4_1_RESULTADOS.zip / figures/14_agregacao.png",
+      "bytes": 50299,
+      "sha256": "ae3a52752d0bbe76e2b1a0fe6b6d413f2db2c3c596ed87f69aa483555f73b143",
+      "pixels": [
+        1504,
+        679
+      ]
+    },
+    "c07-restaurar": {
+      "fonte": "ETAPA_02_4_2_RESULTADOS.zip / figures/02_restauracoes.png",
+      "bytes": 76733,
+      "sha256": "a1bfab1acefb28880b363ed025f41a773e946905ca8215f6f0f423c1fb6d8865",
+      "pixels": [
+        2033,
+        1041
+      ]
+    },
+    "c07-reduzir": {
+      "fonte": "ETAPA_02_4_2_RESULTADOS.zip / figures/03_regularizacao.png",
+      "bytes": 77612,
+      "sha256": "7afb3520ec050b889e6fdbbbcb93e7768af1e85cd5f3c489680d0d0f205d6640",
+      "pixels": [
+        2033,
+        1041
+      ]
+    },
+    "c08-razoes": {
+      "fonte": "ETAPA_02_4_3_RESULTADOS.zip / figuras/03.png",
+      "bytes": 65276,
+      "sha256": "9371387bf5ee37815a615158d902656bcd9babd8a7627a344c76eee6ae584848",
+      "pixels": [
+        1240,
+        620
+      ]
+    },
+    "c08-parcelas": {
+      "fonte": "ETAPA_02_4_3_RESULTADOS.zip / figuras/05.png",
+      "bytes": 41088,
+      "sha256": "577159b32d54151e0198922674af403f327bb7752d5648fc00440a813315ae8d",
+      "pixels": [
+        1240,
+        620
+      ]
+    },
+    "c11-fronteira": {
+      "fonte": "ETAPA_02_4_5_1_RESULTADOS.zip / figura_01.png",
+      "bytes": 81088,
+      "sha256": "c659bc33266d81d143b412da9a3f875acba3cd9241351bce2fa6c60f32e78c04",
+      "pixels": [
+        1185,
+        593
+      ]
+    },
+    "c11-forma": {
+      "fonte": "ETAPA_02_4_5_1_RESULTADOS.zip / figura_04.png",
+      "bytes": 37557,
+      "sha256": "ac711047546f5f3a91d92cc43a5454e838f7ca0b6a3fb1bfe7aab42042be4b0e",
+      "pixels": [
+        1183,
+        594
+      ]
+    },
+    "c11-ppc": {
+      "fonte": "ETAPA_02_4_5_1_RESULTADOS.zip / figura_07.png",
+      "bytes": 60704,
+      "sha256": "2796b191656f7918f78b08ed315fe611ff96e56df57e0b634d344152f0f14c5d",
+      "pixels": [
+        1783,
+        595
+      ]
+    },
+    "c11-nao-midia": {
+      "fonte": "ETAPA_02_4_5_1_RESULTADOS.zip / figura_06.png",
+      "bytes": 40057,
+      "sha256": "77a706a1c55eeee498bfb29dbe8a40bde755a7a17b4e930af2a367b710e5d7a0",
+      "pixels": [
+        1484,
+        594
+      ]
+    }
+  },
+  "quantidades": {
+    "capitulos": 14,
+    "celulas": 102,
+    "codigo": 33,
+    "saidas_texto": 20,
+    "png": 11,
+    "excertos": 10,
+    "matriz_cientifica": 102,
+    "matriz_pedagogica": 14
+  },
+  "auditoria": {
+    "nbformat": "4.5",
+    "sha256_schema": "523e3578ddbfcad52933d2423dc5951114ef73f48df180b6a601498ba5ca071a",
+    "validacao": "JSON Schema Draft 4. Sintaxe e apresentação local verificadas. IPython substituído por capturador dos bytes de imagem no teste. Sem kernel ou renderização GitHub.",
+    "execucao_cientifica": false,
+    "integridade_preexistentes": true,
+    "holdout": "Assinatura conferida por datas, sem resposta",
+    "sha256_treino": "98e87fd4aa76e7891e26998ac2605275a0c1f81c25d4c17376eeef288d3c0d07"
+  },
+  "dependencias_de_reproducao": {
+    "leitura": "Jupyter ou renderizador de IPYNB com saídas. Nenhum pacote histórico necessário.",
+    "apresentacao": "Python 3 e IPython para exibição opcional dos PNGs preservados na cópia salva.",
+    "historica": "Roteiros históricos, saídas originais e respectivos módulos e pacotes protegidos. Correção de API 2.2.1 e V2 de 2.4.3. Não há reprodução científica automática.",
+    "contrato": "configs/pre_mcmc.json",
+    "ambiente": {
+      "cpu_backend": "jax",
+      "float_dtype": "float64",
+      "jax_prng_impl": "threefry2x32",
+      "origin": {
+        "url": "https://github.com/google/meridian.git",
+        "vcs_info": {
+          "commit_id": "02111531f8661373aa7b6ba31c316c67d72d1dd2",
+          "requested_revision": "02111531f8661373aa7b6ba31c316c67d72d1dd2",
+          "vcs": "git"
+        }
+      },
+      "pinned_source_sha256": {
+        "meridian/analysis/analyzer.py": "3865e7cb5b07fc44c4dfba24687a7967b057908da0784c18d4014221bd44942d",
+        "meridian/analysis/tensors.py": "66e1db4d2a57cc3cd1064d2c0adac364c45057b7a31087bacad76cdb4b3f7f26",
+        "meridian/backend/__init__.py": "1fca6466e37704b6b0f21637e99f51e54b34bc1d080d48716663edc0fce1d9ba",
+        "meridian/backend/config.py": "7d37cef2877494276b4d6ef9e5595340240dbbbbf80d7984f165f8f488631ba0",
+        "meridian/constants.py": "baf108a8dc8d3263b9bc3d17ce886c587ef3c0080bd5168309aa174fa535f608",
+        "meridian/data/data_frame_input_data_builder.py": "436367a85d54755aae65a31c9ddb78e482a3242ba9e2e261d4fabc2c048a988e",
+        "meridian/data/input_data.py": "c1db2a91c312bc62b6f0aaea1666a66812e0f7ae3349e3fe05cfc3314d251b3f",
+        "meridian/data/input_data_builder.py": "4893f81185aca302384cb27876bebac57c3cbad3ca352a6b0e7f992c4213f03b",
+        "meridian/model/adstock_hill.py": "a7a14a35be907b1e680962a8d3872b2c139e5f093e91a1916b2d34ad55aea2ed",
+        "meridian/model/context.py": "0b6c161899dfa3b45344a9407f677737ed8ff20ae8f8de21de5c4281f6145601",
+        "meridian/model/equations.py": "f0c71434c9f0054237c4fda45624c3134f3795dd961a3987383f45397a4209c0",
+        "meridian/model/knots.py": "9f110fcc06ba3547a727e9eb2c49b3f5935e3e7739495e0d6c03054ff636f79a",
+        "meridian/model/model.py": "e3c085af11ad44e124b44c1ba1222ad2d83d48552472caf143a85911cbe4850b",
+        "meridian/model/posterior_sampler.py": "ade6c1b1480133a30844e5b054b646b369aa63306e97c6445cd0d560f516d251",
+        "meridian/model/prior_distribution.py": "1024eed4469f28667b684a75d6cf9213f5c01f79eb56cdca3c59c037e6b50e0c",
+        "meridian/model/prior_sampler.py": "b174d3e9ed8c8805d4dcab39a8a91ba7885f79535d08d64bc1dd0bf878df8a43",
+        "meridian/model/spec.py": "46e38dd7b338c89050d51ed63cd5b38a0689cc3ba22645a14fb034e97f1e0a4d",
+        "meridian/model/transformers.py": "1b64eaf57b839e0cea83fd62c67e6227e114b5fd2fa3652a4a1dafb45b9b8734"
+      },
+      "python": "3.13.18",
+      "versions": {
+        "PyYAML": "6.0.2",
+        "arviz": "0.19.0",
+        "google-meridian": "2.1.0",
+        "jax": "0.12.0.1",
+        "jaxlib": "0.12.0.1",
+        "matplotlib": "3.10.8",
+        "ml-dtypes": "0.6.0",
+        "natsort": "7.1.1",
+        "numpy": "2.3.5",
+        "pandas": "2.2.3",
+        "scipy": "1.17.0",
+        "tensorflow": "2.21.0",
+        "tf-keras": "2.21.0",
+        "tfp-nightly": "0.26.0.dev20260130",
+        "xarray": "2026.9.0"
+      }
+    },
+    "modulos_em_pacotes": {
+      "ETAPA_02_4_2_DEPENDENCIAS.zip": {
+        "bytes": 3710937,
+        "sha256": "0724f528bdf77fa47f81c688107bd4a60a9aab1259bd0b0e2492124e93a6b1e8",
+        "crc": "ok",
+        "modulos": {
+          "program/audit_static.py": "c7729e766f23f85daf5b9a963efa7ef34df6fce841c5210c8b72140d12638992",
+          "program/design.py": "2d24c0541f6e9c3b71d4ab94ac39c2cc47e02a940cf0330d35daf1aced438009",
+          "program/diagnostics.py": "848d7f8c617a2c4a4d9635d1e73b95e751f1204301e0e4fc547f4ffc646e7685",
+          "program/effects.py": "d13de51c349be702dcde6c78e8fe6a7b6539e03d2b10e856196968a6e9a00948",
+          "program/environment.py": "5b3d7e8063a228e7947a1735f4b7d711243b967b2009168345c9d713304be798",
+          "program/figures_e2.py": "ccb24a8560294ed644866010e70012d12ce896e6cacc8dc887fdc3f832762b71",
+          "program/interpret.py": "af102b986ae22b1ea4a2dd5169490975b168b2b178d5266f3e219455bc2f3213",
+          "program/metrics.py": "3e7a31dd0b1fd6dbc894fbd9af872dbc3719ccc4ac478bc8c32fc8a98d760ac0",
+          "program/protocol.py": "5a12edca0633d4aaf985f7bc27c5a0c46ca6006bc6ead2e7c72de33fcfee83ac",
+          "program/report_e2.py": "92e2d976a2cf66af79cfa9db9d44088a4c783920659e2991be1fa8bcce07f6cc",
+          "program/simulate.py": "75c1c44a6a1e4f1a1945874291a132b13e0e3633dd96be24ddabaedb599cbc04",
+          "program/stats_core.py": "a26da2c7dd19a8b28ad553ae2033cc88a9f3de4ce9b7131a8dd0365e135bc6d1",
+          "program/worker.py": "746216ac197f0e393be82bfe29fd0ea8116909f58d1302da77ee368e033e6ebf"
+        }
+      },
+      "ETAPA_02_4_1_DEPENDENCIAS.zip": {
+        "bytes": 428381,
+        "sha256": "5ada7c3fa12ecf456a33d166aebc7219d08aa2f557fe99421fd5673e52bdde99",
+        "crc": "ok",
+        "modulos": {
+          "src/planning.py": "98117395ff56dc00457ff1e2a0926ca6266f684983b04a26b22bbed244a88fb8",
+          "src/pre_mcmc.py": "b4f429d94465bb3ec2f8ce8d96ba6b193980fbd9e7bc006ac9910a25169eaa53"
+        }
+      },
+      "ETAPA_02_4_5_1_DEPENDENCIAS.zip": {
+        "bytes": 474646,
+        "sha256": "23c74b982610d7febb81d1a7d9af7c94e4cbaa7294293208fdf01c7edc1d347d",
+        "crc": "ok",
+        "modulos": {
+          "controle.py": "d13564044471b4c8e97b0d263f44737cc9e7c0c0995499557656d45a7ff73eb1",
+          "environment.py": "5b3d7e8063a228e7947a1735f4b7d711243b967b2009168345c9d713304be798",
+          "executar.py": "6e8c560112e467a9f349112e262c610d5410d2204ba8079dfe6800c8f2d5386e",
+          "media_direct_v2.py": "50a4de60cb03ba03a077800c768aa0d7b663857a084155a99b8dba1d537b64cd",
+          "modelos.py": "fb730de205a17efd5c6a78b249a2fcbbc83574e45df65c0a68948d3989257ee2",
+          "momentos.py": "f7e9b59f0e788d8af7d9d3237d0a13fbfb04fc3e8a7dba8757cf92970fb1169f",
+          "preditiva.py": "e026382094723d64463c7a688809dcb95cb79e0f4d54efb1780b553591c11585",
+          "protocol.py": "5a12edca0633d4aaf985f7bc27c5a0c46ca6006bc6ead2e7c72de33fcfee83ac",
+          "quadra.py": "bccb61cb16cb14d626ac92b7813eed68670fdfd20597bc6882d1b31644b88063",
+          "relato.py": "c41897a8dee1d0ac6ca6d8ad29af073a4a0a83922bd0c241280d5b91c9a9f61b",
+          "src/planning.py": "98117395ff56dc00457ff1e2a0926ca6266f684983b04a26b22bbed244a88fb8",
+          "src/pre_mcmc.py": "b4f429d94465bb3ec2f8ce8d96ba6b193980fbd9e7bc006ac9910a25169eaa53",
+          "stats_core.py": "a26da2c7dd19a8b28ad553ae2033cc88a9f3de4ce9b7131a8dd0365e135bc6d1",
+          "worker_v2.py": "c996abf0750629b95044dbde49a6f1799eb7584980a78ce186f980af628749c6"
+        }
+      },
+      "ETAPA_02_4_3_DEPENDENCIAS_V2.zip": {
+        "bytes": 3714579,
+        "sha256": "fbe549556f6c3e4f16feb2c0e3b92b59f6a802ce317306d580a0258d57b68b51",
+        "crc": "ok",
+        "modulos": {
+          "program/heter_core.py": "5da106923bddc3e77adfde0f4ab8b76283621b49e028c6a0ac77d60013718599",
+          "program/heter_worker.py": "c665a485eaad7b42beff017bb0e1408b1064ddb0e8ccabfd16b5d2e84bb0075a",
+          "program/heter_report.py": "6fa1447e69cce493c0eca2fb41b9a0f734e5d5a067d966346d7a8abc98a58113",
+          "program/worker_v2.py": "c996abf0750629b95044dbde49a6f1799eb7584980a78ce186f980af628749c6",
+          "program/media_direct_v2.py": "50a4de60cb03ba03a077800c768aa0d7b663857a084155a99b8dba1d537b64cd"
+        }
+      },
+      "ETAPA_02_4_3_DEPENDENCIAS.zip": {
+        "bytes": 3694588,
+        "sha256": "9094e2d2d9f42687c3615857caed5b924271d32c747c7fd71c4e0f9ea824460f",
+        "crc": "ok",
+        "modulos": {
+          "program/heter_core.py": "5da106923bddc3e77adfde0f4ab8b76283621b49e028c6a0ac77d60013718599",
+          "program/heter_worker.py": "686bc98eb772d9a99772a71fae30396e3cef8dae830f902a64539814d9a75ed1",
+          "program/heter_report.py": "6fa1447e69cce493c0eca2fb41b9a0f734e5d5a067d966346d7a8abc98a58113"
+        }
+      },
+      "ETAPA_02_4_6_DEPENDENCIAS.zip": {
+        "bytes": 416694,
+        "sha256": "391ef63a8937ff4b78d8b530e9bd2178a6ecd143feb880b4ddca0c5f495fc3b8",
+        "crc": "ok",
+        "modulos": {
+          "src/consolidado.py": "428d133935ef24bd872ffd2271195e2bd2059255907f7e83249a2f5e74a96653",
+          "src/media_direct_v2.py": "50a4de60cb03ba03a077800c768aa0d7b663857a084155a99b8dba1d537b64cd",
+          "src/planning.py": "98117395ff56dc00457ff1e2a0926ca6266f684983b04a26b22bbed244a88fb8",
+          "src/pre_mcmc.py": "b4f429d94465bb3ec2f8ce8d96ba6b193980fbd9e7bc006ac9910a25169eaa53",
+          "tests/ambiente_246.py": "02d9db604577506174ac1db2c7faf7a857de17427f63ca414dbf8bcd80e87f42",
+          "tests/test_contrato_246.py": "d871ccd0763df8a1b7522868dc2446b8b64a38943b3cfd72e186b467bdb61169",
+          "tests/verificar_246.py": "03e25721231911fb262fa87d5446e53ea92e1e2e1a8a5bd7df8e9094c0cfce71"
+        }
+      }
+    }
+  },
+  "lacunas": [
+    "2.1.3 disponível como relatório. Sem pacote original com imagens e draws de PRIOR-0.",
+    "2.2 sem manifesto global.",
+    "A2 com 13 critérios históricos em aberto.",
+    "Resumos H2 usados na 2.4.5.1 sem distribuição conjunta do total pago ou amplitude por draw.",
+    "Sem identificação causal externa, posterior ou avaliação reservada."
+  ]
+}

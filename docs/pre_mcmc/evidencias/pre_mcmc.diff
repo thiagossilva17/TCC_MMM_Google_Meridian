@@ -1,0 +1,80 @@
+--- index/src/pre_mcmc.py
++++ worktree/src/pre_mcmc.py
+@@ -5,6 +5,7 @@
+ 
+ import numpy as np
+ import pandas as pd
++from natsort import natsorted
+ 
+ from src.planning import aggregate_national, load_configs, masked_kpi, metrics, validate_panel
+ 
+@@ -19,6 +20,17 @@
+ CHANNELS = [f"Channel{i}" for i in range(5)]
+ PPC_SEED = 20261207
+ LIKELIHOOD_SEED = 20261208
++
++
++def _align_geo_time(frame, grid):
++    """Put values into the reference grid by key, requiring a one-to-one match."""
++    keys = pd.MultiIndex.from_frame(frame[["geo", "time"]])
++    if len(keys) != len(grid) or not keys.is_unique:
++        raise ValueError("GEO/time coordinates differ from the frozen reference grid")
++    positions = keys.get_indexer(grid)
++    if (positions < 0).any():
++        raise ValueError("GEO/time coordinates differ from the frozen reference grid")
++    return frame.iloc[positions].reset_index(drop=True)
+ 
+ 
+ @dataclass(frozen=True)
+@@ -51,15 +63,17 @@
+         self.config = load_configs(root)
+         agg = self.config["agregacao_nacional"]
+         holdout = self.config["validacao_holdout"]
+-        self.panel = validate_panel(pd.read_csv(root / agg["source"]))
+-        self.geos = tuple(self.panel.geo.unique())
+-        self.dates = pd.DatetimeIndex(self.panel.time.unique())
+-        self.mask_a = pd.read_csv(root / holdout["A"]["file"], parse_dates=["time"])
++        panel = validate_panel(pd.read_csv(root / agg["source"]))
++        # Use the same natural GEO order as Meridian's InputDataBuilder.
++        self.geos = tuple(natsorted(panel.geo.unique()))
++        self.dates = pd.DatetimeIndex(panel.time.unique()).sort_values()
++        self._grid = pd.MultiIndex.from_product((self.geos, self.dates), names=["geo", "time"])
++        self.panel = _align_geo_time(panel, self._grid)
++        self.mask_a = _align_geo_time(
++            pd.read_csv(root / holdout["A"]["file"], parse_dates=["time"]), self._grid
++        )
+         self.mask_b = pd.read_csv(root / holdout["B"]["file"], parse_dates=["time"])
+-        a = self.mask_a.set_index(["geo", "time"])
+         b = self.mask_b.set_index("time")
+-        if not a.index.equals(self.panel.set_index(["geo", "time"]).index):
+-            raise ValueError("A coordinates differ from the GEO panel")
+         if not b.index.equals(self.dates) or (b.holdout & b.development).any():
+             raise ValueError("B and DEV-B must be disjoint and aligned to the calendar")
+ 
+@@ -67,9 +81,9 @@
+         if case not in CASES:
+             raise ValueError(f"Unknown reference case: {case}")
+         model_id, split = case
+-        panel = validate_panel(self.panel if panel is None else panel)
+-        if not panel[["geo", "time"]].equals(self.panel[["geo", "time"]]):
+-            raise ValueError("Panel coordinates differ from the frozen reference")
++        panel = _align_geo_time(
++            validate_panel(self.panel if panel is None else panel), self._grid
++        )
+         national = model_id.startswith("NAT")
+         frame = aggregate_national(panel, self.config["agregacao_nacional"]) if national else panel
+         frame = frame.drop(columns=["revenue_per_conversion"], errors="ignore")
+@@ -119,6 +133,13 @@
+             frame, non_media_treatment_cols=aggregation["non_media"]
+         )
+         input_data = builder.build()
++        if (
++            tuple(input_data.time.values) != prepared.dates
++            or tuple(input_data.media_time.values) != prepared.dates
++        ):
++            raise ValueError("Meridian and prepared data have different time coordinates")
++        if not model_id.startswith("NAT") and tuple(input_data.geo.values) != prepared.geos:
++            raise ValueError("Meridian and prepared data have different GEO coordinates")
+ 
+         def date_ranges(reserved):
+             return tuple(

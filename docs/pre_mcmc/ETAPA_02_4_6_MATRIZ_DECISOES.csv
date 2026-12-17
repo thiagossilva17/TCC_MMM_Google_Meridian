@@ -1,0 +1,22 @@
+id,etapa,problema,alternativas,evidências,decisão,justificativa,limitações,arquivo,impacto,revisão,classificação
+D01,2.1,Comparabilidade,K156 ou K13,base comum de posto 13 a conferir,K13 sem AKS nos dois,mesmas posições,amplitude distinta,configs/temporal_specifications.yaml,define contraste,resíduos temporais,Congelada para o piloto
+D02,2.1,Vazamento,A ou B+DEV,máscaras históricas,110/15/31 e A preservado,avaliação pareada,EDA viu calendário,configs/validacao_holdout.yaml,validade preditiva,erro de calendário,Congelada para o piloto
+D03,2.1,Agregação,soma ou ponderação,unidades sintéticas,ponderar controles e Promo,preservar escala intensiva,semântica incerta,configs/agregacao_nacional.yaml,leitura do NAT,metadados melhores,Congelada para o piloto
+D04,2.3,Escala inicial,PRIOR-0 ou A1,média GEO divergente com eta escala 1,arquivar PRIOR-0 e A1,caudas incompatíveis,não prova desempenho,ETAPA_02_3_REVISAO_CIENTIFICA_INDEPENDENTE.md,motivação,reprodução histórica,Arquivada
+D05,2.3,Centro por canal,centro comum ou b específico,"bL=0,02 no treino",conservar centro GEO herdado,comparabilidade nominal,hipótese sem validação externa,ETAPA_02_3_REVISAO_CIENTIFICA_INDEPENDENTE.md,explicitar uso do KPI,evidência externa,Congelada para o piloto
+D06,2.4.1,Negatividade,A2 e A3,"7,015% em A3",arquivar como referências,negativos ocultos na soma,precisão de A2,evidencias/241_resumo.md,explicar revisão,auditoria histórica,Arquivada
+D07,2.4.2,Não mídia,F3 F4 C1 C2 C4,"queda de 4,60 pp na réplica",C4,contração localizada,alternativas plausíveis,evidencias/242_relatorio.md,baseline,competição posterior,Congelada para o piloto
+D08,2.4.3,Dispersão,H1 H2 H3,"P90/P10 1,493 em Channel0",H2,contraste intermediário,quarto momento diverge,evidencias/243_resumo.md,pooling,instabilidade entre mercados,Congelada para o piloto
+D09,2.4.3,Pouca variação,H1 ou H2,"razão 1,179",H1 conservadora,reduz contraste,pode restringir,evidencias/243_resumo.md,histórico,nova justificativa,Arquivada
+D10,2.4.3,Maior variação,H2 ou H3,"razão 1,982",reservar H3,testar robustez,média também muda,evidencias/243_resumo.md,sensibilidade,dependência do pooling,Sensibilidade futura
+D11,2.4.3 V2,Cancelamento,subtração ou produto,resíduo de escala finita,produto e auditoria,preservar suporte,orçamento local,src/media_direct_v2.py,incrementos,falha de reconciliação,Congelada para o piloto
+D12,2.4.4,Alvo da prior,coeficiente ou contribuição nativa,horizonte preenchido distinto,coeficientes,manter interpretação de H2,âncora subjetiva,ETAPA_02_4_4_AVALIACAO_PRIORS_CONTRIBUICAO.md,estimando,calibração externa,Congelada para o piloto
+D13,2.4.5,Suporte,NAT assinado ou positivo,probabilidade negativa histórica,LogNormal direta,monotonicidade comum,exclui dano,ETAPA_02_4_5_DESENHO_HARMONIZACAO_GEO_NAT.md,comparabilidade,evidência de efeito adverso,Congelada para o piloto
+D14,2.4.5.1,Momentos,C ou D,seis CV viáveis,D em todos,igualar média e CV,caudas distintas,evidencias/momentos.csv,contraste principal,falha de construção,Congelada para o piloto
+D15,2.4.5.1,Plausibilidade NAT,parar ou ampliar,sem alertas,encerrar em 500,regra de precisão,eventos raros,evidencias/decisao_500.json,resultado de prior,erro material,Congelada para o piloto
+D16,2.4.5.1,Amplitude temporal,manter ou reescalar,"razão RMS 4,597","DP 1 comum e gamma DP 0,5",preservar desenho,assimetria substantiva,evidencias/nao_midia.csv,discussão,competição posterior,Congelada para o piloto
+D17,2.4.6,Contrafactual,expectativa ou réplica,decomposição aditiva,retirada completa e Promo zero bruto,isolar contraste,condicionado ao modelo,src/consolidado.py,atribuição,mudança de estimando,Congelada para o piloto
+D18,2.4.6,Transporte,manter ou deslocar centro,identidade de escala,avaliar razão de escalas,preservar unidade,razão pode variar,ETAPA_02_4_6_ESPECIFICACAO_CIENTIFICA.md,refit,escalas 125 disponíveis,Pendente
+D19,2.4.6,Viabilidade,pilotos separados ou único,grafos distintos,propor dois pilotos,riscos específicos,sem autorização,evidencias/API.json,custo,aprovação central,Pendente
+D20,2.4.6,Robustez,P1 ou P2,atribuição ainda ausente,priorizar por diagnóstico,evitar fatorial,escolha condicionada,docs/MATRIZ_EXPERIMENTAL.md,escopo,resultados P0,Condicionada à estimação posterior
+D21,2.4.6,Comparação,DEV ou B,protocolo temporal,selecionar em DEV e reservar B,evitar seleção no teste,dependência temporal,configs/diagnosticos_posteriores.yaml,avaliação final,após gates,Condicionada à estimação posterior

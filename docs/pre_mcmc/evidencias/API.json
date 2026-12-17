@@ -1,0 +1,189 @@
+{
+  "bijetores": {
+    "NUTS": "Bijetor interno, adaptação e estabilidade posteriores pendentes.",
+    "beta_m": {
+      "testes": [
+        {
+          "grad_livre_max": 78.93364225555868,
+          "grad_max": 1833574743520.6328,
+          "ldj": -108.62759047635322,
+          "lp": -4592.761105935501,
+          "lp_livre_prior": -4001.4178347031125,
+          "z": -40.0
+        },
+        {
+          "grad_livre_max": 19.73341056388967,
+          "grad_max": 9564.705978112846,
+          "ldj": -29.046496258759884,
+          "lp": -923.2704342056578,
+          "lp_livre_prior": -251.4178347031126,
+          "z": -10.0
+        },
+        {
+          "grad_livre_max": 4.308300573910219e-16,
+          "grad_max": 341.603081198099,
+          "ldj": -2.51946485289544,
+          "lp": -1103.1261849450893,
+          "lp_livre_prior": -1.4178347031126173,
+          "z": 0.0
+        },
+        {
+          "grad_livre_max": 3.2461460377598508,
+          "grad_max": 682.0005601526495,
+          "ldj": 1.8442318133692601,
+          "lp": -2450.8471454084106,
+          "lp_livre_prior": -8.182897203112617,
+          "z": 1.645
+        }
+      ],
+      "wrapper": "_BroadcastingBijector"
+    },
+    "beta_om": {
+      "testes": [
+        {
+          "grad_livre_max": 74.56133284031141,
+          "grad_max": 250660913013.44473,
+          "ldj": -21.949247400504067,
+          "lp": -1632.7627550423485,
+          "lp_livre_prior": -800.2961959410239,
+          "z": -40.0
+        },
+        {
+          "grad_livre_max": 18.640333210077852,
+          "grad_max": 6004.691041718789,
+          "ldj": -5.855114499606904,
+          "lp": -899.2922655464846,
+          "lp_livre_prior": -50.29619594102391,
+          "z": -10.0
+        },
+        {
+          "grad_livre_max": 2.0694927116513387e-16,
+          "grad_max": 193.72124542155194,
+          "ldj": -0.49040353264118236,
+          "lp": -959.534728957495,
+          "lp_livre_prior": -0.29619594102391034,
+          "z": 0.0
+        },
+        {
+          "grad_livre_max": 3.0663348130578068,
+          "grad_max": 251.83718695337626,
+          "ldj": 0.3920914214246788,
+          "lp": -1153.173971122414,
+          "lp_livre_prior": -1.64920844102391,
+          "z": 1.645
+        }
+      ],
+      "wrapper": "_BroadcastingBijector"
+    },
+    "conjunto": {
+      "componentes": [],
+      "dimensoes": {
+        "alpha_m": [
+          5
+        ],
+        "alpha_om": [
+          1
+        ],
+        "beta_gm_dev": [
+          1,
+          5
+        ],
+        "beta_gom_dev": [
+          1,
+          1
+        ],
+        "beta_m": [
+          5
+        ],
+        "beta_om": [
+          1
+        ],
+        "ec_m": [
+          5
+        ],
+        "ec_om": [
+          1
+        ],
+        "eta_m": [
+          5,
+          0
+        ],
+        "eta_om": [
+          1,
+          0
+        ],
+        "gamma_c": [
+          2
+        ],
+        "gamma_gc_dev": [
+          1,
+          2
+        ],
+        "gamma_gn_dev": [
+          1,
+          1
+        ],
+        "gamma_n": [
+          1
+        ],
+        "knot_values": [
+          13
+        ],
+        "sigma": [],
+        "slope_m": [
+          5,
+          0
+        ],
+        "slope_om": [
+          1,
+          0
+        ],
+        "tau_g_excl_baseline": [
+          0,
+          0
+        ],
+        "xi_c": [
+          2,
+          0
+        ],
+        "xi_n": [
+          1,
+          0
+        ]
+      },
+      "ldj": -13.937581692136444,
+      "sondas": {
+        "beta_m": {
+          "dif_wrapper": 0.0,
+          "grad_composicao_max": 142.71173837556427
+        },
+        "beta_om": {
+          "dif_wrapper": 0.0,
+          "grad_composicao_max": 195.3335945291532
+        }
+      },
+      "tipo": "_DefaultJointBijectorAutoBatchedWithPins"
+    }
+  },
+  "densidade_NAT": {
+    "invariancia": true,
+    "log_treino": -974.2022903637576,
+    "max_reservado": 0.0,
+    "semente": 20261208
+  },
+  "fatores": [
+    "alpha_m",
+    "alpha_om",
+    "beta_m",
+    "beta_om",
+    "ec_m",
+    "ec_om"
+  ],
+  "invariancia": "051ecfc55d0d0333c712639bb51b8d5fd23ba1a297a4f3de16d41cddbf9c689b",
+  "teste_negatividade": true,
+  "teste_prior": {
+    "identidade": true,
+    "n": 2,
+    "semente": 24510001
+  }
+}
