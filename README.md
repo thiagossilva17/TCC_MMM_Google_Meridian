@@ -13,7 +13,7 @@ A pesquisa utiliza a **base sintética oficial do Google Meridian**: 40 mercados
 1. [01 · EDA completa](notebooks/01_EDA_COMPLETA.ipynb) apresenta os mercados, a mídia e a estrutura temporal.
 2. [02 · MMM pré-MCMC completo](notebooks/02_MMM_PRE_MCMC_COMPLETO.ipynb) reconstrói as escolhas GEO e Nacional com tabelas e figuras incorporadas. A leitura dispensa execução.
 
-O [notebook 07](notebooks/07_MMM_ESPECIFICACAO_CONSOLIDADA.ipynb) é operacional e depende do pacote protegido. Os notebooks experimentais 02 consolidado e 03–06 pertencem ao acervo histórico externo. Consulte a [validação final e localização dos insumos](docs/pre_mcmc/ETAPA_02_4_6_VALIDACAO_FINAL.md) e a [transferência para a próxima fase](docs/pre_mcmc/ETAPA_02_4_6_HANDOFF_CONVERSA_CENTRAL.md).
+O [notebook 07](colab/07_MMM_ESPECIFICACAO_CONSOLIDADA.ipynb) é operacional e depende do pacote protegido. Os notebooks experimentais 02 consolidado e 03–06 pertencem ao acervo histórico externo. Consulte a [validação final e localização dos insumos](docs/pre_mcmc/ETAPA_02_4_6_VALIDACAO_FINAL.md) e a [transferência para a próxima fase](docs/pre_mcmc/ETAPA_02_4_6_HANDOFF_CONVERSA_CENTRAL.md).
 
 ## Três percursos
 
@@ -64,7 +64,10 @@ TCC_MMM_Google_Meridian/
 │   └── controle_de_elementos.csv
 ├── notebooks/
 │   ├── 01_EDA_COMPLETA.ipynb
-│   ├── 02_MMM_PRE_MCMC_COMPLETO.ipynb
+│   └── 02_MMM_PRE_MCMC_COMPLETO.ipynb
+├── colab/
+│   ├── 00_VALIDAR_AMBIENTE.ipynb
+│   ├── 01_VALIDAR_EDA.ipynb
 │   └── 07_MMM_ESPECIFICACAO_CONSOLIDADA.ipynb
 ├── data/{raw,processed,metadata}/
 ├── docs/

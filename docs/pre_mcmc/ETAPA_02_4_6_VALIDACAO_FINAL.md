@@ -16,7 +16,7 @@ Os arquivos compactados permanecem fora do Git. As localizações abaixo são re
 
 | Local | Material | Finalidade |
 |---|---|---|
-| Raiz | `ETAPA_02_4_6_DEPENDENCIAS.zip` | Entrada protegida do [notebook 07](../../notebooks/07_MMM_ESPECIFICACAO_CONSOLIDADA.ipynb) |
+| Raiz | `ETAPA_02_4_6_DEPENDENCIAS.zip` | Entrada protegida do [notebook 07](../../colab/07_MMM_ESPECIFICACAO_CONSOLIDADA.ipynb) |
 | Raiz | `ETAPA_02_4_6_ENTREGA.zip` e `ETAPA_02_4_7_ENTREGA.zip` | Fotografias originais, inclusive a versão anterior desta transferência |
 | Pasta superior | `ETAPA_02_4_6_VALIDACAO_COLAB.zip` | Manifesto, sete estados e resultados técnicos |
 | Pasta superior | Notebooks históricos 02 consolidado e 03–07 com saídas | Registro das execuções |
