@@ -1,8 +1,5 @@
 from pathlib import Path
 import ast,gzip,hashlib,json,re,csv
-import numpy as np
-import pandas as pd
-import nbformat
 ROOT=Path(__file__).resolve().parents[1]
 def digest(p):return hashlib.sha256(p.read_bytes()).hexdigest()
 def notebook():return json.loads((ROOT/'notebooks/01_EDA_COMPLETA.ipynb').read_text())
@@ -20,29 +17,60 @@ def test_original_cells_and_scientific_functions():
         tree=ast.parse('\n'.join(''.join(c['source']) for c in n['cells'][:122] if c['cell_type']=='code'))
         return {x.name:ast.dump(x,include_attributes=False) for x in tree.body if isinstance(x,(ast.FunctionDef,ast.AsyncFunctionDef)) and x.name!='code_state'}
     assert functions(old)==functions(new)
+    import nbformat
     nbformat.validate(nbformat.read(ROOT/'notebooks/01_EDA_COMPLETA.ipynb',as_version=4))
+
+def academic_update():
+    return json.loads((ROOT/'docs/pre_mcmc/preservacao_academica_2_6_1.json').read_text())
+
+def historical_digest(path):
+    data=path.read_bytes()
+    # Admit only uniform CRLF checkout of LF text. Binary files retain byte hashes.
+    if b'\x00' not in data and b'\n' not in data.replace(b'\r\n',b''):
+        data=data.replace(b'\r\n',b'\n')
+    if path==ROOT/'tcc/01_introducao.md':
+        # 007f487 removed this dash before the reference branch. Check the original too.
+        phrase='painel GEO pode ser útil e em quais'.encode()
+        assert data.count(phrase)==1
+        data=data.replace(phrase,'painel GEO pode ser útil — e em quais'.encode())
+    return hashlib.sha256(data).hexdigest()
 
 def test_migrated_hashes():
     for row in json.loads((ROOT/'docs/proveniencia/manifesto_migracao.json').read_text()):
         if row['destination'] in {'tcc/03_material_e_metodos.md','tcc/04_resultados_eda.md'}:
             # Authorized scientific edits now checked section-by-section below.
             continue
-        assert digest(ROOT/row['destination'])==row['sha256_final'],row['destination']
+        assert historical_digest(ROOT/row['destination'])==row['sha256_final'],row['destination']
     historical=json.loads((ROOT/'outputs/logs/run_manifest.json').read_text())
     for stage in historical['stages'].values():
         for path,h in stage.get('files',{}).items():
-            if (ROOT/path).exists():assert digest(ROOT/path)==h,path
+            if (ROOT/path).exists():assert historical_digest(ROOT/path)==h,path
 
 def test_academic_preservation():
     inv=json.loads((ROOT/'docs/proveniencia/inventario_inicial.json').read_text())
     hashes={r['name']:r['sha256'] for r in inv['attachments']}
     mapping={'01_Introducao_Revisada_ABNT(4).md':'tcc/01_introducao.md','02_Referencial_Teorico_Revisado_ABNT(4).md':'tcc/02_referencial_teorico.md','03_Referencias_Bibliograficas_Revisadas_ABNT(4).md':'tcc/referencias.md'}
-    for name,path in mapping.items():assert digest(ROOT/path)==hashes[name]
-    # Preserve initial provenance; replace obsolete whole-chapter freeze with scoped hashes.
+    for name,path in mapping.items():assert historical_digest(ROOT/path)==hashes[name]
+    update=academic_update()['capitulos']
+    for path,entry in update.items():
+        data=(ROOT/path).read_text()
+        assert hashlib.sha256(data.encode()).hexdigest()==entry['etapa_2_6_1']
+        chunks=re.split(r'(?=^## \d+\.\d+ )',data,flags=re.M)
+        assert len(chunks)==len(entry['secoes'])
+        for chunk in chunks:
+            key=chunk.split()[1] if chunk.startswith('## ') else 'header'
+            assert hashlib.sha256(chunk.encode()).hexdigest()==entry['secoes'][key]
     manifest=json.loads((ROOT/'docs/planejamento/preservation_manifest.json').read_text())
     for path,record in manifest['academic'].items():
         chunks=re.split(r'(?=^## \d+\.\d+ )',(ROOT/path).read_text(),flags=re.M)
         parts={re.match(r'## (\d+\.\d+)',v)[1] if v.startswith('## ') else 'header':hashlib.sha256(v.encode()).hexdigest() for v in chunks}
+        if path in update:
+            base=update[path]['secoes_base']
+            assert parts.keys()==base.keys()
+            for key in ('header','3.3'):
+                assert parts[key]==base[key]
+            # Apply the initial restrictions to the pre-2.6 sections, not their successors.
+            parts=base
         assert parts.keys()==record['initial_sections'].keys()
         for key,value in record['initial_sections'].items():
             if key not in record['allowed_sections']:assert parts[key]==value,(path,key)
@@ -52,6 +80,8 @@ def test_academic_preservation():
 
 
 def test_data_contract_and_transformations():
+    import numpy as np
+    import pandas as pd
     assert digest(ROOT/'data/raw/geo_all_channels.csv')=='d9ee016f7cd21f5c90b50da10a794af91a372b69f881d3caa266edd41fdafbf6'
     raw=pd.read_csv(ROOT/'data/raw/geo_all_channels.csv');p=pd.read_csv(ROOT/'data/processed/geo_time_panel.csv',parse_dates=['time'])
     assert raw.shape==(6240,20) and p.shape==(6240,19)
@@ -64,48 +94,121 @@ def test_data_contract_and_transformations():
 
 def test_editorial_figures_and_tables():
     elements=list(csv.DictReader((ROOT/'tcc/controle_de_elementos.csv').open()))
-    assert len(elements)==12 and sum(x['tipo']=='figura' for x in elements)==7
+    update=academic_update()
+    assert digest(ROOT/'tcc/controle_de_elementos.csv')==update['catalogo_final']
+    assert len(elements)==14 and len({r['element_id'] for r in elements})==14
+    for kind in ('figura','tabela'):
+        assert sorted(int(r['numero_atual']) for r in elements if r['tipo']==kind)==list(range(1,8))
     for row in elements:
         assert (ROOT/row['caminho_editorial']).exists()
         if row['caminho_editorial'] in {'tcc/03_material_e_metodos.md','tcc/04_resultados_eda.md'}:
             record=json.loads((ROOT/'docs/planejamento/preservation_manifest.json').read_text())['academic'][row['caminho_editorial']]
-            assert row['hash_destino']==record['initial_sha256']
+            expected=update['capitulos'].get(row['caminho_editorial'],{}).get('etapa_2_6_1',record['initial_sha256'])
+            assert row['hash_destino']==expected
             tables=re.findall(r'^\|.*(?:\n\|.*)*',(ROOT/row['caminho_editorial']).read_text(),flags=re.M)
             assert [hashlib.sha256(t.encode()).hexdigest() for t in tables]==record['initial_table_hashes']
         else:
             assert digest(ROOT/row['caminho_editorial'])==row['hash_destino']
-        if row['tipo']=='figura':assert digest(ROOT/row['origem_tecnica'])==row['hash_origem']
-    raw=pd.read_csv(ROOT/'outputs/tables/within_between_variance.csv').set_index('variable')
-    pc=pd.read_csv(ROOT/'outputs/tables/geo_time_r2_per_capita.csv').set_index('variable')
-    text=(ROOT/'tcc/04_resultados_eda.md').read_text()
-    for line in text.splitlines():
+        if row['tipo']=='figura':assert historical_digest(ROOT/row['origem_tecnica'])==row['hash_origem']
+    check_pre_mcmc_tables(elements)
+    def rows(name):
+        with (ROOT/'outputs/tables'/(name+'.csv')).open() as f:
+            return list(csv.DictReader(f))
+
+    def indexed(name,key):
+        return {r[key]:r for r in rows(name)}
+
+    raw=indexed('within_between_variance','variable')
+    pc=indexed('geo_time_r2_per_capita','variable')
+    summary=indexed('channel_summary','channel')
+    activity=indexed('activity_intensity_summary','channel')
+    checked=[0,0]
+    for line in (ROOT/'tcc/04_resultados_eda.md').read_text().splitlines():
         if not re.match(r'\| `(conversions|Channel[0-4])` \|',line):continue
         parts=[s.strip() for s in line.split('|')[1:-1]]
-        name=parts[0].strip('`');numbers=[float(s.replace(',','.')) for s in parts[1:]]
-        if len(numbers)!=5:continue
-        var=name if name=='conversions' else name+'_impression'
-        expected=[raw.loc[var,'between_share'],raw.loc[var,'within_share'],raw.loc[var,'residual_geo_time_share'],pc.loc[var,'between_share'],pc.loc[var,'residual_geo_time_share']]
-        np.testing.assert_allclose(numbers,np.array(expected)*100,atol=.00501,rtol=0)
-    summary=pd.read_csv(ROOT/'outputs/tables/channel_summary.csv').set_index('channel');activity=pd.read_csv(ROOT/'outputs/tables/activity_intensity_summary.csv').set_index('channel')
-    for line in text.splitlines():
-        if not re.match(r'\| `Channel[0-4]` \|',line):continue
-        parts=[s.strip() for s in line.split('|')[1:-1]]
-        if len(parts)!=5:continue
-        ch=parts[0].strip('`');nums=[float(s.replace(',','.')) for s in parts[1:]]
-        expected=[summary.loc[ch,'spend_share']*100,summary.loc[ch,'zero_share']*100,activity.loc[ch,'max_zero_streak'],activity.loc[ch,'within_variance_activity_share']*100]
-        np.testing.assert_allclose(nums,expected,atol=.00501,rtol=0)
-    pairs=pd.read_csv(ROOT/'outputs/tables/substantive_pair_comparison.csv')
-    row=pairs.query("left=='Channel2_impression' and right=='Channel3_impression' and method=='pearson'").iloc[0]
-    np.testing.assert_allclose(row[['national','overall','within','two_way']].astype(float),[.700,.524,.504,.451],atol=.00051,rtol=0)
-    kpi=pd.read_csv(ROOT/'outputs/tables/predictor_kpi_comparison.csv').query("right=='Channel3_impression' and method=='pearson'").set_index('level').correlation
-    for level,val,tol in [('national',-.12,.005),('overall',.47,.005),('within',-.05,.005),('two_way',-.046,.0005)]:assert abs(kpi[level]-val)<=tol
+        ch=parts[0].strip('`')
+        if len(parts)==6:
+            var=ch if ch=='conversions' else ch+'_impression'
+            expected=[100*float(r[var][k]) for r,k in [
+                (raw,'between_share'),(raw,'within_share'),(raw,'residual_geo_time_share'),
+                (pc,'between_share'),(pc,'residual_geo_time_share')]]
+            checked[0]+=1
+        elif len(parts)==5:
+            expected=[100*float(summary[ch]['spend_share']),100*float(summary[ch]['zero_share']),
+                      float(activity[ch]['max_zero_streak']),100*float(activity[ch]['within_variance_activity_share'])]
+            checked[1]+=1
+        else:continue
+        assert all(abs(float(v.replace(',','.'))-e)<=.00501 for v,e in zip(parts[1:],expected,strict=True))
+    assert checked==[6,5]
+    pair=next(r for r in rows('substantive_pair_comparison') if r['left']=='Channel2_impression'
+              and r['right']=='Channel3_impression' and r['method']=='pearson')
+    for key,val in zip(('national','overall','within','two_way'),(.700,.524,.504,.451)):
+        assert abs(float(pair[key])-val)<=.00051
+    kpi={r['level']:float(r['correlation']) for r in rows('predictor_kpi_comparison')
+         if r['right']=='Channel3_impression' and r['method']=='pearson'}
+    for level,val,tol in [('national',-.12,.005),('overall',.47,.005),('within',-.05,.005),('two_way',-.046,.0005)]:
+        assert abs(kpi[level]-val)<=tol
+
+def check_pre_mcmc_tables(elements):
+    base='docs/pre_mcmc/'
+    spec=base+'ETAPA_02_4_6_ESPECIFICACAO_CIENTIFICA.md'
+    chapter='tcc/05_resultados_pre_mcmc.md'
+    text=(ROOT/chapter).read_text()
+    for number,source in [('6','243_resumo.md'),('7','contribuicoes.csv')]:
+        row=next(r for r in elements if r['tipo']=='tabela' and r['numero_atual']==number)
+        paths=[base+'evidencias/'+source,spec]
+        assert row['capitulo']=='5' and row['caminho_editorial']==chapter
+        assert row['origem_tecnica'].split(';')==paths
+        assert json.loads(row['hash_origem'])=={p:digest(ROOT/p) for p in paths}
+        assert '**Tabela '+number+' –' in text
+    summary=(ROOT/base/'evidencias/243_resumo.md').read_text()
+    lines=[line for line in text.splitlines() if line.startswith('| H')]
+    assert len(lines)==3
+    for line,(name,scale) in zip(lines,[('H1','0,10'),('H2','0,25'),('H3','0,40')]):
+        scenario,a,ratio,rate,mass=[v.strip() for v in line.split('|')[1:-1]]
+        assert (scenario,a)==(name,scale)
+        assert name+' '+ratio.replace(',','.') in summary
+        block=summary.split('**'+name+'.**')[1].splitlines()[0]
+        assert (rate+'% de células negativas e massa de '+mass+'%').replace(',','.') in block
+    with (ROOT/base/'evidencias/contribuicoes.csv').open() as f:
+        rows=list(csv.DictReader(f))
+    lines=[line for line in text.splitlines() if line.startswith('| `')]
+    assert len(rows)==len(lines)==6
+    for line,r in zip(lines,rows):
+        fields=[v.strip().replace('−','-').replace(',','.') for v in line.split('|')[1:-1]]
+        assert fields==['`'+r['canal']+'`',format(float(r['media_G_integrada'])*100,'.4f'),
+                        format(float(r['cv_G_integrado']),'.5f'),format(float(r['delta_mediana'])*100,'+.2f'),
+                        format(float(r['delta_largura'])*100,'+.2f')]
+
+def test_export_guard():
+    import runpy, tempfile
+    main=runpy.run_path(str(ROOT/'scripts/export_editorial.py'))['main']
+    with tempfile.TemporaryDirectory() as tmp:
+        main.__globals__['ROOT']=Path(tmp)
+        catalog=Path(tmp)/'tcc/controle_de_elementos.csv'
+        catalog.parent.mkdir()
+        catalog.write_bytes((ROOT/'tcc/controle_de_elementos.csv').read_bytes())
+        try:
+            main()
+        except FileExistsError as exc:
+            assert 'pré-MCMC' in str(exc)
+        else:
+            raise AssertionError('Exportador histórico sem proteção')
+        assert digest(catalog)==academic_update()['catalogo_final']
 
 def test_navigation_and_independence():
     for f in list((ROOT/'tcc').glob('*.md'))+list((ROOT/'docs').glob('*.md'))+[ROOT/'README.md']:
         for target in re.findall(r'\]\(([^)]+)\)',f.read_text()):
             if target.startswith(('http','#','mailto:')):continue
             assert (f.parent/target.split('#')[0]).exists(),(f,target)
-    for c in notebook()['cells']:
+    paths=sorted((ROOT/'notebooks').glob('*.ipynb'))
+    assert [p.name for p in paths]==['01_EDA_COMPLETA.ipynb','02_MMM_PRE_MCMC_COMPLETO.ipynb']
+    for path in paths:
+        check_notebook_links(json.loads(path.read_text()))
+    assert not (ROOT/'.gitmodules').exists()
+
+def check_notebook_links(document):
+    for c in document['cells']:
         src=''.join(c['source'])
         if c['cell_type']=='code':
             assert 'MMM_Google_Meridian_Project' not in src
@@ -114,10 +217,11 @@ def test_navigation_and_independence():
             for target in re.findall(r'\]\(([^)]+)\)',src):
                 if target.startswith('attachment:'):assert target.split(':',1)[1] in c.get('attachments',{}),target
                 elif not target.startswith(('http','#','mailto:')):assert (ROOT/'notebooks'/target.split('#')[0]).exists(),target
-    assert not (ROOT/'.gitmodules').exists()
-    assert len(list((ROOT/'notebooks').glob('*.ipynb')))==1
+
 
 def test_temporal_completeness_and_manifest():
+    import numpy as np
+    import pandas as pd
     base=ROOT/'outputs/temporal_complement';manifest=json.loads((base/'logs/tc_execution_manifest.json').read_text())
     for name,h in manifest['files'].items():assert digest(ROOT/name)==h,name
     geo=pd.read_csv(base/'tables/tc_stationarity_geo.csv');nat=pd.read_csv(base/'tables/tc_stationarity_national.csv')

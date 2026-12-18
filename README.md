@@ -19,7 +19,7 @@ O [notebook 07](colab/07_MMM_ESPECIFICACAO_CONSOLIDADA.ipynb) é operacional e d
 
 | Quero… | Começar por… |
 |---|---|
-| Ler a monografia | [Introdução](tcc/01_introducao.md), [referencial](tcc/02_referencial_teorico.md), [métodos](tcc/03_material_e_metodos.md), [resultados da EDA](tcc/04_resultados_eda.md) e [referências](tcc/referencias.md) |
+| Ler a monografia | [Introdução](tcc/01_introducao.md), [referencial](tcc/02_referencial_teorico.md), [métodos](tcc/03_material_e_metodos.md), [resultados da EDA](tcc/04_resultados_eda.md), [resultados pré-MCMC](tcc/05_resultados_pre_mcmc.md) e [referências](tcc/referencias.md) |
 | Reproduzir a EDA | [Notebook da EDA](notebooks/01_EDA_COMPLETA.ipynb) e [guia de reprodução](docs/reproducibilidade.md) |
 | Entender o raciocínio | [Guia didático](docs/EDA_DIDACTIC_GUIDE.md), [diagnóstico temporal](docs/DIAGNOSTICO_TEMPORAL_COMPLEMENTAR.md) e [decisões](docs/decisoes_metodologicas.md) |
 
@@ -44,7 +44,7 @@ O [notebook 07](colab/07_MMM_ESPECIFICACAO_CONSOLIDADA.ipynb) é operacional e d
 - **Sazonalidade:** correlações entre três blocos anuais após detrendização de −0,120, 0,222 e 0,036; pouca evidência de formato anual estável, com somente três ciclos.
 - **Instabilidade:** comparação de janelas e estatísticas móveis; sem afirmar rupturas, remover extremos ou inferir eventos reais.
 
-As evidências completas e limitações estão no [relatório temporal](docs/DIAGNOSTICO_TEMPORAL_COMPLEMENTAR.md). O [mapeamento para o TCC](docs/MAPEAMENTO_EDA_PARA_TCC.md) indica possíveis inserções futuras; os capítulos acadêmicos não foram reescritos.
+As evidências completas e limitações estão no [relatório temporal](docs/DIAGNOSTICO_TEMPORAL_COMPLEMENTAR.md). O [mapeamento para o TCC](docs/MAPEAMENTO_EDA_PARA_TCC.md) indica possíveis inserções futuras; a Etapa 2.6 atualizou os métodos e incorporou os resultados pré-MCMC no Capítulo 5.
 
 ## Estrutura existente
 
@@ -59,6 +59,7 @@ TCC_MMM_Google_Meridian/
 │   ├── 02_referencial_teorico.md
 │   ├── 03_material_e_metodos.md
 │   ├── 04_resultados_eda.md
+│   ├── 05_resultados_pre_mcmc.md
 │   ├── referencias.md
 │   ├── figuras/
 │   └── controle_de_elementos.csv
@@ -90,7 +91,7 @@ TCC_MMM_Google_Meridian/
 └── tests/
 ```
 
-A árvore resume diretórios existentes; não inclui notebooks nem capítulos futuros vazios. `outputs/` guarda evidências; `tcc/` guarda o texto e apenas as sete figuras editoriais selecionadas. [Manifesto dos 12 elementos acadêmicos](tcc/controle_de_elementos.csv).
+A árvore resume diretórios existentes; não inclui notebooks nem capítulos futuros vazios. `outputs/` guarda evidências; `tcc/` guarda o texto e apenas as sete figuras editoriais selecionadas. [Manifesto dos 14 elementos acadêmicos](tcc/controle_de_elementos.csv).
 
 ## Executar a EDA
 

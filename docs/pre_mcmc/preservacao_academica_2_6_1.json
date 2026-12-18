@@ -1,0 +1,57 @@
+{
+  "base": "b61561df828442ea420d80c5f5af01d3b528d5cd",
+  "texto": "SHA-256 em UTF-8 com LF para capítulos. Catálogo e fontes em bytes originais.",
+  "introducao_commit_anterior": "007f487d9f541c34a43395412c9637254bd65c04",
+  "catalogo_base": "9433bd38fc3f5b5eeec76c50df48d98322c4cccb6421ea9e0364f908044dc85e",
+  "capitulos": {
+    "tcc/03_material_e_metodos.md": {
+      "etapa_2_6": "600a88e74e11ec0d3323c341bbca9f877b063fe4ebca69c51e0d2d5aec26424b",
+      "etapa_2_6_1": "2ea351f577d2ed48de0f53b2fe3b1c04c66a4adb17d1e8673b108b81c330b22f",
+      "secoes": {
+        "header": "d0322880b60aeede7b8ed6f8fa170342e612265d4828bc8ea74f29fca247ce5c",
+        "3.1": "868ad5607e332c91c5c71dc96a67c6e062d08f6616529a29e6458f57538a8759",
+        "3.2": "c790534c0282d133232010d4e929db9ff5f2663563bb96f449a1bc671fb74998",
+        "3.3": "1d04ad4ede74b69ea58c7c47ec219da00622bb6bd0d29998b60b08dd0e4e773b",
+        "3.4": "4c36d216d63900d07f8c1b0414cda861fd55f0034bc68724a06ffedc0a4a9497",
+        "3.5": "3df2a38829f9e337eaeff2a9951e757f4744cdaab11aa3dea11f5fca1bd81359",
+        "3.6": "13a2b19864af1e6cda8db09910efa03861974c1837a206baf88faea7d0c0a282",
+        "3.7": "591cfdf3629fa1ff6abb94479a8c4c2476ada5c87c38454fe3fca450ddf33721",
+        "3.8": "ab6ee30d931c12aef1bb75d397d04b646974d5ada040d16a5c31e1d6f4ec5a6e"
+      },
+      "ajustes_2_6_1": [
+        "3.5",
+        "3.8"
+      ],
+      "base": "4928624e9b7f1af19de3a2de2ff90a95341164da2a90d184e3c8113e0de800b6",
+      "secoes_base": {
+        "header": "d0322880b60aeede7b8ed6f8fa170342e612265d4828bc8ea74f29fca247ce5c",
+        "3.1": "c5b51193be78bf1a8d988fc2760a48d7a56e29ada9e7be7d62530f798a0adb33",
+        "3.2": "0f82739e05bdc6d11ebf943870e5aa5988b6e85bc4cfd235914b68cbc729db43",
+        "3.3": "1d04ad4ede74b69ea58c7c47ec219da00622bb6bd0d29998b60b08dd0e4e773b",
+        "3.4": "9bf62cad792e52016771112e57f79b9351a1373d677e7e5fc743448e75e07647",
+        "3.5": "d9b54e3023595b6944d0cf5f22049f2778858382cbddc2753b8463fc0a5d58cd",
+        "3.6": "b1d94c572322d6737dc72b207e81d5918aef98609a8d2f451efaf03817d0631a",
+        "3.7": "8fc4453bd09f7f0543b220bf0969214c8cf5ccdf282a289aa948fd64eb2e8a56",
+        "3.8": "0968d9526d2d7b67a0b95d3f4ca0562f956330d10cd8bc31f502d382b3a69bce"
+      }
+    },
+    "tcc/05_resultados_pre_mcmc.md": {
+      "etapa_2_6": "d2848611af100feae7a492ab31f08ed147c35298deba9556c07fd2daf0554893",
+      "etapa_2_6_1": "9c5b1366b33b1afe7970ee23ed0d0fa9293fe9fb0022e9d25ea9d78f6ab185bd",
+      "secoes": {
+        "header": "03785a3c678b4dd42cf02acb1852dc7b486c4f8a4f912aff29accd347a430351",
+        "5.1": "9e9d75b5a03e47ca77790faabe5f05227e373a7d0380bf7d4387a70805ca1664",
+        "5.2": "d5a9f91bf951a6ea55e34f98272fa62d15c3909d94aa8d551855f78763204357",
+        "5.3": "d859264c706efaa56c2269e28393c210420ccea6f2eaf7ce1906dc22433404ff",
+        "5.4": "16b2691261e62516d19c3253db5a2ff6a62be3f2c6b883106e8f795bb4f989af",
+        "5.5": "51e1c0348e1df8e93ae7733219c75bb4e54326572c7c101b19904a1b2f18a89a",
+        "5.6": "93ec5d319174d89b76e5f6b38ba437ac01f307742aac76bd8575426fd359d679",
+        "5.7": "937b42c5650e560cb1fbd651c6cc6e82661636a30f83452407eb83b0197e2727"
+      },
+      "ajustes_2_6_1": [
+        "5.3"
+      ]
+    }
+  },
+  "catalogo_final": "864596c79732c373e4ceb23a4bb8f605e55b4df5d40f4b32725e2af1a7780b20"
+}
